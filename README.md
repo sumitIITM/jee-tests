@@ -1,2 +1,27 @@
-# jee-tests
-Free chapter-wise JEE practice tests by SUMIT MASTERCLASS
+# SUMIT MASTERCLASS: free JEE tests
+
+Chapter-wise JEE practice tests that run in the browser. Anyone can take them, with no sign-in.
+
+**Take a test:** https://sumitiitm.github.io/jee-tests/
+
+| Test | Subject | Questions | Time | Marks |
+|---|---|---|---|---|
+| [Matrices and Determinants](https://sumitiitm.github.io/jee-tests/test.html?t=md-1) | Maths, JEE Main pattern | 25 | 60 min | 100 |
+
+## How it works
+
+- Marking is +4 for a correct answer, -1 for a wrong one and 0 for a blank.
+- When a student submits, the answers go to a private marking script. The student gets a score and full solutions, and the attempt is recorded for the teacher.
+- Answer keys and student records aren't kept in this repository.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `index.html` | List of tests |
+| `test.html` | The exam screen, used by every test |
+| `tests.json` | Details shown in the list |
+| `tests/` | One question file per test |
+| `config.js` | Marking script address and batch names |
+
+These are practice tests by SUMIT MASTERCLASS ([sumitmasterclass.in](https://sumitmasterclass.in)). They aren't official exam papers and aren't linked to any exam authority.

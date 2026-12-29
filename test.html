@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SUMIT MASTERCLASS test</title>
+<meta name="description" content="Free chapter-wise JEE practice test by SUMIT MASTERCLASS, with a timer, automatic marking and worked solutions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<style>
+:root{color-scheme:light;--teal:#0F4C5C;--amber:#E8A33D;--coral:#C9500B;--sage:#3F7A66;--ink:#1f2529;--line:#c9d1d6;--soft:#eef3f5;--violet:#5b3d96;--grey:#e4e7e9}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Arial,"Helvetica Neue",Helvetica,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:3px;padding:8px 14px;font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible,.opt:focus-within{outline:3px solid var(--amber);outline-offset:2px}
+button:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}
+.go{background:var(--sage);border-color:var(--sage);color:#fff}.pri{background:var(--teal);border-color:var(--teal);color:#fff}.war{background:var(--coral);border-color:var(--coral);color:#fff}
+.katex{font-size:1.1em}.m{white-space:normal}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#app{min-height:100%;display:flex;flex-direction:column}
+.brand{background:var(--teal);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand b{font-size:21px;letter-spacing:.02em}.brand span{font-size:14px}
+.foot{margin-top:auto;border-top:1px solid var(--line);padding:12px 18px;font-size:14px;display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:space-between}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:22px 18px 34px}
+h1{font-size:clamp(25px,4vw,34px);line-height:1.15;margin:0 0 6px;color:var(--teal)}h2{font-size:20px;margin:26px 0 8px;color:var(--teal)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);margin:16px 0}
+.facts div{padding:12px 14px;border-left:1px solid var(--line);font-size:14px}.facts div:first-child{border-left:0}.facts b{display:block;font-size:24px;color:var(--teal)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0 16px}.fields label{font-weight:700}.fields input,.fields select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px 10px;border:1px solid #87949b;border-radius:3px;font-size:16px;background:#fff;color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0}.chk input{width:22px;height:22px;flex:none}
+.err{color:#a63c00;font-weight:700;min-height:24px}
+.note{border:1px solid var(--amber);background:#fff6e6;padding:10px 14px;margin:14px 0}
+.leg{list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}.leg li{display:flex;gap:12px;align-items:center}
+ol li{margin:5px 0}
+.st{flex:none;display:inline-grid;place-items:center;width:42px;height:38px;font-weight:700;font-size:15px;border:0;padding:0;position:relative;min-height:0;border-radius:3px;color:var(--ink)}
+.s-nv{background:var(--grey);border:1px solid #aab3b8}
+.s-na{background:#c23b12;color:#fff;clip-path:polygon(0 0,100% 0,100% 72%,78% 100%,22% 100%,0 72%)}
+.s-an{background:#23784c;color:#fff;clip-path:polygon(22% 0,78% 0,100% 28%,100% 100%,0 100%,0 28%)}
+.s-mr{background:var(--violet);color:#fff;border-radius:50%;width:40px;height:40px}
+.s-am{background:var(--violet);color:#fff;border-radius:50%;width:40px;height:40px}
+.s-am::after{content:"";position:absolute;right:-1px;bottom:0;width:14px;height:14px;border-radius:50%;background:#2fb170;border:2px solid #fff}
+@media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.fields{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="app">
+<header class="brand"><b>SUMIT MASTERCLASS</b><span>sumitmasterclass.in</span></header>
+
+<main id="start" class="wrap">
+ <h1 id="title">Loading the test</h1>
+ <div>Chapter-wise practice test, JEE Main pattern</div>
+ <div class="facts"><div><b id="fq">25</b>questions</div><div><b id="fm">60</b>minutes</div><div><b id="fk">100</b>marks</div><div><b>+4 / −1</b>right / wrong</div></div>
+ <form id="login" novalidate>
+  <div class="fields"><label>Name<input id="name" maxlength="60" autocomplete="name"></label><label>Batch<select id="batch"><option value="">Choose one</option><option value="Guest">I'm not in a batch</option></select></label></div>
+  <div style="font-size:14px">Your name, answers and score are saved in your teacher's records when you submit.</div>
+  <h2>Instructions</h2>
+  <ol>
+   <li>Section A has 20 multiple choice questions. Section B has 5 numerical value questions. All are compulsory.</li>
+   <li>Each correct answer gets 4 marks. Each wrong answer loses 1 mark, in both sections. Questions left blank get 0.</li>
+   <li><b>An answer is saved only when you press Save &amp; Next or Save &amp; Mark for Review.</b> Jumping to another question without saving loses what you selected.</li>
+   <li>In Section B, enter the number with the on-screen keypad.</li>
+   <li>The clock keeps running if you refresh or close the page. When it reaches zero, the test is submitted by itself.</li>
+  </ol>
+  <h2>What the question palette shows</h2>
+  <ul class="leg">
+   <li><span class="st s-nv">1</span>You haven't visited the question yet.</li>
+   <li><span class="st s-na">2</span>You've seen it but not answered it.</li>
+   <li><span class="st s-an">3</span>You've answered it.</li>
+   <li><span class="st s-mr">4</span>Not answered, but marked for review.</li>
+   <li><span class="st s-am">5</span>Answered and marked for review. This answer will be marked.</li>
+  </ul>
+  <label class="chk"><input type="checkbox" id="agree"><span>I have read the instructions and I'm ready to begin.</span></label>
+  <div class="err" id="lerr" role="alert"></div>
+  <button class="go" id="begin" type="submit">Start the test</button>
+ </form>
+</main>
+
+<style>
+#exam{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 312px;grid-template-rows:auto minmax(0,1fr);min-height:0}
+#app.ex{height:100dvh;min-height:0}
+.info{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:8px 18px;background:var(--soft);border-bottom:1px solid var(--line);font-size:15px}
+#clock{font-size:18px;font-weight:700;background:#fff;border:1px solid var(--line);padding:4px 10px;font-variant-numeric:tabular-nums}#clock.low{background:#c23b12;color:#fff}
+.qa{display:flex;flex-direction:column;min-height:0}
+.tabs{display:flex;border-bottom:2px solid var(--teal);padding:8px 18px 0;gap:6px}.tabs button{border-radius:3px 3px 0 0;border-bottom:0}.tabs [aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.qh{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--line)}.qh b{font-size:18px}.qh span{font-size:14px}
+.qb{flex:1;overflow:auto;padding:18px;font-size:17px;line-height:1.75}
+.mx{overflow-x:auto;overflow-y:hidden;padding-block:4px}
+.opts{display:grid;gap:8px;margin-top:16px}.opt{display:flex;align-items:center;gap:12px;padding:8px 10px;border:1px solid transparent;border-radius:3px;cursor:pointer}.opt:hover{background:var(--soft)}.opt input{width:20px;height:20px;flex:none;accent-color:var(--teal)}
+.pad{width:232px;margin-top:16px;border:1px solid var(--line);background:var(--soft);padding:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pad input{grid-column:1/-1;height:46px;border:1px solid #87949b;font-size:20px;padding:0 10px;background:#fff;color:var(--ink);width:100%}.pad .w{grid-column:1/-1}.pad button{padding:4px}
+.act{display:flex;flex-wrap:wrap;gap:8px;padding:10px 18px;border-top:1px solid var(--line)}.nav{background:var(--soft)}.nav .go{margin-left:auto}
+.mk{background:#fff;border-color:var(--teal);color:var(--teal)}
+.side{border-left:1px solid var(--line);overflow:auto;background:#fff;display:flex;flex-direction:column}
+.cand{display:flex;gap:12px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}.cand svg{width:52px;height:56px;background:var(--grey);flex:none}.cand b,.cand span{display:block;overflow-wrap:anywhere}.cand span{font-size:14px}
+.cnt{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;padding:12px 14px;font-size:14px;line-height:1.2;border-bottom:1px solid var(--line)}.cnt div{display:flex;gap:8px;align-items:center}.cnt .wide{grid-column:1/-1}
+.pal{padding:12px 14px}.pal h3{margin:0 0 8px;font-size:15px;background:var(--teal);color:#fff;padding:6px 10px}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px 6px;margin-bottom:16px;justify-items:center}.grid .st{min-width:44px;min-height:42px}.grid .s-mr,.grid .s-am{width:44px;height:44px}.grid [aria-current=true]{box-shadow:0 0 0 3px var(--amber)}.grid .s-na[aria-current=true],.grid .s-an[aria-current=true]{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:3px}
+#palbtn{display:none}#palx{display:none}
+@media(max-width:820px){.ex .brand{padding:7px 14px}.ex .brand b{font-size:17px}.ex .brand span,#paper{display:none}.info{padding:6px 14px}.tabs{padding:6px 14px 0}.act{padding-block:6px;gap:6px}.nav button{flex:1 1 28%!important}.qh{padding-block:6px}#exam{grid-template-columns:minmax(0,1fr)}#palbtn{display:block}.side{position:fixed;inset:0 0 0 auto;width:min(330px,92vw);z-index:5;box-shadow:-6px 0 24px #0005;visibility:hidden;transform:translateX(105%);transition:transform .2s}.side.on{visibility:visible;transform:none}#palx{display:block;margin:10px 14px 0}.act button{flex:1 1 44%;padding:6px 8px;font-size:14px}.nav .go{margin-left:0}.qb,.act,.qh{padding-inline:14px}.qb{padding-block:12px}}
+dialog{border:0;border-radius:4px;padding:0;width:min(620px,94vw);color:var(--ink);background:#fff;box-shadow:0 10px 50px #0006}dialog::backdrop{background:#0008}dialog h2{margin:0;padding:12px 18px;background:var(--teal);color:#fff}.dl{padding:16px 18px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid var(--line);padding:8px;text-align:center}th{background:var(--teal);color:#fff}th:first-child,td:first-child{text-align:left}
+.btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
+</style>
+<section id="exam" hidden>
+ <div class="info"><b id="paper"></b><span>Time left <span id="clock" role="timer">60:00</span></span><button id="palbtn" type="button">Question palette</button></div>
+ <div class="qa">
+  <div class="tabs"><button id="tA" type="button">Section A</button><button id="tB" type="button">Section B</button></div>
+  <div class="qh"><b id="qno"></b><span id="qty"></span></div>
+  <div class="qb" id="qb" tabindex="0"></div>
+  <div class="act"><button class="go" id="save" type="button">Save &amp; Next</button><button class="war" id="savem" type="button">Save &amp; Mark for Review</button><button id="clear" type="button">Clear Response</button><button class="mk" id="mark" type="button">Mark for Review &amp; Next</button></div>
+  <div class="act nav"><button id="back" type="button">&lt;&lt; Back</button><button id="next" type="button">Next &gt;&gt;</button><button class="go" id="submit" type="button">Submit</button></div>
+ </div>
+ <aside class="side" id="side"><button id="palx" type="button">Close palette</button>
+  <div class="cand"><svg viewBox="0 0 52 56" aria-hidden="true"><circle cx="26" cy="21" r="10" fill="#8b979d"/><path d="M6 56c0-14 9-21 20-21s20 7 20 21z" fill="#8b979d"/></svg><div><b id="cn"></b><span id="cr"></span></div></div>
+  <div class="cnt" id="cnt"></div><div class="pal" id="pal"></div></aside>
+</section>
+
+<dialog id="dlg"><h2>Submit the test?</h2><div class="dl"><div id="sum"></div><p id="dmsg">You can't change your answers after submitting.</p><div class="btns"><button id="no" type="button">Go back to the test</button><button class="go" id="yes" type="button">Yes, submit</button></div></div></dialog>
+
+<style>
+.score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);border:1px solid var(--line);margin:18px 0}.score .big{background:var(--teal);color:#fff;padding:20px}.score .big b{display:block;font-size:56px;line-height:1.05}.score dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.score dl div{padding:14px;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}.score dt{font-size:14px}.score dd{margin:0;font-size:24px;font-weight:700}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.filt [aria-pressed=true]{background:var(--teal);color:#fff}
+.rv{border:1px solid var(--line);margin:0 0 14px}.rv header{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;background:var(--soft);padding:8px 14px;font-size:15px}.rv .in{padding:12px 14px;line-height:1.75}.ok{color:#1c6b42;font-weight:700}.bad{color:#b23309;font-weight:700}.rv ul{list-style:none;padding:0;margin:10px 0}.rv li{padding:5px 10px;border:1px solid transparent}.rv li.right{background:#e3f2ea;border-color:#23784c}.rv li.mine{background:#fdebe4;border-color:#c23b12}
+.sol{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}.sol p{margin:4px 0;overflow-x:auto;overflow-y:hidden}.tip{background:#fff6e6;border:1px solid var(--amber);padding:8px 12px;margin-top:8px}
+@media(max-width:600px){.score{grid-template-columns:minmax(0,1fr)}.score dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main id="result" class="wrap" hidden><h1 id="rh">Your result</h1><div id="rsub"></div><div class="score" id="score"></div><div class="scroll" id="secs"></div><h2>Solutions</h2><div class="filt" id="filt"></div><div id="rev"></div><button class="pri" id="again" type="button">Take it again</button> <a href="./" style="display:inline-block;padding:11px 8px;color:var(--teal);font-weight:700">All tests</a></main>
+<footer class="foot"><span>SUMIT MASTERCLASS, 9840916685</span><span>Practice test. Not an official exam or an official exam website.</span></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="config.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// question text is the teacher's own HTML with $...$ maths; anything a student types goes through esc()
+const tex=s=>s.replace(/\$([^$]{1,24})\$([.,;:?)])/g,'<span style="white-space:nowrap">$$$1$$$2</span>').split('$').map((p,i)=>{if(i%2===0)return p;if(!window.katex)return esc(p);try{return katex.renderToString(p,{throwOnError:false,displayMode:false})}catch(e){return esc(p)}}).join('');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+// text/plain keeps this a simple request, which Google Apps Script accepts from another site
+const post=async d=>{const r=await fetch(SM.endpoint,{method:'POST',body:JSON.stringify(d)});if(!r.ok)throw new Error('');return r.json()};
+let T=null,S=null,tick=0,busy=false,R=null,flt='all';
+const KEY=()=>'sm-test-'+T.id;
+const keep=()=>{try{localStorage.setItem(KEY(),JSON.stringify(S))}catch(e){}};
+const drop=()=>{try{localStorage.removeItem(KEY())}catch(e){}};
+const show=v=>{for(const i of['start','exam','result'])$(i).hidden=i!==v;document.querySelector('.foot').hidden=v==='exam';$('app').classList.toggle('ex',v==='exam');scrollTo(0,0)};
+const q=()=>T.questions[S.cur];
+const stat=i=>{const a=S.ans[i]!=null,m=S.mark[i];return m?(a?'am':'mr'):a?'an':S.seen[i]?'na':'nv'};
+const NAMES={nv:'Not visited',na:'Not answered',an:'Answered',mr:'Marked for review',am:'Answered and marked for review'};
+const count=list=>{const c={nv:0,na:0,an:0,mr:0,am:0};list.forEach(i=>c[stat(i)]++);return c};
+const all=()=>T.questions.map((_,i)=>i),inSec=s=>all().filter(i=>T.questions[i].sec===s);
+let since=Date.now();
+const addTime=()=>{const n=Date.now();S.time[S.cur]=(S.time[S.cur]||0)+(n-since)/1000;since=n};
+
+function side(){const c=count(all());
+ $('cnt').innerHTML=['nv','na','an','mr','am'].map(k=>`<div class="${k==='am'?'wide':''}"><span class="st s-${k}">${c[k]}</span>${NAMES[k]}</div>`).join('');
+ $('pal').innerHTML=['A','B'].map(s=>`<h3>Section ${s}</h3><div class="grid">${inSec(s).map(i=>`<button type="button" class="st s-${stat(i)}" data-i="${i}" aria-current="${i===S.cur}" aria-label="Question ${i+1}, ${NAMES[stat(i)]}">${i+1}</button>`).join('')}</div>`).join('')}
+function draw(){const x=q(),i=S.cur;S.seen[i]=1;
+ $('tA').setAttribute('aria-pressed',x.sec==='A');$('tB').setAttribute('aria-pressed',x.sec==='B');
+ $('qno').textContent='Question '+(i+1);$('qty').textContent=(x.type==='mcq'?'Single correct option':'Numerical value')+'. Marks: +4, −1';
+ const a=S.ans[i];
+ $('qb').innerHTML=`<div class="mx">${tex(x.q)}</div>`+(x.type==='mcq'?`<div class="opts" role="radiogroup" aria-label="Options">${x.opts.map((o,k)=>{const l='ABCD'[k];return `<label class="opt"><input type="radio" name="o" value="${l}" ${a===l?'checked':''}><b>(${l})</b><span class="mx">${tex(o)}</span></label>`}).join('')}</div>`
+ :`<div class="pad"><input id="num" readonly aria-label="Your answer" value="${esc(a??'')}"><button type="button" data-k="bk" style="grid-column:span 2">Backspace</button><button type="button" data-k="cl">Clear</button>${[7,8,9,4,5,6,1,2,3,0,'.','−'].map(k=>`<button type="button" data-k="${k}">${k}</button>`).join('')}</div>`);
+ $('qb').scrollTop=0;side();keep()}
+const go=i=>{addTime();S.cur=(i+T.questions.length)%T.questions.length;$('side').classList.remove('on');draw()};
+const picked=()=>{if(q().type==='mcq'){const r=document.querySelector('input[name=o]:checked');return r?r.value:null}const v=$('num').value.replace('−','-');return /^-?(\d+\.?\d*|\.\d+)$/.test(v)?v:null};
+const flash=t=>{$('qty').textContent=t};
+$('qb').addEventListener('click',e=>{const k=e.target.dataset.k;if(!k)return;const n=$('num');let v=n.value;
+ if(k==='bk')v=v.slice(0,-1);else if(k==='cl')v='';else if(k==='−')v=v.startsWith('−')?v.slice(1):'−'+v;else if(k==='.'){if(!v.includes('.'))v+='.'}else if(v.length<10)v+=k;n.value=v});
+$('save').onclick=()=>{const v=picked();if(v==null)return flash('Choose or enter an answer first, or press Next to move on.');S.ans[S.cur]=v;S.mark[S.cur]=0;go(S.cur+1)};
+$('savem').onclick=()=>{const v=picked();if(v==null)return flash('Choose or enter an answer first, or use Mark for Review & Next.');S.ans[S.cur]=v;S.mark[S.cur]=1;go(S.cur+1)};
+$('clear').onclick=()=>{S.ans[S.cur]=null;S.mark[S.cur]=0;draw()};
+$('mark').onclick=()=>{S.mark[S.cur]=1;go(S.cur+1)};
+$('back').onclick=()=>go(S.cur-1);$('next').onclick=()=>go(S.cur+1);
+$('tA').onclick=()=>go(inSec('A')[0]);$('tB').onclick=()=>go(inSec('B')[0]);
+$('pal').onclick=e=>{const b=e.target.closest('[data-i]');if(b)go(+b.dataset.i)};
+$('palbtn').onclick=()=>$('side').classList.add('on');$('palx').onclick=()=>$('side').classList.remove('on');
+
+function clock(){const left=Math.max(0,Math.ceil((S.end-Date.now())/1000));$('clock').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');$('clock').classList.toggle('low',left<=300);
+ if(left<=0){clearInterval(tick);send(true)}}
+function run(){show('exam');$('cn').textContent=S.name;$('cr').textContent=S.batch==='Guest'?'Guest':'Batch '+S.batch;since=Date.now();draw();clearInterval(tick);tick=setInterval(clock,500);clock()}
+$('submit').onclick=()=>{$('side').classList.remove('on');const row=(n,l)=>{const c=count(l);return `<tr><td>${n}</td><td>${c.an+c.am}</td><td>${c.na}</td><td>${c.mr}</td><td>${c.nv}</td></tr>`};
+ $('sum').innerHTML=`<table><thead><tr><th>Section</th><th>Answered</th><th>Not answered</th><th>Marked, no answer</th><th>Not visited</th></tr></thead><tbody>${row('A',inSec('A'))}${row('B',inSec('B'))}</tbody></table>`;
+ $('dmsg').textContent="You can't change your answers after submitting.";$('no').hidden=false;$('yes').textContent='Yes, submit';$('dlg').showModal()};
+$('no').onclick=()=>$('dlg').close();$('yes').onclick=()=>send(false);
+$('dlg').addEventListener('cancel',e=>{if(busy||$('no').hidden)e.preventDefault()});
+async function send(auto){if(busy)return;busy=true;addTime();clearInterval(tick);
+ if(!$('dlg').open)$('dlg').showModal();if(auto)$('sum').textContent='';
+ $('no').hidden=true;$('yes').disabled=true;$('yes').textContent='Submitting';$('dmsg').textContent=auto?'Time is up. Submitting your saved answers.':'Submitting your answers.';
+ const used=Math.min(T.minutes*60,Math.round((Date.now()-S.begin)/1000));keep();
+ const data={test:T.id,attempt:S.id,name:S.name,batch:S.batch,seconds:used,answers:S.ans,times:S.time.map(t=>Math.round(t||0))};
+ for(let k=0;k<4;k++){
+  try{const r=await post(data);if(!r.ok){$('dmsg').textContent=r.message||'';break}R=r;drop();$('dlg').close();busy=false;$('yes').disabled=false;return result()}
+  catch(e){if(k<3){$('dmsg').textContent='The connection is slow. Trying again.';await wait(2000*(k+1))}}}
+ $('dmsg').textContent+=' Your answers are safe on this device. Check your internet and press Try again.';$('yes').textContent='Try again';
+ busy=false;$('yes').disabled=false}
+
+const mmss=s=>Math.floor(s/60)+' min '+Math.round(s%60)+' s';
+function result(){show('result');
+ $('rh').textContent='Your result, '+R.name;$('rsub').textContent=T.title+'. Your score has been recorded.';
+ $('score').innerHTML=`<div class="big">Score<b>${R.score}</b>out of ${R.max}</div><dl>${[['Correct',R.correct],['Wrong',R.wrong],['Left blank',R.blank],['Accuracy',R.accuracy+'%'],['Marks lost',R.wrong],['Time',mmss(R.seconds)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
+ $('secs').innerHTML=`<table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Score</th></tr></thead><tbody>${['A','B'].map(s=>{const l=R.items.filter(x=>T.questions[x.id-1].sec===s),n=k=>l.filter(x=>x.state===k).length;return `<tr><td>${s}</td><td>${n('correct')}</td><td>${n('wrong')}</td><td>${n('blank')}</td><td>${4*n('correct')-n('wrong')}</td></tr>`}).join('')}</tbody></table>`;
+ list()}
+function list(){$('filt').innerHTML=[['all','All'],['wrong','Wrong'],['blank','Left blank'],['correct','Correct']].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${flt===k}">${n} (${k==='all'?R.items.length:R.items.filter(x=>x.state===k).length})</button>`).join('');
+ const L=R.items.filter(x=>flt==='all'||x.state===flt);
+ $('rev').innerHTML=L.map(x=>{const y=T.questions[x.id-1],st=x.state==='correct'?'<span class="ok">Correct, +4</span>':x.state==='wrong'?'<span class="bad">Wrong, −1</span>':'<span>Left blank, 0</span>';
+ return `<article class="rv"><header><b>Question ${x.id}</b><span>${esc(x.topic)}</span>${st}<span>${mmss(x.time||0)}</span></header><div class="in"><div class="mx">${tex(y.q)}</div>${y.type==='mcq'?`<ul>${y.opts.map((o,k)=>{const l='ABCD'[k];return `<li class="mx ${l===x.ans?'right':l===x.given?'mine':''}"><b>(${l})</b> ${tex(o)}${l===x.ans?' <span class="ok">correct answer</span>':l===x.given?' <span class="bad">your answer</span>':''}</li>`}).join('')}</ul>`:`<p><span class="ok">Correct answer: ${esc(x.ans)}</span>${x.given!=null?`. Your answer: ${esc(x.given)}`:''}</p>`}<div class="sol"><b>Solution</b>${x.sol.map(s=>`<p>${tex(s)}</p>`).join('')}${x.tip?`<div class="tip"><b>Shortcut or watch-out:</b> ${tex(x.tip)}</div>`:''}</div></div></article>`}).join('')||'<p>No questions here.</p>'}
+$('filt').onclick=e=>{const f=e.target.dataset.f;if(f){flt=f;list()}};
+$('again').onclick=()=>{R=null;flt='all';$('agree').checked=false;show('start')};
+$('login').onsubmit=e=>{e.preventDefault();const n=$('name').value.trim(),b=$('batch').value;
+ if(!T)return;if(!n)return $('lerr').textContent='Enter your name.';if(!b)return $('lerr').textContent="Choose your batch, or choose I'm not in a batch.";if(!$('agree').checked)return $('lerr').textContent='Tick the box to say you have read the instructions.';
+ $('lerr').textContent='';const z=()=>T.questions.map(()=>0);
+ S={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),name:n,batch:b,cur:0,ans:T.questions.map(()=>null),mark:z(),seen:z(),time:z(),begin:Date.now(),end:Date.now()+T.minutes*60000};keep();run()};
+for(const b of SM.batches)$('batch').add(new Option(b,b),1+SM.batches.indexOf(b));
+(async()=>{$('begin').disabled=true;const id=new URLSearchParams(location.search).get('t')||'';
+ try{if(!/^[a-z0-9-]{1,30}$/.test(id))throw 0;const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;T=await r.json()}
+ catch(e){$('title').textContent='Test not found';$('lerr').innerHTML='This test could not load. <a href="./">See all tests</a>';return}
+ $('begin').disabled=false;document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;
+ let o=null;try{o=JSON.parse(localStorage.getItem(KEY()))}catch(e){}
+ if(o&&o.batch&&o.ans&&o.ans.length===T.questions.length){S=o;run()}})();
+}
+</script></body></html>

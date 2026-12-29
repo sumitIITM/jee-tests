@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SUMIT MASTERCLASS: free JEE tests</title>
+<meta name="description" content="Free chapter-wise JEE practice tests by SUMIT MASTERCLASS, with a timer, automatic marking and worked solutions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:#1f2529;font:17px/1.5 Arial,"Helvetica Neue",Helvetica,sans-serif}
+.w{width:100%;max-width:960px;margin:0 auto;padding-inline:18px}
+header{background:#0F4C5C;color:#fff;padding-block:18px 44px}
+header .w{display:grid;gap:34px}.b{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.b b{font-size:21px;letter-spacing:.02em}.b a{color:#fff}
+h1{margin:0 0 10px;font-size:clamp(32px,6vw,50px);line-height:1.08;max-width:15em}header p{margin:0;max-width:38em}
+main{padding-block:30px 50px}h2{margin:0 0 6px;color:#0F4C5C;font-size:24px}
+.t{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:center;padding:20px 0;border-top:1px solid #c9d1d6}.t:last-child{border-bottom:1px solid #c9d1d6}
+.t b{font-size:21px;display:block}.go{background:#3F7A66;color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:3px}.go:focus-visible,a:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
+footer{margin-top:auto;border-top:1px solid #c9d1d6;padding-block:14px;font-size:14px}footer .w{display:flex;justify-content:space-between;gap:6px 18px;flex-wrap:wrap}
+@media(max-width:560px){.t{grid-template-columns:minmax(0,1fr)}.go{text-align:center}}
+</style></head><body>
+<header><div class="w"><div class="b"><b>SUMIT MASTERCLASS</b><a href="https://sumitmasterclass.in">sumitmasterclass.in</a></div>
+<div><h1>Free chapter-wise JEE tests</h1><p>Practise on an exam-style screen with a timer. You get your score and full solutions as soon as you submit. Anyone can take them, with no sign-in.</p></div></div></header>
+<main class="w"><h2>Choose a test</h2><div id="list">Loading the tests</div></main>
+<footer><div class="w"><span>SUMIT MASTERCLASS, 9840916685</span><span>Practice tests. Not an official exam website.</span></div></footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),el=document.getElementById('list');
+fetch('tests.json').then(r=>r.json()).then(a=>{el.innerHTML=a.map(t=>`<div class="t"><div><b>${esc(t.title)}</b>${esc(t.subject)}, ${esc(t.pattern)}. ${esc(t.questions)} questions, ${esc(t.minutes)} minutes, ${esc(t.marks)} marks</div><a class="go" href="test.html?t=${encodeURIComponent(t.id)}" aria-label="Start ${esc(t.title)}">Start test</a></div>`).join('')}).catch(()=>{el.textContent='The tests could not load. Refresh the page.'});
+}
+</script></body></html>
