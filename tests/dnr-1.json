@@ -1,0 +1,278 @@
+{
+ "id": "dnr-1",
+ "title": "Dual Nature of Radiation",
+ "subject": "Physics",
+ "minutes": 60,
+ "questions": [
+  {
+   "id": 1,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The stopping potential for a metal is $5V_0$ with light of wavelength $\\lambda$, and $V_0$ with light of wavelength $2\\lambda$. The threshold wavelength of the metal is",
+   "opts": [
+    "$4\\lambda$",
+    "$\\dfrac{8\\lambda}{3}$",
+    "$3\\lambda$",
+    "$\\dfrac{5\\lambda}{2}$"
+   ]
+  },
+  {
+   "id": 2,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Photons of energy $4.0$ eV and $2.8$ eV fall in turn on the same metal. The maximum speeds of the photoelectrons are in the ratio $2:1$. The work function of the metal is",
+   "opts": [
+    "$1.6$ eV",
+    "$1.2$ eV",
+    "$2.0$ eV",
+    "$2.4$ eV"
+   ]
+  },
+  {
+   "id": 3,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The graph shows stopping potential against frequency for two metals P and Q. Light of one frequency ejects electrons from both metals. The difference between their stopping potentials is<br>(Take $h=4.14\\times10^{-15}$ eV s)<svg viewBox=\"0 0 400 250\" role=\"img\" aria-label=\"Two parallel straight lines of stopping potential against frequency. Line P meets the frequency axis at 5 and line Q at 8, in units of ten to the power 14 hertz.\" style=\"display:block;width:100%;max-width:400px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M50 205H385\"/><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M50 205V18\"/>\n<path d=\"M175 205L301 40\" stroke=\"#0F4C5C\" stroke-width=\"2.6\"/><path d=\"M250 205L376 40\" stroke=\"#C9500B\" stroke-width=\"2.6\"/>\n<text x=\"284\" y=\"34\" font-weight=\"700\" fill=\"#0F4C5C\">P</text><text x=\"362\" y=\"34\" font-weight=\"700\" fill=\"#a63c00\">Q</text>\n<text x=\"175\" y=\"224\" text-anchor=\"middle\">5</text><text x=\"250\" y=\"224\" text-anchor=\"middle\">8</text><text x=\"44\" y=\"224\" text-anchor=\"middle\">0</text>\n<text x=\"385\" y=\"244\" text-anchor=\"end\">Frequency (× 10¹⁴ Hz)</text><text x=\"60\" y=\"26\">Stopping potential V₀</text></svg>",
+   "opts": [
+    "$1.24$ V",
+    "$2.07$ V",
+    "$3.31$ V",
+    "$5.38$ V"
+   ]
+  },
+  {
+   "id": 4,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Monochromatic light above the threshold frequency falls on a metal. Assume that the same fraction of photons ejects electrons in every case.<br><b>Statement I:</b> If the intensity is doubled at the same frequency, the saturation current doubles and the stopping potential does not change.<br><b>Statement II:</b> If the frequency is doubled at the same intensity, the saturation current becomes half.<br>Choose the correct option.",
+   "opts": [
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true",
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false"
+   ]
+  },
+  {
+   "id": 5,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<b>Assertion (A):</b> Photoelectrons ejected from a metal by monochromatic light have different kinetic energies, from zero up to a maximum.<br><b>Reason (R):</b> The photons in a monochromatic beam have different energies.<br>Choose the correct option.",
+   "opts": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": 6,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The electric field of a light wave at a metal surface is $E=E_0\\left[1+\\cos(6\\pi\\times10^{14}t)\\right]\\cos(18\\pi\\times10^{14}t)$, with $t$ in seconds. The work function of the metal is $2.50$ eV. The maximum kinetic energy of the photoelectrons is nearly<br>(Take $h=4.14\\times10^{-15}$ eV s)",
+   "opts": [
+    "$2.47$ eV",
+    "$1.23$ eV",
+    "$4.97$ eV",
+    "$0.62$ eV"
+   ]
+  },
+  {
+   "id": 7,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Light of wavelength $400$ nm falls on a metal. The fastest photoelectrons enter a uniform magnetic field of $2\\times10^{-4}$ T at right angles and move in a circle of radius $2$ cm. The work function of the metal is nearly<br>(Take $hc=1240$ eV nm and $\\dfrac{e}{m}=1.76\\times10^{11}$ C kg$^{-1}$)",
+   "opts": [
+    "$1.41$ eV",
+    "$0.28$ eV",
+    "$2.40$ eV",
+    "$1.69$ eV"
+   ]
+  },
+  {
+   "id": 8,
+   "sec": "A",
+   "type": "mcq",
+   "q": "An isolated metal sphere of radius $2$ cm and work function $4.4$ eV is lit by light of wavelength $155$ nm. The largest number of photoelectrons that can finally escape from the sphere is nearly<br>(Take $hc=1240$ eV nm, $e=1.6\\times10^{-19}$ C and $\\dfrac{1}{4\\pi\\varepsilon_0}=9\\times10^9$ N m$^2$ C$^{-2}$)",
+   "opts": [
+    "$1.1\\times10^8$",
+    "$5.0\\times10^7$",
+    "$6.1\\times10^7$",
+    "$5.0\\times10^9$"
+   ]
+  },
+  {
+   "id": 9,
+   "sec": "A",
+   "type": "mcq",
+   "q": "White light with wavelengths from $400$ nm to $700$ nm falls on five metals with work functions $1.9$ eV, $2.3$ eV, $2.9$ eV, $3.4$ eV and $4.5$ eV. The number of these metals that emit photoelectrons is<br>(Take $hc=1240$ eV nm)",
+   "opts": [
+    "$3$",
+    "$0$",
+    "$1$",
+    "$5$"
+   ]
+  },
+  {
+   "id": 10,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A proton, a deuteron and an $\\alpha$ particle are accelerated from rest through the same potential difference. Their de Broglie wavelengths $\\lambda_p:\\lambda_d:\\lambda_\\alpha$ are in the ratio",
+   "opts": [
+    "$2:\\sqrt2:1$",
+    "$4:2:1$",
+    "$2\\sqrt2:2:1$",
+    "$\\sqrt2:1:1$"
+   ]
+  },
+  {
+   "id": 11,
+   "sec": "A",
+   "type": "mcq",
+   "q": "At $t=0$ an electron with velocity $v_0\\hat i$ enters a uniform electric field $E_0\\hat j$. Its de Broglie wavelength becomes half of its initial value at time $t$ equal to (ignore gravity)",
+   "opts": [
+    "$\\dfrac{mv_0}{eE_0}$",
+    "$\\dfrac{2mv_0}{eE_0}$",
+    "$\\dfrac{\\sqrt2\\,mv_0}{eE_0}$",
+    "$\\dfrac{\\sqrt3\\,mv_0}{eE_0}$"
+   ]
+  },
+  {
+   "id": 12,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A proton and an $\\alpha$ particle move in circles of the same radius in the same uniform magnetic field. The ratio of their de Broglie wavelengths $\\lambda_p:\\lambda_\\alpha$ is",
+   "opts": [
+    "$1:1$",
+    "$2:1$",
+    "$4:1$",
+    "$1:2$"
+   ]
+  },
+  {
+   "id": 13,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The graph shows photocurrent against collector potential for three beams $a$, $b$ and $c$ falling on the same metal. Which statement is correct?<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Photocurrent against collector potential for beams a, b and c. Curves a and b start from the same negative potential, and a rises to a higher saturation current. Curve c starts from a more negative potential and reaches almost the same saturation current as b.\" style=\"display:block;width:100%;max-width:420px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M20 205H405\"/><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M190 205V18\"/>\n<path d=\"M120 205C150 200 165 60 250 60H392\" stroke=\"#0F4C5C\" stroke-width=\"2.6\" fill=\"none\"/>\n<path d=\"M120 205C150 202 170 118 255 118H392\" stroke=\"#C9500B\" stroke-width=\"2.6\" fill=\"none\"/>\n<path d=\"M60 205C100 200 130 111 235 111H392\" stroke=\"#5b3d96\" stroke-width=\"2.6\" stroke-dasharray=\"7 4\" fill=\"none\"/>\n<text x=\"398\" y=\"65\" font-weight=\"700\" fill=\"#0F4C5C\">a</text><text x=\"398\" y=\"129\" font-weight=\"700\" fill=\"#a63c00\">b</text><text x=\"398\" y=\"108\" font-weight=\"700\" fill=\"#5b3d96\">c</text>\n<text x=\"190\" y=\"224\" text-anchor=\"middle\">0</text><text x=\"405\" y=\"244\" text-anchor=\"end\">Collector potential</text><text x=\"198\" y=\"26\">Photocurrent</text></svg>",
+   "opts": [
+    "$a$ and $b$ have different frequencies but the same intensity",
+    "$b$ and $c$ have the same frequency",
+    "$a$ and $b$ have the same frequency, and $a$ has the greater intensity",
+    "$c$ has the lowest frequency of the three"
+   ]
+  },
+  {
+   "id": 14,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Helium gas (atomic mass $4$ u) is at $300$ K and neon gas (atomic mass $20$ u) is at $600$ K. For atoms moving at the rms speed, the ratio $\\lambda_{He}:\\lambda_{Ne}$ of de Broglie wavelengths is",
+   "opts": [
+    "$\\sqrt{10}:1$",
+    "$\\sqrt5:1$",
+    "$10:1$",
+    "$\\sqrt{5}:\\sqrt{2}$"
+   ]
+  },
+  {
+   "id": 15,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two particles moving at right angles to each other have de Broglie wavelengths $3$ Å and $4$ Å. They collide and stick together. The de Broglie wavelength of the combined particle is",
+   "opts": [
+    "$5.0$ Å",
+    "$1.7$ Å",
+    "$3.5$ Å",
+    "$2.4$ Å"
+   ]
+  },
+  {
+   "id": 16,
+   "sec": "A",
+   "type": "mcq",
+   "q": "An electron moving at $3\\times10^6$ m s$^{-1}$ has the same de Broglie wavelength as a photon. The ratio of the energy of the photon to the kinetic energy of the electron is<br>(Take $c=3\\times10^8$ m s$^{-1}$)",
+   "opts": [
+    "$100$",
+    "$200$",
+    "$50$",
+    "$400$"
+   ]
+  },
+  {
+   "id": 17,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Particles P and Q carry the same charge. Each starts from rest and is accelerated through a potential difference $V$. The graph shows de Broglie wavelength $\\lambda$ against $\\dfrac{1}{\\sqrt V}$. The ratio of their masses $m_P:m_Q$ is<svg viewBox=\"0 0 380 250\" role=\"img\" aria-label=\"Two straight lines through the origin of de Broglie wavelength against one over root V. At the same value on the horizontal axis, line P is at 2 lambda nought and line Q at lambda nought.\" style=\"display:block;width:100%;max-width:380px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M50 205H365\"/><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M50 205V18\"/>\n<path d=\"M50 205L210 45\" stroke=\"#0F4C5C\" stroke-width=\"2.6\"/><path d=\"M50 205L330 65\" stroke=\"#C9500B\" stroke-width=\"2.6\"/>\n<path d=\"M170 205V85M170 85H50M170 145H50\" stroke=\"#87949b\" stroke-dasharray=\"4 4\" fill=\"none\"/>\n<text x=\"216\" y=\"44\" font-weight=\"700\" fill=\"#0F4C5C\">P</text><text x=\"336\" y=\"64\" font-weight=\"700\" fill=\"#a63c00\">Q</text>\n<text x=\"42\" y=\"90\" text-anchor=\"end\">2λ₀</text><text x=\"42\" y=\"150\" text-anchor=\"end\">λ₀</text><text x=\"44\" y=\"224\" text-anchor=\"middle\">0</text>\n<text x=\"365\" y=\"240\" text-anchor=\"end\">1/√V</text><text x=\"60\" y=\"26\">λ</text></svg>",
+   "opts": [
+    "$1:2$",
+    "$2:1$",
+    "$4:1$",
+    "$1:4$"
+   ]
+  },
+  {
+   "id": 18,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A $60$ W bulb gives out $5\\%$ of its power as light of wavelength $620$ nm, equally in all directions. The number of these photons crossing $1$ m$^2$ per second, held facing the bulb at a distance of $5$ m, is nearly<br>(Take $hc=1240$ eV nm and $e=1.6\\times10^{-19}$ C)",
+   "opts": [
+    "$6.0\\times10^{17}$",
+    "$1.2\\times10^{17}$",
+    "$3.0\\times10^{16}$",
+    "$9.4\\times10^{18}$"
+   ]
+  },
+  {
+   "id": 19,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A light beam of power $30$ W falls normally on a surface that reflects $60\\%$ of the light and absorbs the rest. The force on the surface is<br>(Take $c=3\\times10^8$ m s$^{-1}$)",
+   "opts": [
+    "$1.0\\times10^{-7}$ N",
+    "$1.6\\times10^{-7}$ N",
+    "$2.0\\times10^{-7}$ N",
+    "$0.6\\times10^{-7}$ N"
+   ]
+  },
+  {
+   "id": 20,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which of these observations about the photoelectric effect agrees with the wave theory of light?",
+   "opts": [
+    "For a given frequency above the threshold, the photocurrent increases with intensity",
+    "There is no emission below a certain frequency, however intense the light",
+    "The maximum kinetic energy of the electrons does not depend on intensity",
+    "Electrons come out almost at once, even in very dim light"
+   ]
+  },
+  {
+   "id": 21,
+   "sec": "B",
+   "type": "num",
+   "q": "Light of frequency $2\\nu_0$ falls on a metal of threshold frequency $\\nu_0$, and the maximum speed of the photoelectrons is $v$. For the maximum speed to be $3v$, the frequency must be $n\\nu_0$. The value of $n$ is ______."
+  },
+  {
+   "id": 22,
+   "sec": "B",
+   "type": "num",
+   "q": "Light of photon energy $2.5$ eV and power $2$ mW falls on a photocell. Out of every $1000$ photons, $5$ eject an electron, and all these electrons are collected. The saturation current, in $\\mu$A, is ______."
+  },
+  {
+   "id": 23,
+   "sec": "B",
+   "type": "num",
+   "q": "An electron is accelerated from rest through $64$ V. The increase in potential difference, in volt, needed to reduce its de Broglie wavelength by $20\\%$ is ______."
+  },
+  {
+   "id": 24,
+   "sec": "B",
+   "type": "num",
+   "q": "A photon from the $n=2$ to $n=1$ transition of a hydrogen atom falls on a metal of work function $4.2$ eV. The de Broglie wavelength of the fastest photoelectron, in Å, to the nearest integer, is ______.<br>(Ground state energy of hydrogen $=-13.6$ eV. For an electron accelerated through $V$ volt, $\\lambda=\\dfrac{12.27}{\\sqrt V}$ Å)"
+  },
+  {
+   "id": 25,
+   "sec": "B",
+   "type": "num",
+   "q": "A laser pulse of energy $18$ J falls normally on a perfectly reflecting mirror of mass $20$ mg that is at rest and free to move. The speed of the mirror just after the pulse, in mm s$^{-1}$, is ______.<br>(Take $c=3\\times10^8$ m s$^{-1}$)"
+  }
+ ]
+}

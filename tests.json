@@ -7,5 +7,14 @@
   "questions": 25,
   "minutes": 60,
   "marks": 100
+ },
+ {
+  "id": "dnr-1",
+  "title": "Dual Nature of Radiation",
+  "subject": "Physics",
+  "pattern": "JEE Main pattern",
+  "questions": 25,
+  "minutes": 60,
+  "marks": 100
  }
 ]
