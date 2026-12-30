@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>SUMIT MASTERCLASS test</title>
-<meta name="description" content="Free chapter-wise JEE practice test by SUMIT MASTERCLASS, with a timer, automatic marking and worked solutions.">
+<meta name="description" content="Free JEE practice test by SUMIT MASTERCLASS, with a timer, automatic marking and worked solutions.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <style>
@@ -46,14 +46,14 @@ ol li{margin:5px 0}
 
 <main id="start" class="wrap">
  <h1 id="title">Loading the test</h1>
- <div>Chapter-wise practice test, JEE Main pattern</div>
+ <div id="kind">Chapter-wise practice test, JEE Main pattern</div>
  <div class="facts"><div><b id="fq">25</b>questions</div><div><b id="fm">60</b>minutes</div><div><b id="fk">100</b>marks</div><div><b>+4 / −1</b>right / wrong</div></div>
  <form id="login" novalidate>
   <div class="fields"><label>Name<input id="name" maxlength="60" autocomplete="name"></label><label>Batch<select id="batch"><option value="">Choose one</option><option value="Guest">I'm not in a batch</option></select></label></div>
   <div style="font-size:14px">Your name, answers and score are saved in your teacher's records when you submit.</div>
   <h2>Instructions</h2>
   <ol>
-   <li>Section A has <span id="nA">20</span> multiple choice questions. Section B has <span id="nB">5</span> numerical value questions. All are compulsory.</li>
+   <li><span id="each"></span>Section A has <span id="nA">20</span> multiple choice questions. Section B has <span id="nB">5</span> numerical value questions. All are compulsory.</li>
    <li>Each correct answer gets 4 marks. Each wrong answer loses 1 mark, in both sections. Questions left blank get 0.</li>
    <li><b>An answer is saved only when you press Save &amp; Next or Save &amp; Mark for Review.</b> Jumping to another question without saving loses what you selected.</li>
    <li>In Section B, enter the number with the on-screen keypad.</li>
@@ -79,7 +79,7 @@ ol li{margin:5px 0}
 .info{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:8px 18px;background:var(--soft);border-bottom:1px solid var(--line);font-size:15px}
 #clock{font-size:18px;font-weight:700;background:#fff;border:1px solid var(--line);padding:4px 10px;font-variant-numeric:tabular-nums}#clock.low{background:#c23b12;color:#fff}
 .qa{display:flex;flex-direction:column;min-height:0}
-.tabs{display:flex;border-bottom:2px solid var(--teal);padding:8px 18px 0;gap:6px}.tabs button{border-radius:3px 3px 0 0;border-bottom:0}.tabs [aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tabs{display:flex;border-bottom:2px solid var(--teal);padding:8px 18px 0;gap:6px}.tabs{overflow-x:auto;overflow-y:hidden}.tabs button{flex:none;border-radius:3px 3px 0 0;border-bottom:0}.tabs [aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
 .qh{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--line)}.qh b{font-size:18px}.qh span{font-size:14px}
 .qb{flex:1;overflow:auto;padding:18px;font-size:17px;line-height:1.75}
 .mx{overflow-x:auto;overflow-y:hidden;padding-block:4px}
@@ -93,14 +93,14 @@ ol li{margin:5px 0}
 .pal{padding:12px 14px}.pal h3{margin:0 0 8px;font-size:15px;background:var(--teal);color:#fff;padding:6px 10px}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px 6px;margin-bottom:16px;justify-items:center}.grid .st{min-width:44px;min-height:42px}.grid .s-mr,.grid .s-am{width:44px;height:44px}.grid [aria-current=true]{box-shadow:0 0 0 3px var(--amber)}.grid .s-na[aria-current=true],.grid .s-an[aria-current=true]{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:3px}
 #palbtn{display:none}#palx{display:none}
 @media(max-width:820px){.ex .brand{padding:7px 14px}.ex .brand b{font-size:17px}.ex .brand span,#paper{display:none}.info{padding:6px 14px}.tabs{padding:6px 14px 0}.act{padding-block:6px;gap:6px}.nav button{flex:1 1 28%!important}.qh{padding-block:6px}#exam{grid-template-columns:minmax(0,1fr)}#palbtn{display:block}.side{position:fixed;inset:0 0 0 auto;width:min(330px,92vw);z-index:5;box-shadow:-6px 0 24px #0005;visibility:hidden;transform:translateX(105%);transition:transform .2s}.side.on{visibility:visible;transform:none}#palx{display:block;margin:10px 14px 0}.act button{flex:1 1 44%;padding:6px 8px;font-size:14px}.nav .go{margin-left:0}.qb,.act,.qh{padding-inline:14px}.qb{padding-block:12px}}
-dialog{border:0;border-radius:4px;padding:0;width:min(620px,94vw);color:var(--ink);background:#fff;box-shadow:0 10px 50px #0006}dialog::backdrop{background:#0008}dialog h2{margin:0;padding:12px 18px;background:var(--teal);color:#fff}.dl{padding:16px 18px}
+dialog{border:0;border-radius:4px;padding:0;width:min(620px,94vw);color:var(--ink);background:#fff;box-shadow:0 10px 50px #0006}dialog::backdrop{background:#0008}@media(max-width:600px){#sum table{font-size:12.5px;line-height:1.3}#sum th,#sum td{padding:7px 3px}}dialog h2{margin:0;padding:12px 18px;background:var(--teal);color:#fff}.dl{padding:16px 18px}
 table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid var(--line);padding:8px;text-align:center}th{background:var(--teal);color:#fff}th:first-child,td:first-child{text-align:left}
 .btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
 </style>
 <section id="exam" hidden>
  <div class="info"><b id="paper"></b><span>Time left <span id="clock" role="timer">60:00</span></span><button id="palbtn" type="button">Question palette</button></div>
  <div class="qa">
-  <div class="tabs"><button id="tA" type="button">Section A</button><button id="tB" type="button">Section B</button></div>
+  <div class="tabs" id="tabs"></div>
   <div class="qh"><b id="qno"></b><span id="qty"></span></div>
   <div class="qb" id="qb" tabindex="0"></div>
   <div class="act"><button class="go" id="save" type="button">Save &amp; Next</button><button class="war" id="savem" type="button">Save &amp; Mark for Review</button><button id="clear" type="button">Clear Response</button><button class="mk" id="mark" type="button">Mark for Review &amp; Next</button></div>
@@ -118,7 +118,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid 
 .filt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.filt [aria-pressed=true]{background:var(--teal);color:#fff}
 .rv{border:1px solid var(--line);margin:0 0 14px}.rv header{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;background:var(--soft);padding:8px 14px;font-size:15px}.rv .in{padding:12px 14px;line-height:1.75}.ok{color:#1c6b42;font-weight:700}.bad{color:#b23309;font-weight:700}.rv ul{list-style:none;padding:0;margin:10px 0}.rv li{padding:5px 10px;border:1px solid transparent}.rv li.right{background:#e3f2ea;border-color:#23784c}.rv li.mine{background:#fdebe4;border-color:#c23b12}
 .nt{margin-top:10px}.nt ul{margin:4px 0;padding-left:22px;list-style:disc}.nt li{padding:2px 0;border:0}.fm{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.fm span.f{background:var(--soft);border:1px solid var(--line);padding:4px 12px;max-width:100%;overflow-x:auto;overflow-y:hidden}.rvs{border:1px solid var(--line);padding:8px 12px;margin-top:8px}.rvs.need{background:#fdebe4;border-color:#c23b12}.tm{margin:10px 0 0}.plan{border:1px solid var(--line);padding:4px 16px 12px;margin:18px 0}.plan h3{margin:12px 0 2px;font-size:17px}.plan ul{margin:4px 0;padding-left:22px}
-.sol{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}.sol p{margin:4px 0;overflow-x:auto;overflow-y:hidden}.tip{background:#fff6e6;border:1px solid var(--amber);padding:8px 12px;margin-top:8px}
+.sol{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}.sol p{margin:0;padding-block:5px;overflow-x:auto;overflow-y:hidden}.tip{background:#fff6e6;border:1px solid var(--amber);padding:8px 12px;margin-top:8px}
 @media(max-width:600px){.score{grid-template-columns:minmax(0,1fr)}.score dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main id="result" class="wrap" hidden><h1 id="rh">Your result</h1><div id="rsub"></div><div class="score" id="score"></div><div class="scroll" id="secs"></div><div id="plan"></div><h2>Solutions</h2><div class="filt" id="filt"></div><div id="rev"></div><button class="pri" id="again" type="button">Take it again</button> <a href="./" style="display:inline-block;padding:11px 8px;color:var(--teal);font-weight:700">All tests</a></main>
@@ -143,15 +143,18 @@ const q=()=>T.questions[S.cur];
 const stat=i=>{const a=S.ans[i]!=null,m=S.mark[i];return m?(a?'am':'mr'):a?'an':S.seen[i]?'na':'nv'};
 const NAMES={nv:'Not visited',na:'Not answered',an:'Answered',mr:'Marked for review',am:'Answered and marked for review'};
 const count=list=>{const c={nv:0,na:0,an:0,mr:0,am:0};list.forEach(i=>c[stat(i)]++);return c};
-const all=()=>T.questions.map((_,i)=>i),inSec=s=>all().filter(i=>T.questions[i].sec===s);
+const all=()=>T.questions.map((_,i)=>i);
+// one group per section, or per subject and section when the test has several subjects
+const groups=()=>{const g=[];T.questions.forEach((x,i)=>{const k=(x.sub||'')+x.sec;let o=g.find(y=>y.k===k);if(!o)g.push(o={k,sub:x.sub||'',sec:x.sec,name:(x.sub?x.sub+' ':'Section ')+x.sec,list:[]});o.list.push(i)});return g};
+const inSec=s=>{const g=groups().find(x=>x.sec===s);return g?g.list:[]};
 let since=Date.now();
 const addTime=()=>{const n=Date.now();S.time[S.cur]=(S.time[S.cur]||0)+(n-since)/1000;since=n};
 
 function side(){const c=count(all());
  $('cnt').innerHTML=['nv','na','an','mr','am'].map(k=>`<div class="${k==='am'?'wide':''}"><span class="st s-${k}">${c[k]}</span>${NAMES[k]}</div>`).join('');
- $('pal').innerHTML=['A','B'].map(s=>`<h3>Section ${s}</h3><div class="grid">${inSec(s).map(i=>`<button type="button" class="st s-${stat(i)}" data-i="${i}" aria-current="${i===S.cur}" aria-label="Question ${i+1}, ${NAMES[stat(i)]}">${i+1}</button>`).join('')}</div>`).join('')}
+ $('pal').innerHTML=groups().filter(g=>g.sub===(q().sub||'')).map(g=>`<h3>${g.sub?g.sub+', Section '+g.sec:g.name}</h3><div class="grid">${g.list.map(i=>`<button type="button" class="st s-${stat(i)}" data-i="${i}" aria-current="${i===S.cur}" aria-label="Question ${i+1}, ${NAMES[stat(i)]}">${i+1}</button>`).join('')}</div>`).join('')}
 function draw(){const x=q(),i=S.cur;S.seen[i]=1;
- $('tA').setAttribute('aria-pressed',x.sec==='A');$('tB').setAttribute('aria-pressed',x.sec==='B');
+ for(const b of $('tabs').children){const on=b.dataset.k===(x.sub||'')+x.sec;if(on&&b.getAttribute('aria-pressed')!=='true')$('tabs').scrollLeft=b.offsetLeft-$('tabs').offsetLeft-14;b.setAttribute('aria-pressed',on)}
  $('qno').textContent='Question '+(i+1);$('qty').textContent=(x.type==='mcq'?'Single correct option':'Numerical value')+'. Marks: +4, −1';
  const a=S.ans[i];
  $('qb').innerHTML=`<div class="mx">${tex(x.q)}</div>`+(x.type==='mcq'?`<div class="opts" role="radiogroup" aria-label="Options">${x.opts.map((o,k)=>{const l='ABCD'[k];return `<label class="opt"><input type="radio" name="o" value="${l}" ${a===l?'checked':''}><b>(${l})</b><span class="mx">${tex(o)}</span></label>`}).join('')}</div>`
@@ -167,15 +170,15 @@ $('savem').onclick=()=>{const v=picked();if(v==null)return flash('Choose or ente
 $('clear').onclick=()=>{S.ans[S.cur]=null;S.mark[S.cur]=0;draw()};
 $('mark').onclick=()=>{S.mark[S.cur]=1;go(S.cur+1)};
 $('back').onclick=()=>go(S.cur-1);$('next').onclick=()=>go(S.cur+1);
-$('tA').onclick=()=>go(inSec('A')[0]);$('tB').onclick=()=>go(inSec('B')[0]);
+$('tabs').onclick=e=>{const b=e.target.closest('[data-k]');if(b)go(groups().find(g=>g.k===b.dataset.k).list[0])};
 $('pal').onclick=e=>{const b=e.target.closest('[data-i]');if(b)go(+b.dataset.i)};
 $('palbtn').onclick=()=>$('side').classList.add('on');$('palx').onclick=()=>$('side').classList.remove('on');
 
 function clock(){const left=Math.max(0,Math.ceil((S.end-Date.now())/1000));$('clock').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');$('clock').classList.toggle('low',left<=300);
  if(left<=0){clearInterval(tick);send(true)}}
-function run(){show('exam');$('cn').textContent=S.name;$('cr').textContent=S.batch==='Guest'?'Guest':'Batch '+S.batch;since=Date.now();draw();clearInterval(tick);tick=setInterval(clock,500);clock()}
+function run(){show('exam');$('tabs').innerHTML=groups().map(g=>`<button type="button" data-k="${g.k}">${g.name}</button>`).join('');$('cn').textContent=S.name;$('cr').textContent=S.batch==='Guest'?'Guest':'Batch '+S.batch;since=Date.now();draw();clearInterval(tick);tick=setInterval(clock,500);clock()}
 $('submit').onclick=()=>{$('side').classList.remove('on');const row=(n,l)=>{const c=count(l);return `<tr><td>${n}</td><td>${c.an+c.am}</td><td>${c.na}</td><td>${c.mr}</td><td>${c.nv}</td></tr>`};
- $('sum').innerHTML=`<table><thead><tr><th>Section</th><th>Answered</th><th>Not answered</th><th>Marked, no answer</th><th>Not visited</th></tr></thead><tbody>${row('A',inSec('A'))}${row('B',inSec('B'))}</tbody></table>`;
+ $('sum').innerHTML=`<table><thead><tr><th>Section</th><th>Answered</th><th>Not answered</th><th>Marked, no answer</th><th>Not visited</th></tr></thead><tbody>${groups().map(g=>row(g.sub?g.name:g.sec,g.list)).join('')}</tbody></table>`;
  $('dmsg').textContent="You can't change your answers after submitting.";$('no').hidden=false;$('yes').textContent='Yes, submit';$('dlg').showModal()};
 $('no').onclick=()=>$('dlg').close();$('yes').onclick=()=>send(false);
 $('dlg').addEventListener('cancel',e=>{if(busy||$('no').hidden)e.preventDefault()});
@@ -196,19 +199,19 @@ async function notes(){const r=R;if(!r.nk)return;
  try{const f=await fetch('notes/'+T.id+'.json',{cache:'no-cache'}).then(x=>x.json()),k=await crypto.subtle.importKey('raw',Uint8Array.from(r.nk.match(/../g),h=>parseInt(h,16)),'AES-GCM',false,['decrypt']);
   const n=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(f.iv)},k,b64(f.data))));if(R!==r)return;N=n;plan();list()}catch(e){console.error(e)}}
 const short=s=>s<60?s+' s':Math.floor(s/60)+' min'+(s%60?' '+s%60+' s':'');
-function plan(){const by={},slow=[];for(const x of R.items){if(x.state!=='correct')(by[x.topic]=by[x.topic]||[]).push(x);else if(x.time>1.5*N[x.id-1].t)slow.push(x.id)}
+function plan(){const by={},slow=[],top=T.full?25:5;for(const x of R.items){const h=T.questions[x.id-1].sub||x.topic;if(x.state!=='correct')(by[h]=by[h]||[]).push(x);else if(x.time>1.5*N[x.id-1].t)slow.push(x.id)}
  const g=Object.entries(by).sort((a,b)=>b[1].length-a[1].length),tot=N.reduce((a,n)=>a+n.t,0);
- $('plan').innerHTML=`<h2>What to revise</h2><div class="plan">${g.map(([t,l])=>`<h3>${esc(t)}: ${l.length} to go over</h3><ul>${l.slice(0,5).map(x=>`<li>${tex(N[x.id-1].r)} (Q${x.id}, ${x.state==='wrong'?'wrong':'left blank'})</li>`).join('')}${l.length>5?`<li>${l.length-5} more in the solutions below</li>`:''}</ul>`).join('')||'<p>You got everything right. Nothing to revise here.</p>'}${slow.length?`<p><b>Right, but slow:</b> Q${slow.join(', Q')}. Practise the shortcut for these.</p>`:''}<p><b>Time:</b> you used ${mmss(R.seconds)}. A well-prepared student needs about ${Math.round(tot/60)} minutes for this paper.</p></div>`}
+ $('plan').innerHTML=`<h2>What to revise</h2><div class="plan">${g.map(([t,l])=>`<h3>${esc(t)}: ${l.length} to go over</h3><ul>${l.slice(0,top).map(x=>`<li>${T.full?'<b>'+esc(x.topic)+':</b> ':''}${tex(N[x.id-1].r)} (Q${x.id}, ${x.state==='wrong'?'wrong':'left blank'})</li>`).join('')}${l.length>top?`<li>${l.length-top} more in the solutions below</li>`:''}</ul>`).join('')||'<p>You got everything right. Nothing to revise here.</p>'}${slow.length?`<p><b>Right, but slow:</b> Q${slow.join(', Q')}. Practise the shortcut for these.</p>`:''}<p><b>Time:</b> you used ${mmss(R.seconds)}. A well-prepared student needs about ${Math.round(tot/60)} minutes for this paper.</p></div>`}
 const mmss=s=>Math.floor(s/60)+' min '+Math.round(s%60)+' s';
 function result(){show('result');
  $('rh').textContent='Your result, '+R.name;$('rsub').textContent=T.title+'. Your score has been recorded.';
  $('score').innerHTML=`<div class="big">Score<b>${R.score}</b>out of ${R.max}</div><dl>${[['Correct',R.correct],['Wrong',R.wrong],['Left blank',R.blank],['Accuracy',R.accuracy+'%'],['Marks lost',R.wrong],['Time',mmss(R.seconds)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
- $('secs').innerHTML=`<table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Score</th></tr></thead><tbody>${['A','B'].map(s=>{const l=R.items.filter(x=>T.questions[x.id-1].sec===s),n=k=>l.filter(x=>x.state===k).length;return `<tr><td>${s}</td><td>${n('correct')}</td><td>${n('wrong')}</td><td>${n('blank')}</td><td>${4*n('correct')-n('wrong')}</td></tr>`}).join('')}</tbody></table>`;
+ $('secs').innerHTML=`<table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Score</th></tr></thead><tbody>${groups().map(g=>{const s=g.sub?g.name:g.sec,l=R.items.filter(x=>g.list.includes(x.id-1)),n=k=>l.filter(x=>x.state===k).length;return `<tr><td>${s}</td><td>${n('correct')}</td><td>${n('wrong')}</td><td>${n('blank')}</td><td>${4*n('correct')-n('wrong')}</td></tr>`}).join('')}</tbody></table>`;
  N=null;$('plan').innerHTML='';list();notes()}
 function list(){$('filt').innerHTML=[['all','All'],['wrong','Wrong'],['blank','Left blank'],['correct','Correct']].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${flt===k}">${n} (${k==='all'?R.items.length:R.items.filter(x=>x.state===k).length})</button>`).join('');
  const L=R.items.filter(x=>flt==='all'||x.state===flt);
  $('rev').innerHTML=L.map(x=>{const y=T.questions[x.id-1],n=N&&N[x.id-1],tip=x.tip||(n&&n.s)||'',st=x.state==='correct'?'<span class="ok">Correct, +4</span>':x.state==='wrong'?'<span class="bad">Wrong, −1</span>':'<span>Left blank, 0</span>';
- return `<article class="rv"><header><b>Question ${x.id}</b><span>${esc(x.topic)}</span>${st}<span>${mmss(x.time||0)}</span></header><div class="in"><div class="mx">${tex(y.q)}</div>${y.type==='mcq'?`<ul>${y.opts.map((o,k)=>{const l='ABCD'[k];return `<li class="mx ${l===x.ans?'right':l===x.given?'mine':''}"><b>(${l})</b> ${tex(o)}${l===x.ans?' <span class="ok">correct answer</span>':l===x.given?' <span class="bad">your answer</span>':''}</li>`}).join('')}</ul>`:`<p><span class="ok">Correct answer: ${esc(x.ans)}</span>${x.given!=null?`. Your answer: ${esc(x.given)}`:''}</p>`}${n?`<div class="nt sol"><b>Concepts used</b><ul>${n.c.map(c=>`<li>${tex(c)}</li>`).join('')}</ul><b>${/^ic-/.test(T.id)?'Formulas and key facts':'Formulas'}</b><div class="fm">${n.f.map(f=>`<span class="f">${tex(f)}</span>`).join('')}</div></div>`:''}<div class="sol"><b>Solution</b>${x.sol.map(s=>`<p>${tex(s)}</p>`).join('')}${n&&n.d?`<div>${n.d}</div>`:''}${tip?`<div class="tip"><b>${n?'JEE shortcut':'Shortcut or watch-out'}:</b> ${tex(tip)}${n?`<br><b>Why it works:</b> ${tex(n.w)}`:''}</div>`:''}${n?`<p class="tm"><b>Time it should take:</b> about ${short(n.t)}. You spent ${mmss(x.time||0)}.</p><div class="rvs ${x.state==='correct'?'':'need'}"><b>${x.state==='correct'?'To strengthen this':"Couldn't solve it? Revise this first"}:</b> ${tex(n.r)}</div>`:''}</div></div></article>`}).join('')||'<p>No questions here.</p>'}
+ return `<article class="rv"><header><b>Question ${x.id}</b><span>${esc(x.topic)}</span>${st}<span>${mmss(x.time||0)}</span></header><div class="in"><div class="mx">${tex(y.q)}</div>${y.type==='mcq'?`<ul>${y.opts.map((o,k)=>{const l='ABCD'[k];return `<li class="mx ${l===x.ans?'right':l===x.given?'mine':''}"><b>(${l})</b> ${tex(o)}${l===x.ans?' <span class="ok">correct answer</span>':l===x.given?' <span class="bad">your answer</span>':''}</li>`}).join('')}</ul>`:`<p><span class="ok">Correct answer: ${esc(x.ans)}</span>${x.given!=null?`. Your answer: ${esc(x.given)}`:''}</p>`}${n?`<div class="nt sol"><b>Concepts used</b><ul>${n.c.map(c=>`<li>${tex(c)}</li>`).join('')}</ul><b>${/^ic-/.test(T.id)||y.sub==='Chemistry'?'Formulas and key facts':'Formulas'}</b><div class="fm">${n.f.map(f=>`<span class="f">${tex(f)}</span>`).join('')}</div></div>`:''}<div class="sol"><b>Solution</b>${x.sol.map(s=>`<p>${tex(s)}</p>`).join('')}${n&&n.d?`<div>${n.d}</div>`:''}${tip?`<div class="tip"><b>${n?'JEE shortcut':'Shortcut or watch-out'}:</b> ${tex(tip)}${n?`<br><b>Why it works:</b> ${tex(n.w)}`:''}</div>`:''}${n?`<p class="tm"><b>Time it should take:</b> about ${short(n.t)}. You spent ${mmss(x.time||0)}.</p><div class="rvs ${x.state==='correct'?'':'need'}"><b>${x.state==='correct'?'To strengthen this':"Couldn't solve it? Revise this first"}:</b> ${tex(n.r)}</div>`:''}</div></div></article>`}).join('')||'<p>No questions here.</p>'}
 $('filt').onclick=e=>{const f=e.target.dataset.f;if(f){flt=f;list()}};
 $('again').onclick=()=>{R=null;flt='all';$('agree').checked=false;show('start')};
 $('login').onsubmit=e=>{e.preventDefault();const n=$('name').value.trim(),b=$('batch').value;
@@ -220,6 +223,7 @@ for(const b of SM.batches)$('batch').add(new Option(b,b),1+SM.batches.indexOf(b)
  try{if(!/^[a-z0-9-]{1,30}$/.test(id))throw 0;const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;T=await r.json()}
  catch(e){$('title').textContent='Test not found';$('lerr').innerHTML='This test could not load. <a href="./">See all tests</a>';return}
  $('begin').disabled=false;document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;$('nA').textContent=inSec('A').length;$('nB').textContent=inSec('B').length;
+ if(T.full){$('kind').textContent='Full-length practice test, JEE Main pattern: Mathematics, Physics and Chemistry';$('each').textContent='The test has three subjects, and you can move between them at any time. In each subject: '}
  let o=null;try{o=JSON.parse(localStorage.getItem(KEY()))}catch(e){}
  if(o&&o.batch&&o.ans&&o.ans.length===T.questions.length){S=o;run()}})();
 }

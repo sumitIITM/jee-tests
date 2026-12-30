@@ -1,0 +1,894 @@
+{
+ "id": "fl-1",
+ "title": "JEE Full Test 1",
+ "subject": "Maths, Physics and Chemistry",
+ "minutes": 180,
+ "full": true,
+ "questions": [
+  {
+   "id": 1,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "On the set $A=\\{1,2,3,4,5,6\\}$, a relation $R$ is defined by: $a\\,R\\,b$ if $a-b$ is divisible by 3 or $a+b=7$. Then $R$ is",
+   "opts": [
+    "reflexive and symmetric but not transitive",
+    "symmetric and transitive but not reflexive",
+    "an equivalence relation",
+    "reflexive and transitive but not symmetric"
+   ]
+  },
+  {
+   "id": 2,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A ray of light from $(2,3)$ is reflected by the $x$-axis and then passes through $(7,2)$. The equation of the reflected ray is",
+   "opts": [
+    "$x+5y-17=0$",
+    "$x-y-5=0$",
+    "$x+y-5=0$",
+    "$x-y+5=0$"
+   ]
+  },
+  {
+   "id": 3,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The sum of the infinite series $\\displaystyle\\sum_{n=1}^{\\infty}\\tan^{-1}\\!\\left(\\frac{2}{n^2}\\right)$ is",
+   "opts": [
+    "$\\dfrac{3\\pi}{4}$",
+    "$\\dfrac{\\pi}{2}$",
+    "$\\pi$",
+    "$\\dfrac{\\pi}{4}$"
+   ]
+  },
+  {
+   "id": 4,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of points in $(-4,6)$ where $f(x)=(x^2-1)\\,|x^2-6x+5|+|\\sin x|$ is not differentiable is",
+   "opts": [
+    "6",
+    "3",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": 5,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A fair die is rolled. If it shows 1 or 2, two balls are drawn together from box P, which has 4 white and 2 black balls. Otherwise two balls are drawn together from box Q, which has 3 white and 3 black balls. If the balls drawn are of different colours, the probability that they came from box P is",
+   "opts": [
+    "$\\dfrac{9}{13}$",
+    "$\\dfrac{8}{45}$",
+    "$\\dfrac{8}{17}$",
+    "$\\dfrac{4}{13}$"
+   ]
+  },
+  {
+   "id": 6,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $z_1,z_2,z_3$ be the non-zero solutions of $z^2=4\\bar z$, and let $w$ be a complex number with $|w-3-4i|=2$. The greatest value of $|w-z_1|^2+|w-z_2|^2+|w-z_3|^2$ is",
+   "opts": [
+    "195",
+    "147",
+    "123",
+    "75"
+   ]
+  },
+  {
+   "id": 7,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A curve passing through $(1,0)$ satisfies $\\dfrac{dy}{dx}=\\dfrac{1}{xy+x^2y^3}$. The value of $x$ on this curve when $y=1$ is",
+   "opts": [
+    "$\\dfrac{e}{e-1}$",
+    "$\\dfrac{\\sqrt e}{\\sqrt e+1}$",
+    "$\\dfrac{\\sqrt e}{\\sqrt e-1}$",
+    "$\\dfrac{\\sqrt e-1}{\\sqrt e}$"
+   ]
+  },
+  {
+   "id": 8,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $\\alpha,\\beta$ be the roots of $x^2-6x+4=0$ and $S_n=\\alpha^n+\\beta^n$. The value of $\\dfrac{S_{12}+16S_8}{7S_{10}}$ is",
+   "opts": [
+    "$\\dfrac{16}{7}$",
+    "28",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": 9,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The value of $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{|x|\\cos x+\\sin^2x}{1+3^{\\sin x}}\\,dx$ is",
+   "opts": [
+    "$\\dfrac{\\pi}{2}-1$",
+    "$\\dfrac{3\\pi}{2}-2$",
+    "$\\dfrac{3\\pi}{4}+1$",
+    "$\\dfrac{3\\pi}{4}-1$"
+   ]
+  },
+  {
+   "id": 10,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The value of $\\displaystyle\\sum_{r=1}^{10} r\\,{}^{10}C_r\\,{}^{20}C_{r+5}$ is",
+   "opts": [
+    "$10\\,{}^{30}C_{15}$",
+    "$10\\,{}^{29}C_{15}$",
+    "$15\\,{}^{29}C_{15}$",
+    "$10\\,{}^{29}C_{16}$"
+   ]
+  },
+  {
+   "id": 11,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\lim_{x\\to0}\\frac{(1+2x)^{1/x}-e^2+2e^2x}{x^2}$ is equal to",
+   "opts": [
+    "$\\dfrac{8e^2}{3}$",
+    "$2e^2$",
+    "$\\dfrac{11e^2}{6}$",
+    "$\\dfrac{14e^2}{3}$"
+   ]
+  },
+  {
+   "id": 12,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A hyperbola has the same foci as the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ and its eccentricity is 2. The length of its latus rectum is",
+   "opts": [
+    "12",
+    "$4\\sqrt3$",
+    "6",
+    "24"
+   ]
+  },
+  {
+   "id": 13,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A continuous function satisfies $f(x)=x^2+\\displaystyle\\int_0^1(x+t)f(t)\\,dt$. The value of $f(0)$ is",
+   "opts": [
+    "$\\dfrac{17}{6}$",
+    "$-5$",
+    "$-\\dfrac{41}{6}$",
+    "$-\\dfrac{17}{6}$"
+   ]
+  },
+  {
+   "id": 14,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The area (in square units) of the region $\\{(x,y):x^2\\le y\\le 6-|x|\\}$ is",
+   "opts": [
+    "$\\dfrac{44}{3}$",
+    "$\\dfrac{52}{3}$",
+    "$\\dfrac{125}{6}$",
+    "$\\dfrac{22}{3}$"
+   ]
+  },
+  {
+   "id": 15,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A chord of the circle $x^2+y^2=16$ subtends a right angle at the point $(2,0)$. The locus of the mid-point of the chord is a circle of radius",
+   "opts": [
+    "$\\sqrt5$",
+    "$\\sqrt7$",
+    "$2\\sqrt2$",
+    "$\\sqrt6$"
+   ]
+  },
+  {
+   "id": 16,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The mean and variance of 10 observations are 12 and 9. Later it was found that one observation, 17, had been wrongly recorded as 7. The correct variance is",
+   "opts": [
+    "33",
+    "9",
+    "8",
+    "10"
+   ]
+  },
+  {
+   "id": 17,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The system $x+y+z=6,\\ \\ x+2y+3z=14,\\ \\ 2x+5y+\\lambda z=\\mu$ has infinitely many solutions. The value of $\\lambda+\\mu$ is",
+   "opts": [
+    "36",
+    "28",
+    "44",
+    "50"
+   ]
+  },
+  {
+   "id": 18,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $\\vec a=\\hat i+2\\hat j+2\\hat k$ and $\\vec b=2\\hat i-\\hat j$. A vector $\\vec c$ satisfies $\\vec a\\times\\vec c=\\vec b$ and $\\vec a\\cdot\\vec c=4$. The value of $3|\\vec c|^2+[\\vec a\\ \\vec b\\ \\vec c]$ is",
+   "opts": [
+    "12",
+    "2",
+    "$-5$",
+    "7"
+   ]
+  },
+  {
+   "id": 19,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The sum of all solutions of $2\\cos^2x+3\\sin x=0$ in $[0,4\\pi]$ is",
+   "opts": [
+    "$3\\pi$",
+    "$10\\pi$",
+    "$8\\pi$",
+    "$6\\pi$"
+   ]
+  },
+  {
+   "id": 20,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $A$ be a $3\\times3$ matrix with $|A|=2$. If $\\big|\\,\\mathrm{adj}\\big(3\\,\\mathrm{adj}(2A)\\big)\\big|=2^m\\,3^n$, then $m+n$ equals",
+   "opts": [
+    "14",
+    "16",
+    "22",
+    "19"
+   ]
+  },
+  {
+   "id": 21,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The sequences $5,8,11,\\dots$ and $4,11,18,\\dots$ have 100 terms each. The sum of all the terms common to both is ______."
+  },
+  {
+   "id": 22,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of 5-digit numbers with distinct digits that can be formed from $0,1,2,3,4,5,6$ and are divisible by 3 is ______."
+  },
+  {
+   "id": 23,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of integers $a$ for which $x^3-3x^2-9x+a=0$ has two distinct positive roots and one negative root is ______."
+  },
+  {
+   "id": 24,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The normal to the parabola $y^2=8x$ at $P(2,4)$ meets the parabola again at $Q$. If $O$ is the vertex, the area of triangle $OPQ$ (in square units) is ______."
+  },
+  {
+   "id": 25,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "Let $L$ be the line $\\dfrac{x-1}{1}=\\dfrac{y}{2}=\\dfrac{z-2}{2}$ and $B$ the point $(1,0,2)$ on it. If $A'$ is the mirror image of $A(5,4,5)$ in $L$ and the area of triangle $ABA'$ is $\\Delta$, then $\\Delta^2$ equals ______."
+  },
+  {
+   "id": 26,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The stopping potential for a metal is $V_0$ with light of wavelength $\\lambda$ and $5V_0$ with light of wavelength $\\dfrac\\lambda2$. The threshold wavelength of the metal is",
+   "opts": [
+    "$\\dfrac{5\\lambda}{4}$",
+    "$\\dfrac{4\\lambda}{3}$",
+    "$\\dfrac{3\\lambda}{2}$",
+    "$4\\lambda$"
+   ]
+  },
+  {
+   "id": 27,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A solid sphere is released from rest on an incline of $45^\\circ$. The coefficients of static and kinetic friction are both 0.2. The acceleration of its centre is ($g=10\\ \\mathrm{m/s^2}$)",
+   "opts": [
+    "$\\dfrac{10\\sqrt2}{3}\\ \\mathrm{m/s^2}$",
+    "$4\\sqrt2\\ \\mathrm{m/s^2}$",
+    "$5\\sqrt2\\ \\mathrm{m/s^2}$",
+    "$\\dfrac{25\\sqrt2}{7}\\ \\mathrm{m/s^2}$"
+   ]
+  },
+  {
+   "id": 28,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A solid cylinder of mass $M$ rolls without slipping on level ground. As shown, one light spring of force constant $k$ joins its axis to a wall, and an identical spring joins its topmost point to the wall. Both springs are horizontal and unstretched at equilibrium. The angular frequency of small oscillations is<svg viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"A cylinder on rough ground. One spring joins its centre to a wall on the left, another joins its topmost point to the same wall\" style=\"display:block;width:100%;max-width:360px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M30 10V170H340\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"3\" /><circle cx=\"250\" cy=\"110\" r=\"60\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.4\"/><circle cx=\"250\" cy=\"110\" r=\"4\" fill=\"#1f2529\"/><circle cx=\"250\" cy=\"50\" r=\"4\" fill=\"#1f2529\"/><path d=\"M30 110H60L67 119L79 101L91 119L103 101L115 119L127 101L139 119L151 101L160 110H250\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2\" /><path d=\"M30 50H60L67 59L79 41L91 59L103 41L115 59L127 41L139 59L151 41L160 50H250\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2\" /><text x=\"100\" y=\"92\" >k</text><text x=\"100\" y=\"32\" >k</text><text x=\"262\" y=\"115\" >M</text></svg>",
+   "opts": [
+    "$\\sqrt{\\dfrac{10k}{3M}}$",
+    "$\\sqrt{\\dfrac{5k}{M}}$",
+    "$\\sqrt{\\dfrac{2k}{M}}$",
+    "$\\sqrt{\\dfrac{4k}{3M}}$"
+   ]
+  },
+  {
+   "id": 29,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In a resonance tube experiment with a tuning fork of frequency 500 Hz, the first two resonances occur when the air column is 16.0 cm and 50.0 cm long. The speed of sound and the end correction are",
+   "opts": [
+    "$340\\ \\mathrm{m/s}$ and $2.0\\ \\mathrm{cm}$",
+    "$320\\ \\mathrm{m/s}$ and $1.0\\ \\mathrm{cm}$",
+    "$340\\ \\mathrm{m/s}$ and $1.0\\ \\mathrm{cm}$",
+    "$330\\ \\mathrm{m/s}$ and $0.5\\ \\mathrm{cm}$"
+   ]
+  },
+  {
+   "id": 30,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A uniform rod of mass $2m$ and length $L$ rests on a smooth horizontal table. A particle of mass $m$ moving on the table at right angles to the rod hits one end and sticks to it. The fraction of the initial kinetic energy that is lost is",
+   "opts": [
+    "$\\dfrac12$",
+    "$\\dfrac23$",
+    "$\\dfrac15$",
+    "$\\dfrac13$"
+   ]
+  },
+  {
+   "id": 31,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In a Young's double slit experiment, the two slits alone give intensities $4I$ and $I$ at the centre of the screen. A thin transparent sheet of refractive index 1.5 and thickness $\\dfrac{2\\lambda}{3}$ is now placed over one slit. Absorption is negligible. The ratio of the intensity at the centre to the maximum intensity on the screen is",
+   "opts": [
+    "$\\dfrac59$",
+    "$\\dfrac14$",
+    "$\\dfrac79$",
+    "$\\dfrac13$"
+   ]
+  },
+  {
+   "id": 32,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A wide tank holds a layer of water 1.0 m deep with a layer of oil 1.0 m deep floating on it. The relative density of the oil is 0.8. Water starts to come out of a small hole at the bottom with a speed of ($g=10\\ \\mathrm{m/s^2}$)",
+   "opts": [
+    "$2\\sqrt5\\ \\mathrm{m/s}$",
+    "$4\\ \\mathrm{m/s}$",
+    "$6\\ \\mathrm{m/s}$",
+    "$2\\sqrt{10}\\ \\mathrm{m/s}$"
+   ]
+  },
+  {
+   "id": 33,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In a series LCR circuit the rms voltages across the resistor, inductor and capacitor are 80 V, 40 V and 100 V. The power factor of the circuit is",
+   "opts": [
+    "0.36, leading",
+    "0.8, leading",
+    "0.8, lagging",
+    "0.6, leading"
+   ]
+  },
+  {
+   "id": 34,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The electric field of a plane electromagnetic wave in vacuum is $\\vec E=90\\cos(kx+\\omega t)\\,\\hat j\\ \\mathrm{V/m}$. The magnetic field, in tesla, is",
+   "opts": [
+    "$-3\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat k$",
+    "$3\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat k$",
+    "$2.7\\times10^{10}\\cos(kx+\\omega t)\\,\\hat k$",
+    "$-3\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat i$"
+   ]
+  },
+  {
+   "id": 35,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two concentric thin conducting shells of radii $R$ and $2R$ each carry a charge $Q$. The inner shell is now connected to earth. The charge that flows from the inner shell to the earth is",
+   "opts": [
+    "$\\dfrac{Q}{2}$",
+    "$2Q$",
+    "$Q$",
+    "$\\dfrac{3Q}{2}$"
+   ]
+  },
+  {
+   "id": 36,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A sphere of radius $R$ has volume charge density $\\rho(r)=\\rho_0\\left(1-\\dfrac{r^2}{R^2}\\right)$ for $r\\le R$ and no charge outside. The electric field is greatest at $r$ equal to",
+   "opts": [
+    "$\\dfrac23R$",
+    "$\\dfrac{\\sqrt5}{3}R$",
+    "$\\sqrt{\\dfrac35}\\,R$",
+    "$R$"
+   ]
+  },
+  {
+   "id": 37,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A projectile is fired horizontally from the surface of a planet of mass $M$ and radius $R$ with speed $\\sqrt{\\dfrac{3GM}{2R}}$. The planet has no atmosphere and its rotation is ignored. The greatest height reached above the surface is",
+   "opts": [
+    "$4R$",
+    "$R$",
+    "$2R$",
+    "$3R$"
+   ]
+  },
+  {
+   "id": 38,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A particle moves in circular orbits under a central force $F=-Cr$, where $C$ is a constant. If Bohr's quantisation of angular momentum applies, the ratio of the frequency of the photon emitted in the transition $n=4\\to1$ to that in $n=2\\to1$ is",
+   "opts": [
+    "5",
+    "2",
+    "3",
+    "$\\dfrac54$"
+   ]
+  },
+  {
+   "id": 39,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "One mole of an ideal monatomic gas is taken round the cycle ABCDA shown. The efficiency of the cycle is<svg viewBox=\"0 0 330 230\" role=\"img\" aria-label=\"p-V diagram: a rectangle A to B to C to D to A with pressures p0 and 3p0 and volumes V0 and 2V0\" style=\"display:block;width:100%;max-width:330px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"pa\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><defs><marker id=\"pb\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#0F4C5C\"/></marker></defs><path d=\"M50 200H305\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" marker-end=\"url(#pa)\"/><path d=\"M50 200V15\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" marker-end=\"url(#pa)\"/><path d=\"M120 160V100\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#pb)\"/><path d=\"M120 50H190\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#pb)\"/><path d=\"M240 50V110\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#pb)\"/><path d=\"M240 160H170\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#pb)\"/><path d=\"M120 160V50H240V160Z\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" /><path d=\"M50 50H120M50 160H120M120 160V200M240 160V200\" fill=\"none\" stroke=\"#87949b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><text x=\"100\" y=\"178\" >A</text><text x=\"103\" y=\"44\" >B</text><text x=\"246\" y=\"44\" >C</text><text x=\"246\" y=\"176\" >D</text><text x=\"17\" y=\"55\" >3p₀</text><text x=\"22\" y=\"165\" >p₀</text><text x=\"112\" y=\"218\" >V₀</text><text x=\"228\" y=\"218\" >2V₀</text><text x=\"312\" y=\"205\" >V</text><text x=\"30\" y=\"20\" >p</text></svg>",
+   "opts": [
+    "$\\dfrac{4}{21}$",
+    "$\\dfrac{4}{15}$",
+    "$\\dfrac{2}{21}$",
+    "$\\dfrac{2}{3}$"
+   ]
+  },
+  {
+   "id": 40,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A particle is projected at $20\\ \\mathrm{m/s}$ at $60^\\circ$ above the horizontal. At the instant when its velocity is perpendicular to its initial velocity, the radius of curvature of its path is ($g=10\\ \\mathrm{m/s^2}$)",
+   "opts": [
+    "$\\dfrac{80}{3}\\ \\mathrm m$",
+    "$\\dfrac{80}{3\\sqrt3}\\ \\mathrm m$",
+    "$10\\ \\mathrm m$",
+    "$\\dfrac{40}{3}\\ \\mathrm m$"
+   ]
+  },
+  {
+   "id": 41,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $h$ is Planck's constant and $e$ is the electronic charge, the quantity that has the same dimensions as $\\dfrac{h}{e^2}$ is",
+   "opts": [
+    "$\\mu_0\\varepsilon_0$",
+    "$\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$",
+    "$\\sqrt{\\dfrac{\\varepsilon_0}{\\mu_0}}$",
+    "$\\sqrt{\\dfrac{\\mu_0}{\\varepsilon_0}}$"
+   ]
+  },
+  {
+   "id": 42,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A rod of mass $m$ and length $l$ slides down two smooth vertical conducting rails joined at the top by an uncharged capacitor $C$. A uniform horizontal magnetic field $B$ is perpendicular to the plane of the rails. All resistance is negligible. After the rod is released from rest, its acceleration is",
+   "opts": [
+    "$\\dfrac{mg}{m+B^2l^2C}$, constant",
+    "$g$, constant",
+    "$g$ at first, falling to zero",
+    "$\\dfrac{mg}{m+BlC}$, constant"
+   ]
+  },
+  {
+   "id": 43,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A parallel plate capacitor is charged and then disconnected from the battery. The energy stored is $U$. A dielectric slab of dielectric constant 3, with thickness equal to half the plate separation and the same area as the plates, is slowly inserted. The work done by the external agent is",
+   "opts": [
+    "$-\\dfrac U2$",
+    "$+\\dfrac U3$",
+    "$-\\dfrac{2U}{3}$",
+    "$-\\dfrac U3$"
+   ]
+  },
+  {
+   "id": 44,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A small thin spherical shell is placed at the top of a large fixed sphere and disturbed slightly. It rolls down without slipping until it leaves the surface. When it leaves, the line joining the two centres makes an angle $\\theta$ with the vertical, where $\\cos\\theta$ is (the shell is very small compared with the sphere)",
+   "opts": [
+    "$\\dfrac{6}{11}$",
+    "$\\dfrac47$",
+    "$\\dfrac23$",
+    "$\\dfrac{10}{17}$"
+   ]
+  },
+  {
+   "id": 45,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A thin equiconvex lens of refractive index 1.5 has surfaces of radius 20 cm. One surface is silvered. An object is placed 15 cm in front of the unsilvered surface. The image is formed",
+   "opts": [
+    "$7.5$ cm behind the lens, and is virtual",
+    "$60$ cm behind the lens, and is virtual",
+    "$7.5$ cm in front of the lens, and is real",
+    "$30$ cm in front of the lens, and is real"
+   ]
+  },
+  {
+   "id": 46,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A block rests on a rough fixed incline of angle $37^\\circ$, with coefficient of friction 0.5. A horizontal force $F$ pushes it towards the incline. The block stays at rest only if $F$ lies between $F_{min}$ and $F_{max}$. The ratio $\\dfrac{F_{max}}{F_{min}}$ is ______.<br>(Take $\\sin37^\\circ=0.6$ and $\\cos37^\\circ=0.8$)"
+  },
+  {
+   "id": 47,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "Steam at $100^\\circ$C is passed into 100 g of ice at $0^\\circ$C in a container of negligible heat capacity until the mixture is all water at $40^\\circ$C. The mass of steam condensed, in grams, is ______.<br>(Latent heat of fusion $=80$ cal/g, latent heat of vaporisation $=540$ cal/g, specific heat of water $=1$ cal/g$^\\circ$C)"
+  },
+  {
+   "id": 48,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "In the circuit shown, the battery has no internal resistance. The current through the $4\\ \\Omega$ resistor joining B and D, in milliamperes, is ______.<svg viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Bridge circuit. A to B 2 ohm, B to C 4 ohm, A to D 4 ohm, D to C 2 ohm, B to D 4 ohm, with a 10 volt battery across A and C, positive terminal at A\" style=\"display:block;width:100%;max-width:360px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M50.0 100.0L96.3 71.5L103.1 75.6L102.0 59.8L115.5 67.9L114.5 52.1L128.0 60.2L126.9 44.4L133.7 48.5L180.0 20.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"88\" y=\"48\" >2 Ω</text><path d=\"M180.0 20.0L226.3 48.5L225.7 56.4L239.3 48.3L238.2 64.0L251.8 56.0L250.7 71.7L264.3 63.6L263.7 71.5L310.0 100.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"256\" y=\"48\" >4 Ω</text><path d=\"M50.0 100.0L96.3 128.5L95.7 136.4L109.3 128.3L108.2 144.0L121.8 136.0L120.7 151.7L134.3 143.6L133.7 151.5L180.0 180.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"82\" y=\"160\" >4 Ω</text><path d=\"M180.0 180.0L226.3 151.5L233.1 155.6L232.0 139.8L245.5 147.9L244.5 132.1L258.0 140.2L256.9 124.4L263.7 128.5L310.0 100.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"256\" y=\"160\" >2 Ω</text><path d=\"M180.0 20.0L180.0 78.0L173.0 81.7L187.0 89.0L173.0 96.3L187.0 103.7L173.0 111.0L187.0 118.3L180.0 122.0L180.0 180.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"194\" y=\"105\" >4 Ω</text><path d=\"M50 100V225H172M188 225H310V100\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M172 208V242\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2\" /><path d=\"M188 216V234\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"4\" /><text x=\"30\" y=\"98\" >A</text><text x=\"176\" y=\"14\" >B</text><text x=\"318\" y=\"98\" >C</text><text x=\"176\" y=\"200\" >D</text><text x=\"196\" y=\"246\" >10 V</text><text x=\"156\" y=\"220\" >+</text></svg>"
+  },
+  {
+   "id": 49,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A charged particle enters a uniform magnetic field region of width $\\sqrt3$ cm at right angles to its boundary. The field is perpendicular to the velocity, and the radius of the path in the field is 2 cm. A screen parallel to the boundary stands $\\sqrt3$ cm beyond the far edge of the region. The distance, in cm, between the point where the particle hits the screen and the point it would hit with no field is ______."
+  },
+  {
+   "id": 50,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A Zener diode with breakdown voltage 6 V is connected in reverse bias across a load of $1\\ \\mathrm{k\\Omega}$. This combination is joined through a series resistor of $500\\ \\Omega$ to a 16 V supply. The current through the Zener diode, in mA, is ______."
+  },
+  {
+   "id": 51,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The pair of species with the same bond order in which both are paramagnetic is",
+   "opts": [
+    "$\\mathrm{N_2}$ and $\\mathrm{CO}$",
+    "$\\mathrm{O_2^-}$ and $\\mathrm{F_2}$",
+    "$\\mathrm{B_2}$ and $\\mathrm{C_2}$",
+    "$\\mathrm{NO}$ and $\\mathrm{O_2^+}$"
+   ]
+  },
+  {
+   "id": 52,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Liquids X and Y form an ideal solution. A solution of 1 mol X and 2 mol Y has a vapour pressure of 400 mm Hg. When 1 mol X is added to it, the vapour pressure becomes 450 mm Hg at the same temperature. The mole fraction of X in the vapour over the first solution is",
+   "opts": [
+    "0.50",
+    "0.33",
+    "0.67",
+    "0.75"
+   ]
+  },
+  {
+   "id": 53,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "1-Methylcyclohexene is treated with ozone and then with zinc and water. The product is warmed with dilute NaOH. The major final product is",
+   "opts": [
+    "1-acetylcyclopentene",
+    "cyclohex-2-en-1-one",
+    "1-methylcyclohexane-1,2-diol",
+    "2-methylcyclohex-2-en-1-one"
+   ]
+  },
+  {
+   "id": 54,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of basic strength in aqueous solution is",
+   "opts": [
+    "$\\mathrm{(CH_3)_3N}$ &gt; $\\mathrm{(CH_3)_2NH}$ &gt; $\\mathrm{CH_3NH_2}$ &gt; $\\mathrm{NH_3}$",
+    "$\\mathrm{(CH_3)_2NH}$ &gt; $\\mathrm{(CH_3)_3N}$ &gt; $\\mathrm{CH_3NH_2}$ &gt; $\\mathrm{NH_3}$",
+    "$\\mathrm{CH_3NH_2}$ &gt; $\\mathrm{(CH_3)_2NH}$ &gt; $\\mathrm{(CH_3)_3N}$ &gt; $\\mathrm{NH_3}$",
+    "$\\mathrm{(CH_3)_2NH}$ &gt; $\\mathrm{CH_3NH_2}$ &gt; $\\mathrm{(CH_3)_3N}$ &gt; $\\mathrm{NH_3}$"
+   ]
+  },
+  {
+   "id": 55,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Solid $\\mathrm{AgNO_3}$ is added slowly to a solution containing 0.10 M $\\mathrm{Cl^-}$ and 0.010 M $\\mathrm{CrO_4^{2-}}$. The concentration of $\\mathrm{Cl^-}$ left when $\\mathrm{Ag_2CrO_4}$ just starts to precipitate is<br>($K_{sp}$: $\\mathrm{AgCl}=1.8\\times10^{-10}$, $\\mathrm{Ag_2CrO_4}=4.0\\times10^{-12}$)",
+   "opts": [
+    "$2.0\\times10^{-5}$ M",
+    "$9.0\\times10^{-6}$ M",
+    "$1.8\\times10^{-9}$ M",
+    "$4.5\\times10^{-5}$ M"
+   ]
+  },
+  {
+   "id": 56,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "tert-Butyl ethyl ether is treated with one equivalent of concentrated HI. The products are mainly",
+   "opts": [
+    "tert-butyl alcohol and ethyl iodide",
+    "tert-butyl iodide and ethanol",
+    "tert-butyl alcohol and ethanol",
+    "isobutylene and ethyl iodide"
+   ]
+  },
+  {
+   "id": 57,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "At a certain temperature, $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ is 50% dissociated at a total pressure $P$. At the same temperature, dissociation becomes 20% when the total pressure is",
+   "opts": [
+    "$4P$",
+    "$6.25P$",
+    "$8P$",
+    "$2.5P$"
+   ]
+  },
+  {
+   "id": 58,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A white salt gives a colourless gas with dilute sulphuric acid. The gas has a pungent smell and turns acidified potassium dichromate paper green. A solution of the salt in dilute hydrochloric acid, after boiling off the gas, gives a white precipitate with a little ammonia solution, and the precipitate dissolves in excess ammonia. The salt is",
+   "opts": [
+    "$\\mathrm{PbSO_3}$",
+    "$\\mathrm{ZnSO_3}$",
+    "$\\mathrm{ZnCO_3}$",
+    "$\\mathrm{MgSO_3}$"
+   ]
+  },
+  {
+   "id": 59,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Nitrobenzene is treated in sequence with (i) $\\mathrm{Br_2/FeBr_3}$, (ii) $\\mathrm{Sn/HCl}$ and then alkali, (iii) $\\mathrm{NaNO_2/HCl}$ at 273 K, and (iv) warm water. The major final product is",
+   "opts": [
+    "4-bromophenol",
+    "bromobenzene",
+    "2,4,6-tribromophenol",
+    "3-bromophenol"
+   ]
+  },
+  {
+   "id": 60,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The major alkene formed when trans-1-bromo-2-methylcyclohexane is heated with sodium ethoxide in ethanol (E2) is",
+   "opts": [
+    "3-methylcyclohexene",
+    "4-methylcyclohexene",
+    "1-methylcyclohexene",
+    "methylenecyclohexane"
+   ]
+  },
+  {
+   "id": 61,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The complexes that absorb light of the longest and the shortest wavelength among the following are, in that order,<br>(P) $[\\mathrm{Co(CN)_6}]^{3-}$, (Q) $[\\mathrm{Co(NH_3)_6}]^{3+}$, (R) $[\\mathrm{CoF_6}]^{3-}$, (S) $[\\mathrm{Co(H_2O)_6}]^{3+}$",
+   "opts": [
+    "S and Q",
+    "R and Q",
+    "P and R",
+    "R and P"
+   ]
+  },
+  {
+   "id": 62,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of bond dissociation enthalpy of the halogens is",
+   "opts": [
+    "$\\mathrm{Cl_2>F_2>Br_2>I_2}$",
+    "$\\mathrm{F_2>Cl_2>Br_2>I_2}$",
+    "$\\mathrm{Cl_2>Br_2>F_2>I_2}$",
+    "$\\mathrm{Cl_2>Br_2>I_2>F_2}$"
+   ]
+  },
+  {
+   "id": 63,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The total number of isomers, counting linkage isomers, geometrical isomers and optical isomers, possible for the complex ion $[\\mathrm{Co(en)_2Cl(NO_2)}]^+$ is",
+   "opts": [
+    "6",
+    "3",
+    "8",
+    "4"
+   ]
+  },
+  {
+   "id": 64,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "One mole of an ideal monatomic gas at 300 K and 10 atm expands adiabatically against a constant external pressure of 1 atm until its pressure becomes 1 atm. The final temperature is",
+   "opts": [
+    "223 K",
+    "119 K",
+    "300 K",
+    "192 K"
+   ]
+  },
+  {
+   "id": 65,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the second ionisation enthalpy of C, N, O and F is",
+   "opts": [
+    "F &gt; O &gt; N &gt; C",
+    "O &gt; N &gt; F &gt; C",
+    "O &gt; F &gt; N &gt; C",
+    "F &gt; N &gt; O &gt; C"
+   ]
+  },
+  {
+   "id": 66,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of electrons with magnetic quantum number $m_l=0$ in the ground state of a chromium atom ($Z=24$) is",
+   "opts": [
+    "12",
+    "14",
+    "11",
+    "13"
+   ]
+  },
+  {
+   "id": 67,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The gas-phase reaction $\\mathrm{A\\rightarrow2B+C}$ is first order. Starting with pure A at 100 mm Hg, the total pressure is 200 mm Hg after 10 minutes. The total pressure after 30 minutes is",
+   "opts": [
+    "187.5 mm Hg",
+    "275 mm Hg",
+    "262.5 mm Hg",
+    "300 mm Hg"
+   ]
+  },
+  {
+   "id": 68,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "An aqueous ion $\\mathrm{M^{2+}}$ of a 3d metal has a spin-only magnetic moment of 4.90 BM and slowly gives hydrogen gas from dilute acid. The atomic number of M is",
+   "opts": [
+    "23",
+    "24",
+    "25",
+    "26"
+   ]
+  },
+  {
+   "id": 69,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which observation about glucose can't be explained by its open-chain structure?",
+   "opts": [
+    "It gives n-hexane on prolonged heating with HI",
+    "It gives saccharic acid with nitric acid",
+    "Its pentaacetate doesn't react with hydroxylamine",
+    "It gives gluconic acid with bromine water"
+   ]
+  },
+  {
+   "id": 70,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of stereoisomers of hepta-2,5-dien-4-ol, $\\mathrm{CH_3CH{=}CH{-}CH(OH){-}CH{=}CHCH_3}$, is",
+   "opts": [
+    "8",
+    "6",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "id": 71,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "20 mL of a gaseous hydrocarbon needs exactly 130 mL of oxygen for complete combustion and gives 80 mL of carbon dioxide. All volumes are at the same temperature and pressure. The number of hydrogen atoms in one molecule of the hydrocarbon is ______."
+  },
+  {
+   "id": 72,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The EMF of the cell $\\mathrm{Pt\\,|\\,H_2(1\\ atm)\\,|\\,H^+}(aq)\\ ||\\ \\mathrm{Cu^{2+}(0.01\\ M)\\,|\\,Cu}$ is 0.576 V at 298 K. The pH of the solution in the left half-cell is ______.<br>($E^\\circ_{\\mathrm{Cu^{2+}/Cu}}=0.34$ V, $\\dfrac{2.303RT}{F}=0.059$ V)"
+  },
+  {
+   "id": 73,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The volume, in mL, of 0.10 M $\\mathrm{K_2Cr_2O_7}$ needed to react completely with 0.060 mol of ferrous oxalate, $\\mathrm{FeC_2O_4}$, in acidic solution is ______."
+  },
+  {
+   "id": 74,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of species among the following in which all the atoms lie in one plane is ______.<br>$\\mathrm{SF_4}$, $\\mathrm{XeF_4}$, $\\mathrm{BrF_5}$, $\\mathrm{ICl_4^-}$, $\\mathrm{XeO_2F_2}$, $\\mathrm{I_3^-}$, $\\mathrm{SiF_4}$, $\\mathrm{ClF_3}$"
+  },
+  {
+   "id": 75,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of compounds among the following that give a yellow precipitate with iodine and aqueous NaOH is ______.<br>Ethanol, methanol, propanone, pentan-3-one, acetophenone, propanal, butan-2-ol, ethanal"
+  }
+ ]
+}

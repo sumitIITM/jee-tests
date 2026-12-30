@@ -1,6 +1,6 @@
 # SUMIT MASTERCLASS: free JEE tests
 
-Chapter-wise JEE practice tests that run in the browser. Anyone can take them, with no sign-in.
+Chapter-wise and full-length JEE practice tests that run in the browser. Anyone can take them, with no sign-in.
 
 **Take a test:** https://sumitiitm.github.io/jee-tests/
 
@@ -10,6 +10,7 @@ Chapter-wise JEE practice tests that run in the browser. Anyone can take them, w
 | [Dual Nature of Radiation](https://sumitiitm.github.io/jee-tests/test.html?t=dnr-1) | Physics, JEE Main pattern | 25 | 60 min | 100 |
 | [Atoms and Nuclei](https://sumitiitm.github.io/jee-tests/test.html?t=an-1) | Physics, JEE Main pattern | 25 | 60 min | 100 |
 | [Inorganic Chemistry](https://sumitiitm.github.io/jee-tests/test.html?t=ic-1) | Chemistry, JEE Main pattern | 50 | 120 min | 200 |
+| [JEE Full Test 1](https://sumitiitm.github.io/jee-tests/test.html?t=fl-1) | Maths, Physics and Chemistry, JEE Main pattern | 75 | 180 min | 300 |
 
 ## How it works
 

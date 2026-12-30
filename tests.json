@@ -34,5 +34,14 @@
   "questions": 50,
   "minutes": 120,
   "marks": 200
+ },
+ {
+  "id": "fl-1",
+  "title": "JEE Full Test 1",
+  "subject": "Maths, Physics and Chemistry",
+  "pattern": "JEE Main pattern, full syllabus",
+  "questions": 75,
+  "minutes": 180,
+  "marks": 300
  }
 ]
