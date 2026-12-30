@@ -117,10 +117,11 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid 
 .score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);border:1px solid var(--line);margin:18px 0}.score .big{background:var(--teal);color:#fff;padding:20px}.score .big b{display:block;font-size:56px;line-height:1.05}.score dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.score dl div{padding:14px;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}.score dt{font-size:14px}.score dd{margin:0;font-size:24px;font-weight:700}
 .filt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.filt [aria-pressed=true]{background:var(--teal);color:#fff}
 .rv{border:1px solid var(--line);margin:0 0 14px}.rv header{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;background:var(--soft);padding:8px 14px;font-size:15px}.rv .in{padding:12px 14px;line-height:1.75}.ok{color:#1c6b42;font-weight:700}.bad{color:#b23309;font-weight:700}.rv ul{list-style:none;padding:0;margin:10px 0}.rv li{padding:5px 10px;border:1px solid transparent}.rv li.right{background:#e3f2ea;border-color:#23784c}.rv li.mine{background:#fdebe4;border-color:#c23b12}
+.nt{margin-top:10px}.nt ul{margin:4px 0;padding-left:22px;list-style:disc}.nt li{padding:2px 0;border:0}.fm{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.fm span.f{background:var(--soft);border:1px solid var(--line);padding:4px 12px;max-width:100%;overflow-x:auto;overflow-y:hidden}.rvs{border:1px solid var(--line);padding:8px 12px;margin-top:8px}.rvs.need{background:#fdebe4;border-color:#c23b12}.tm{margin:10px 0 0}.plan{border:1px solid var(--line);padding:4px 16px 12px;margin:18px 0}.plan h3{margin:12px 0 2px;font-size:17px}.plan ul{margin:4px 0;padding-left:22px}
 .sol{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}.sol p{margin:4px 0;overflow-x:auto;overflow-y:hidden}.tip{background:#fff6e6;border:1px solid var(--amber);padding:8px 12px;margin-top:8px}
 @media(max-width:600px){.score{grid-template-columns:minmax(0,1fr)}.score dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<main id="result" class="wrap" hidden><h1 id="rh">Your result</h1><div id="rsub"></div><div class="score" id="score"></div><div class="scroll" id="secs"></div><h2>Solutions</h2><div class="filt" id="filt"></div><div id="rev"></div><button class="pri" id="again" type="button">Take it again</button> <a href="./" style="display:inline-block;padding:11px 8px;color:var(--teal);font-weight:700">All tests</a></main>
+<main id="result" class="wrap" hidden><h1 id="rh">Your result</h1><div id="rsub"></div><div class="score" id="score"></div><div class="scroll" id="secs"></div><div id="plan"></div><h2>Solutions</h2><div class="filt" id="filt"></div><div id="rev"></div><button class="pri" id="again" type="button">Take it again</button> <a href="./" style="display:inline-block;padding:11px 8px;color:var(--teal);font-weight:700">All tests</a></main>
 <footer class="foot"><span>SUMIT MASTERCLASS, 9840916685</span><span>Practice test. Not an official exam or an official exam website.</span></footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
@@ -133,7 +134,7 @@ const tex=s=>s.replace(/\$([^$]{1,24})\$([.,;:?)])/g,'<span style="white-space:n
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 // text/plain keeps this a simple request, which Google Apps Script accepts from another site
 const post=async d=>{const r=await fetch(SM.endpoint,{method:'POST',body:JSON.stringify(d)});if(!r.ok)throw new Error('');return r.json()};
-let T=null,S=null,tick=0,busy=false,R=null,flt='all';
+let T=null,S=null,tick=0,busy=false,R=null,flt='all',N=null;
 const KEY=()=>'sm-test-'+T.id;
 const keep=()=>{try{localStorage.setItem(KEY(),JSON.stringify(S))}catch(e){}};
 const drop=()=>{try{localStorage.removeItem(KEY())}catch(e){}};
@@ -189,16 +190,25 @@ async function send(auto){if(busy)return;busy=true;addTime();clearInterval(tick)
  $('dmsg').textContent+=' Your answers are safe on this device. Check your internet and press Try again.';$('yes').textContent='Try again';
  busy=false;$('yes').disabled=false}
 
+// The notes file is locked. Its key comes back with the marks, so nobody can read it before submitting.
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function notes(){const r=R;if(!r.nk)return;
+ try{const f=await fetch('notes/'+T.id+'.json',{cache:'no-cache'}).then(x=>x.json()),k=await crypto.subtle.importKey('raw',Uint8Array.from(r.nk.match(/../g),h=>parseInt(h,16)),'AES-GCM',false,['decrypt']);
+  const n=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(f.iv)},k,b64(f.data))));if(R!==r)return;N=n;plan();list()}catch(e){console.error(e)}}
+const short=s=>s<60?s+' s':Math.floor(s/60)+' min'+(s%60?' '+s%60+' s':'');
+function plan(){const by={},slow=[];for(const x of R.items){if(x.state!=='correct')(by[x.topic]=by[x.topic]||[]).push(x);else if(x.time>1.5*N[x.id-1].t)slow.push(x.id)}
+ const g=Object.entries(by).sort((a,b)=>b[1].length-a[1].length),tot=N.reduce((a,n)=>a+n.t,0);
+ $('plan').innerHTML=`<h2>What to revise</h2><div class="plan">${g.map(([t,l])=>`<h3>${esc(t)}: ${l.length} to go over</h3><ul>${l.slice(0,5).map(x=>`<li>${tex(N[x.id-1].r)} (Q${x.id}, ${x.state==='wrong'?'wrong':'left blank'})</li>`).join('')}${l.length>5?`<li>${l.length-5} more in the solutions below</li>`:''}</ul>`).join('')||'<p>You got everything right. Nothing to revise here.</p>'}${slow.length?`<p><b>Right, but slow:</b> Q${slow.join(', Q')}. Practise the shortcut for these.</p>`:''}<p><b>Time:</b> you used ${mmss(R.seconds)}. A well-prepared student needs about ${Math.round(tot/60)} minutes for this paper.</p></div>`}
 const mmss=s=>Math.floor(s/60)+' min '+Math.round(s%60)+' s';
 function result(){show('result');
  $('rh').textContent='Your result, '+R.name;$('rsub').textContent=T.title+'. Your score has been recorded.';
  $('score').innerHTML=`<div class="big">Score<b>${R.score}</b>out of ${R.max}</div><dl>${[['Correct',R.correct],['Wrong',R.wrong],['Left blank',R.blank],['Accuracy',R.accuracy+'%'],['Marks lost',R.wrong],['Time',mmss(R.seconds)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
  $('secs').innerHTML=`<table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Score</th></tr></thead><tbody>${['A','B'].map(s=>{const l=R.items.filter(x=>T.questions[x.id-1].sec===s),n=k=>l.filter(x=>x.state===k).length;return `<tr><td>${s}</td><td>${n('correct')}</td><td>${n('wrong')}</td><td>${n('blank')}</td><td>${4*n('correct')-n('wrong')}</td></tr>`}).join('')}</tbody></table>`;
- list()}
+ N=null;$('plan').innerHTML='';list();notes()}
 function list(){$('filt').innerHTML=[['all','All'],['wrong','Wrong'],['blank','Left blank'],['correct','Correct']].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${flt===k}">${n} (${k==='all'?R.items.length:R.items.filter(x=>x.state===k).length})</button>`).join('');
  const L=R.items.filter(x=>flt==='all'||x.state===flt);
- $('rev').innerHTML=L.map(x=>{const y=T.questions[x.id-1],st=x.state==='correct'?'<span class="ok">Correct, +4</span>':x.state==='wrong'?'<span class="bad">Wrong, −1</span>':'<span>Left blank, 0</span>';
- return `<article class="rv"><header><b>Question ${x.id}</b><span>${esc(x.topic)}</span>${st}<span>${mmss(x.time||0)}</span></header><div class="in"><div class="mx">${tex(y.q)}</div>${y.type==='mcq'?`<ul>${y.opts.map((o,k)=>{const l='ABCD'[k];return `<li class="mx ${l===x.ans?'right':l===x.given?'mine':''}"><b>(${l})</b> ${tex(o)}${l===x.ans?' <span class="ok">correct answer</span>':l===x.given?' <span class="bad">your answer</span>':''}</li>`}).join('')}</ul>`:`<p><span class="ok">Correct answer: ${esc(x.ans)}</span>${x.given!=null?`. Your answer: ${esc(x.given)}`:''}</p>`}<div class="sol"><b>Solution</b>${x.sol.map(s=>`<p>${tex(s)}</p>`).join('')}${x.tip?`<div class="tip"><b>Shortcut or watch-out:</b> ${tex(x.tip)}</div>`:''}</div></div></article>`}).join('')||'<p>No questions here.</p>'}
+ $('rev').innerHTML=L.map(x=>{const y=T.questions[x.id-1],n=N&&N[x.id-1],tip=x.tip||(n&&n.s)||'',st=x.state==='correct'?'<span class="ok">Correct, +4</span>':x.state==='wrong'?'<span class="bad">Wrong, −1</span>':'<span>Left blank, 0</span>';
+ return `<article class="rv"><header><b>Question ${x.id}</b><span>${esc(x.topic)}</span>${st}<span>${mmss(x.time||0)}</span></header><div class="in"><div class="mx">${tex(y.q)}</div>${y.type==='mcq'?`<ul>${y.opts.map((o,k)=>{const l='ABCD'[k];return `<li class="mx ${l===x.ans?'right':l===x.given?'mine':''}"><b>(${l})</b> ${tex(o)}${l===x.ans?' <span class="ok">correct answer</span>':l===x.given?' <span class="bad">your answer</span>':''}</li>`}).join('')}</ul>`:`<p><span class="ok">Correct answer: ${esc(x.ans)}</span>${x.given!=null?`. Your answer: ${esc(x.given)}`:''}</p>`}${n?`<div class="nt sol"><b>Concepts used</b><ul>${n.c.map(c=>`<li>${tex(c)}</li>`).join('')}</ul><b>${/^ic-/.test(T.id)?'Formulas and key facts':'Formulas'}</b><div class="fm">${n.f.map(f=>`<span class="f">${tex(f)}</span>`).join('')}</div></div>`:''}<div class="sol"><b>Solution</b>${x.sol.map(s=>`<p>${tex(s)}</p>`).join('')}${n&&n.d?`<div>${n.d}</div>`:''}${tip?`<div class="tip"><b>${n?'JEE shortcut':'Shortcut or watch-out'}:</b> ${tex(tip)}${n?`<br><b>Why it works:</b> ${tex(n.w)}`:''}</div>`:''}${n?`<p class="tm"><b>Time it should take:</b> about ${short(n.t)}. You spent ${mmss(x.time||0)}.</p><div class="rvs ${x.state==='correct'?'':'need'}"><b>${x.state==='correct'?'To strengthen this':"Couldn't solve it? Revise this first"}:</b> ${tex(n.r)}</div>`:''}</div></div></article>`}).join('')||'<p>No questions here.</p>'}
 $('filt').onclick=e=>{const f=e.target.dataset.f;if(f){flt=f;list()}};
 $('again').onclick=()=>{R=null;flt='all';$('agree').checked=false;show('start')};
 $('login').onsubmit=e=>{e.preventDefault();const n=$('name').value.trim(),b=$('batch').value;

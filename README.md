@@ -25,6 +25,7 @@ Chapter-wise JEE practice tests that run in the browser. Anyone can take them, w
 | `test.html` | The exam screen, used by every test |
 | `tests.json` | Details shown in the list |
 | `tests/` | One question file per test |
+| `notes/` | Concepts, formulas, diagrams and revision notes, locked until a student submits |
 | `config.js` | Marking script address and batch names |
 
 These are practice tests by SUMIT MASTERCLASS ([sumitmasterclass.in](https://sumitmasterclass.in)). They aren't official exam papers and aren't linked to any exam authority.
