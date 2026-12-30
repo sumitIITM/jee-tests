@@ -1,0 +1,278 @@
+{
+ "id": "an-1",
+ "title": "Atoms and Nuclei",
+ "subject": "Physics",
+ "minutes": 60,
+ "questions": [
+  {
+   "id": 1,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The ratio of the longest wavelength of the Balmer series to the shortest wavelength of the Paschen series of hydrogen is",
+   "opts": [
+    "$5:4$",
+    "$4:5$",
+    "$9:5$",
+    "$5:36$"
+   ]
+  },
+  {
+   "id": 2,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The masses of a proton, a neutron and a helium nucleus are $1.0073$ u, $1.0087$ u and $4.0015$ u. The binding energy per nucleon of helium is nearly<br>(Take $1$ u $=931$ MeV$/c^2$)",
+   "opts": [
+    "$28.4$ MeV",
+    "$14.2$ MeV",
+    "$3.6$ MeV",
+    "$7.1$ MeV"
+   ]
+  },
+  {
+   "id": 3,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The ratio of the radius of the third orbit of He$^+$ to the radius of the second orbit of Li$^{2+}$ is",
+   "opts": [
+    "$27:8$",
+    "$9:4$",
+    "$3:2$",
+    "$8:27$"
+   ]
+  },
+  {
+   "id": 4,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The diagram shows four transitions P, Q, R and S in a hydrogen atom (levels are not to scale). The correct order of the wavelengths emitted is<svg viewBox=\"0 0 400 245\" role=\"img\" aria-label=\"Energy levels n equal to 1 to 5 of hydrogen, not to scale. Arrow P goes from 4 to 3, Q from 5 to 2, R from 3 to 2 and S from 2 to 1.\" style=\"display:block;width:100%;max-width:400px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path d=\"M50 225H360\" stroke=\"#1f2529\" stroke-width=\"1.6\"/><text x=\"8\" y=\"230\">n = 1</text><path d=\"M50 140H360\" stroke=\"#1f2529\" stroke-width=\"1.6\"/><text x=\"8\" y=\"145\">n = 2</text><path d=\"M50 92H360\" stroke=\"#1f2529\" stroke-width=\"1.6\"/><text x=\"8\" y=\"97\">n = 3</text><path d=\"M50 62H360\" stroke=\"#1f2529\" stroke-width=\"1.6\"/><text x=\"8\" y=\"67\">n = 4</text><path d=\"M50 40H360\" stroke=\"#1f2529\" stroke-width=\"1.6\"/><text x=\"8\" y=\"45\">n = 5</text><path d=\"M90 62V89\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#ah)\"/><text x=\"101\" y=\"82.0\" font-weight=\"700\" fill=\"#0F4C5C\">P</text><path d=\"M160 40V137\" stroke=\"#a63c00\" stroke-width=\"2.4\" marker-end=\"url(#ah)\"/><text x=\"171\" y=\"95.0\" font-weight=\"700\" fill=\"#a63c00\">Q</text><path d=\"M230 92V137\" stroke=\"#5b3d96\" stroke-width=\"2.4\" marker-end=\"url(#ah)\"/><text x=\"241\" y=\"121.0\" font-weight=\"700\" fill=\"#5b3d96\">R</text><path d=\"M300 140V222\" stroke=\"#23784c\" stroke-width=\"2.4\" marker-end=\"url(#ah)\"/><text x=\"311\" y=\"187.5\" font-weight=\"700\" fill=\"#23784c\">S</text></svg>",
+   "opts": [
+    "$\\lambda_S>\\lambda_Q>\\lambda_R>\\lambda_P$",
+    "$\\lambda_Q>\\lambda_S>\\lambda_R>\\lambda_P$",
+    "$\\lambda_P>\\lambda_R>\\lambda_Q>\\lambda_S$",
+    "$\\lambda_R>\\lambda_P>\\lambda_S>\\lambda_Q$"
+   ]
+  },
+  {
+   "id": 5,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<b>Statement I:</b> In the gold foil experiment most $\\alpha$ particles go through almost undeflected, because most of an atom is empty space.<br><b>Statement II:</b> An $\\alpha$ particle with zero impact parameter is scattered through $90^\\circ$.<br>Choose the correct option.",
+   "opts": [
+    "Both Statement I and Statement II are true",
+    "Statement I is false but Statement II is true",
+    "Statement I is true but Statement II is false",
+    "Both Statement I and Statement II are false"
+   ]
+  },
+  {
+   "id": 6,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which transition in He$^+$ gives light of the same wavelength as the $n=3$ to $n=2$ transition of hydrogen?",
+   "opts": [
+    "$n=6$ to $n=4$",
+    "$n=3$ to $n=2$",
+    "$n=4$ to $n=2$",
+    "$n=6$ to $n=2$"
+   ]
+  },
+  {
+   "id": 7,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The binding energy per nucleon of $^{17}_{\\ 8}$O is $7.75$ MeV and that of $^{16}_{\\ 8}$O is $7.97$ MeV. The energy needed to remove a neutron from $^{17}_{\\ 8}$O is nearly",
+   "opts": [
+    "$0.22$ MeV",
+    "$7.75$ MeV",
+    "$3.52$ MeV",
+    "$4.23$ MeV"
+   ]
+  },
+  {
+   "id": 8,
+   "sec": "A",
+   "type": "mcq",
+   "q": "When the electron in a hydrogen atom jumps from $n=3$ to $n=2$, its",
+   "opts": [
+    "kinetic energy decreases by $1.89$ eV and potential energy increases by $3.78$ eV",
+    "kinetic energy increases by $1.89$ eV and potential energy decreases by $3.78$ eV",
+    "kinetic energy increases by $3.78$ eV and potential energy decreases by $1.89$ eV",
+    "kinetic energy and potential energy both decrease by $1.89$ eV"
+   ]
+  },
+  {
+   "id": 9,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The radius of a nucleus of mass number $27$ is $3.6$ fm. The mass number of a nucleus of radius $6.0$ fm is",
+   "opts": [
+    "$125$",
+    "$75$",
+    "$45$",
+    "$216$"
+   ]
+  },
+  {
+   "id": 10,
+   "sec": "A",
+   "type": "mcq",
+   "q": "In the reaction $^{10}_{\\ 5}\\text{B}+{}^1_0\\text{n}\\to{}^7_3\\text{Li}+X$, the particle $X$ is",
+   "opts": [
+    "a proton",
+    "a deuteron",
+    "an $\\alpha$ particle",
+    "a positron"
+   ]
+  },
+  {
+   "id": 11,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A proton of kinetic energy $5$ MeV and an $\\alpha$ particle of kinetic energy $10$ MeV approach the same heavy nucleus head-on. The ratio of their distances of closest approach is",
+   "opts": [
+    "$1:2$",
+    "$2:1$",
+    "$1:4$",
+    "$1:1$"
+   ]
+  },
+  {
+   "id": 12,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The graph gives the binding energy per nucleon of nuclei X, Y and Z. Consider these reactions:<br>I: X + X $\\to$ Y<br>II: Y + Y $\\to$ Z<br>III: Z $\\to$ Y + Y<br>IV: Y $\\to$ X + X<br>Energy is released in<svg viewBox=\"0 0 420 265\" role=\"img\" aria-label=\"Binding energy per nucleon against mass number. Nucleus X has mass number 30 and 5.0 MeV, Y has 60 and 8.5 MeV, and Z has 120 and 8.0 MeV.\" style=\"display:block;width:100%;max-width:420px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M60 215H405\"/><path stroke=\"#1f2529\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#ah)\" d=\"M60 215V18\"/>\n<path d=\"M66 205C80 150 95 122 130 115C165 85 180 51 200 45C240 40 300 51 340 55S384 61 396 63\" stroke=\"#0F4C5C\" stroke-width=\"2.6\" fill=\"none\"/>\n<path d=\"M130 215V115H60M200 215V45H60M340 215V55H60\" stroke=\"#87949b\" stroke-dasharray=\"4 4\" fill=\"none\"/>\n<g fill=\"#C9500B\"><circle cx=\"130\" cy=\"115\" r=\"5\"/><circle cx=\"200\" cy=\"45\" r=\"5\"/><circle cx=\"340\" cy=\"55\" r=\"5\"/></g>\n<text x=\"138\" y=\"130\" font-weight=\"700\">X</text><text x=\"196\" y=\"36\" font-weight=\"700\">Y</text><text x=\"346\" y=\"46\" font-weight=\"700\">Z</text>\n<text x=\"54\" y=\"120\" text-anchor=\"end\">5.0</text><text x=\"54\" y=\"42\" text-anchor=\"end\">8.5</text><text x=\"54\" y=\"64\" text-anchor=\"end\">8.0</text>\n<text x=\"130\" y=\"233\" text-anchor=\"middle\">30</text><text x=\"200\" y=\"233\" text-anchor=\"middle\">60</text><text x=\"340\" y=\"233\" text-anchor=\"middle\">120</text>\n<text x=\"405\" y=\"255\" text-anchor=\"end\">Mass number</text><text x=\"70\" y=\"14\">Binding energy per nucleon (MeV)</text></svg>",
+   "opts": [
+    "I and II only",
+    "I and III only",
+    "II and IV only",
+    "III and IV only"
+   ]
+  },
+  {
+   "id": 13,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The ratio of the time period of the electron in the second orbit of hydrogen to that in the fourth orbit of He$^+$ is",
+   "opts": [
+    "$1:8$",
+    "$1:4$",
+    "$1:2$",
+    "$2:1$"
+   ]
+  },
+  {
+   "id": 14,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The first line of the Lyman series of a hydrogen-like ion has photon energy $91.8$ eV. The wavelength of the first line of its Balmer series is nearly<br>(Ground state energy of hydrogen $=-13.6$ eV, $hc=1240$ eV nm)",
+   "opts": [
+    "$73$ nm",
+    "$219$ nm",
+    "$656$ nm",
+    "$13.5$ nm"
+   ]
+  },
+  {
+   "id": 15,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A nucleus of mass number $224$, at rest, emits an $\\alpha$ particle. The energy released in the decay is $5.6$ MeV. The kinetic energy of the $\\alpha$ particle is nearly",
+   "opts": [
+    "$5.6$ MeV",
+    "$0.1$ MeV",
+    "$5.3$ MeV",
+    "$5.5$ MeV"
+   ]
+  },
+  {
+   "id": 16,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Consider these statements about the nuclear force between two nucleons:<br>(P) It is nearly the same for p-p, n-n and p-n pairs.<br>(Q) At a separation of about $1$ fm it is much stronger than the electric force between two protons.<br>(R) It is attractive at all separations.<br>(S) A nucleon in a large nucleus is attracted only by its near neighbours.<br>The correct statements are",
+   "opts": [
+    "P and Q only",
+    "P, Q and S only",
+    "Q, R and S only",
+    "P, Q, R and S"
+   ]
+  },
+  {
+   "id": 17,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The ratio of the orbital magnetic moment of the electron in the third orbit of hydrogen to that in the second orbit of He$^+$ is",
+   "opts": [
+    "$9:4$",
+    "$3:4$",
+    "$9:2$",
+    "$3:2$"
+   ]
+  },
+  {
+   "id": 18,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A nuclear power plant gives $400$ MW of electric power at an efficiency of $25\\%$. Each fission of $^{235}$U releases $200$ MeV. The mass of $^{235}$U used in one day is nearly<br>(Take $N_A=6\\times10^{23}$ mol$^{-1}$ and $e=1.6\\times10^{-19}$ C)",
+   "opts": [
+    "$0.42$ kg",
+    "$0.11$ kg",
+    "$1.7$ kg",
+    "$6.8$ kg"
+   ]
+  },
+  {
+   "id": 19,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A nucleus at rest breaks into two parts that fly apart with speeds in the ratio $8:1$. The ratio of the radii of the two parts, in the same order, is",
+   "opts": [
+    "$2:1$",
+    "$1:2$",
+    "$1:8$",
+    "$1:4$"
+   ]
+  },
+  {
+   "id": 20,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Samples A and B have equal numbers of radioactive nuclei at the start. Their half-lives are $2$ hours and $4$ hours. After $8$ hours, the ratio of undecayed nuclei of A to those of B is",
+   "opts": [
+    "$1:4$",
+    "$1:2$",
+    "$1:16$",
+    "$5:4$"
+   ]
+  },
+  {
+   "id": 21,
+   "sec": "B",
+   "type": "num",
+   "q": "A sample of hydrogen has all its atoms excited to $n=5$. As they return to the ground state, the number of different spectral lines that do <b>not</b> belong to the Lyman series is ______."
+  },
+  {
+   "id": 22,
+   "sec": "B",
+   "type": "num",
+   "q": "A nucleus of mass number $240$ and binding energy $7.6$ MeV per nucleon splits into two equal parts, each with binding energy $8.5$ MeV per nucleon. The energy released, in MeV, is ______."
+  },
+  {
+   "id": 23,
+   "sec": "B",
+   "type": "num",
+   "q": "The binding energies per nucleon of $^2_1$H, $^3_1$H and $^4_2$He are $1.11$ MeV, $2.83$ MeV and $7.07$ MeV. The energy released in $^2_1\\text{H}+{}^3_1\\text{H}\\to{}^4_2\\text{He}+{}^1_0\\text{n}$, in MeV, to the nearest integer, is ______."
+  },
+  {
+   "id": 24,
+   "sec": "B",
+   "type": "num",
+   "q": "Hydrogen atoms in the ground state absorb light of one wavelength and then emit light of $10$ different wavelengths. The energy of each absorbed photon is $x\\times10^{-2}$ eV. The value of $x$, to the nearest integer, is ______.<br>(Ground state energy of hydrogen $=-13.6$ eV)"
+  },
+  {
+   "id": 25,
+   "sec": "B",
+   "type": "num",
+   "q": "The total energy of the electron in a hydrogen atom is $-0.85$ eV. Its de Broglie wavelength is $x\\pi a_0$, where $a_0$ is the radius of the first orbit. The value of $x$ is ______.<br>(Ground state energy of hydrogen $=-13.6$ eV)"
+  }
+ ]
+}

@@ -18,6 +18,15 @@
   "marks": 100
  },
  {
+  "id": "an-1",
+  "title": "Atoms and Nuclei",
+  "subject": "Physics",
+  "pattern": "JEE Main pattern",
+  "questions": 25,
+  "minutes": 60,
+  "marks": 100
+ },
+ {
   "id": "ic-1",
   "title": "Inorganic Chemistry",
   "subject": "Chemistry",

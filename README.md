@@ -8,6 +8,7 @@ Chapter-wise JEE practice tests that run in the browser. Anyone can take them, w
 |---|---|---|---|---|
 | [Matrices and Determinants](https://sumitiitm.github.io/jee-tests/test.html?t=md-1) | Maths, JEE Main pattern | 25 | 60 min | 100 |
 | [Dual Nature of Radiation](https://sumitiitm.github.io/jee-tests/test.html?t=dnr-1) | Physics, JEE Main pattern | 25 | 60 min | 100 |
+| [Atoms and Nuclei](https://sumitiitm.github.io/jee-tests/test.html?t=an-1) | Physics, JEE Main pattern | 25 | 60 min | 100 |
 | [Inorganic Chemistry](https://sumitiitm.github.io/jee-tests/test.html?t=ic-1) | Chemistry, JEE Main pattern | 50 | 120 min | 200 |
 
 ## How it works
