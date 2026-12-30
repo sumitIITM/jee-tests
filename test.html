@@ -53,7 +53,7 @@ ol li{margin:5px 0}
   <div style="font-size:14px">Your name, answers and score are saved in your teacher's records when you submit.</div>
   <h2>Instructions</h2>
   <ol>
-   <li>Section A has 20 multiple choice questions. Section B has 5 numerical value questions. All are compulsory.</li>
+   <li>Section A has <span id="nA">20</span> multiple choice questions. Section B has <span id="nB">5</span> numerical value questions. All are compulsory.</li>
    <li>Each correct answer gets 4 marks. Each wrong answer loses 1 mark, in both sections. Questions left blank get 0.</li>
    <li><b>An answer is saved only when you press Save &amp; Next or Save &amp; Mark for Review.</b> Jumping to another question without saving loses what you selected.</li>
    <li>In Section B, enter the number with the on-screen keypad.</li>
@@ -83,7 +83,7 @@ ol li{margin:5px 0}
 .qh{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--line)}.qh b{font-size:18px}.qh span{font-size:14px}
 .qb{flex:1;overflow:auto;padding:18px;font-size:17px;line-height:1.75}
 .mx{overflow-x:auto;overflow-y:hidden;padding-block:4px}
-.opts{display:grid;gap:8px;margin-top:16px}.opt{display:flex;align-items:center;gap:12px;padding:8px 10px;border:1px solid transparent;border-radius:3px;cursor:pointer}.opt:hover{background:var(--soft)}.opt input{width:20px;height:20px;flex:none;accent-color:var(--teal)}
+.opts{display:grid;gap:8px;margin-top:16px}.opt{display:flex;align-items:center;gap:12px;padding:8px 10px;border:1px solid transparent;border-radius:3px;cursor:pointer}.opt:hover{background:var(--soft)}.opt b{flex:none}.opt input{width:20px;height:20px;flex:none;accent-color:var(--teal)}
 .pad{width:232px;margin-top:16px;border:1px solid var(--line);background:var(--soft);padding:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pad input{grid-column:1/-1;height:46px;border:1px solid #87949b;font-size:20px;padding:0 10px;background:#fff;color:var(--ink);width:100%}.pad .w{grid-column:1/-1}.pad button{padding:4px}
 .act{display:flex;flex-wrap:wrap;gap:8px;padding:10px 18px;border-top:1px solid var(--line)}.nav{background:var(--soft)}.nav .go{margin-left:auto}
 .mk{background:#fff;border-color:var(--teal);color:var(--teal)}
@@ -209,7 +209,7 @@ for(const b of SM.batches)$('batch').add(new Option(b,b),1+SM.batches.indexOf(b)
 (async()=>{$('begin').disabled=true;const id=new URLSearchParams(location.search).get('t')||'';
  try{if(!/^[a-z0-9-]{1,30}$/.test(id))throw 0;const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;T=await r.json()}
  catch(e){$('title').textContent='Test not found';$('lerr').innerHTML='This test could not load. <a href="./">See all tests</a>';return}
- $('begin').disabled=false;document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;
+ $('begin').disabled=false;document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;$('nA').textContent=inSec('A').length;$('nB').textContent=inSec('B').length;
  let o=null;try{o=JSON.parse(localStorage.getItem(KEY()))}catch(e){}
  if(o&&o.batch&&o.ans&&o.ans.length===T.questions.length){S=o;run()}})();
 }

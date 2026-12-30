@@ -1,0 +1,548 @@
+{
+ "id": "ic-1",
+ "title": "Inorganic Chemistry",
+ "subject": "Chemistry",
+ "minutes": 120,
+ "questions": [
+  {
+   "id": 1,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of first ionisation enthalpy is",
+   "opts": [
+    "Be &lt; B &lt; C &lt; N &lt; O",
+    "B &lt; Be &lt; C &lt; O &lt; N",
+    "Be &lt; B &lt; C &lt; O &lt; N",
+    "B &lt; Be &lt; C &lt; N &lt; O"
+   ]
+  },
+  {
+   "id": 2,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the magnitude of (negative) electron gain enthalpy is",
+   "opts": [
+    "F &gt; Cl &gt; S &gt; O",
+    "F &gt; Cl &gt; O &gt; S",
+    "Cl &gt; F &gt; S &gt; O",
+    "Cl &gt; F &gt; O &gt; S"
+   ]
+  },
+  {
+   "id": 3,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The first five ionisation enthalpies of a period 3 element M are 578, 1817, 2745, 11577 and 14842 kJ mol<sup>−1</sup>. The formula and nature of its oxide are",
+   "opts": [
+    "<span style=\"white-space:nowrap\">MO</span>, basic",
+    "<span style=\"white-space:nowrap\">M<sub>2</sub>O<sub>3</sub></span>, neutral",
+    "<span style=\"white-space:nowrap\">MO<sub>2</sub></span>, acidic",
+    "<span style=\"white-space:nowrap\">M<sub>2</sub>O<sub>3</sub></span>, amphoteric"
+   ]
+  },
+  {
+   "id": 4,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of ionic radii is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">N<sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">O<sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">F<sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">Na<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">Mg<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">Mg<sup>2+</sup></span> &lt; <span style=\"white-space:nowrap\">Na<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">F<sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">O<sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">N<sup>3−</sup></span>",
+    "<span style=\"white-space:nowrap\">Na<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">Mg<sup>2+</sup></span> &lt; <span style=\"white-space:nowrap\">F<sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">O<sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">N<sup>3−</sup></span>",
+    "<span style=\"white-space:nowrap\">Mg<sup>2+</sup></span> &lt; <span style=\"white-space:nowrap\">Na<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">N<sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">O<sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">F<sup>−</sup></span>"
+   ]
+  },
+  {
+   "id": 5,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<b>Statement I:</b> The atomic radius of gallium is larger than that of aluminium, because gallium has one more shell.<br><b>Statement II:</b> The ten 3d electrons in gallium shield the outer electrons poorly from the nucleus.",
+   "opts": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ]
+  },
+  {
+   "id": 6,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which set has a neutral oxide, an amphoteric oxide and an acidic oxide, in that order?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">N<sub>2</sub>O</span>, <span style=\"white-space:nowrap\">Al<sub>2</sub>O<sub>3</sub></span>, <span style=\"white-space:nowrap\">CaO</span>",
+    "<span style=\"white-space:nowrap\">NO</span>, <span style=\"white-space:nowrap\">SnO<sub>2</sub></span>, <span style=\"white-space:nowrap\">SO<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">NO<sub>2</sub></span>, <span style=\"white-space:nowrap\">ZnO</span>, <span style=\"white-space:nowrap\">CO<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">CO</span>, <span style=\"white-space:nowrap\">Na<sub>2</sub>O</span>, <span style=\"white-space:nowrap\">P<sub>4</sub>O<sub>10</sub></span>"
+   ]
+  },
+  {
+   "id": 7,
+   "sec": "A",
+   "type": "mcq",
+   "q": "In which pair do the two species have the same shape but different hybridisation of the central atom?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">XeF<sub>2</sub></span> and <span style=\"white-space:nowrap\">CO<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">BF<sub>3</sub></span> and <span style=\"white-space:nowrap\">NO<sub>3</sub><sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">NH<sub>3</sub></span> and <span style=\"white-space:nowrap\">H<sub>3</sub>O<sup>+</sup></span>",
+    "<span style=\"white-space:nowrap\">SF<sub>4</sub></span> and <span style=\"white-space:nowrap\">XeF<sub>4</sub></span>"
+   ]
+  },
+  {
+   "id": 8,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the O–N–O bond angle is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">NO<sub>2</sub><sup>−</sup></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub><sup>+</sup></span>",
+    "<span style=\"white-space:nowrap\">NO<sub>2</sub><sup>+</sup></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub><sup>−</sup></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">NO<sub>2</sub><sup>+</sup></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub><sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">NO<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub><sup>+</sup></span> &gt; <span style=\"white-space:nowrap\">NO<sub>2</sub><sup>−</sup></span>"
+   ]
+  },
+  {
+   "id": 9,
+   "sec": "A",
+   "type": "mcq",
+   "q": "In which change does the bond order increase and the species go from paramagnetic to diamagnetic?",
+   "opts": [
+    "NO → NO<sup>+</sup>",
+    "O<sub>2</sub> → O<sub>2</sub><sup>2−</sup>",
+    "O<sub>2</sub> → O<sub>2</sub><sup>+</sup>",
+    "N<sub>2</sub> → N<sub>2</sub><sup>+</sup>"
+   ]
+  },
+  {
+   "id": 10,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of dipole moment is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">BF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>O</span>",
+    "<span style=\"white-space:nowrap\">BF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>O</span>",
+    "<span style=\"white-space:nowrap\">NF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">BF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>O</span>",
+    "<span style=\"white-space:nowrap\">BF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NF<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>O</span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span>"
+   ]
+  },
+  {
+   "id": 11,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which set contains only non-polar molecules?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">ClF<sub>3</sub></span>, <span style=\"white-space:nowrap\">BeCl<sub>2</sub></span>, <span style=\"white-space:nowrap\">SiF<sub>4</sub></span>",
+    "<span style=\"white-space:nowrap\">SF<sub>4</sub></span>, <span style=\"white-space:nowrap\">CCl<sub>4</sub></span>, <span style=\"white-space:nowrap\">CO<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">XeF<sub>4</sub></span>, <span style=\"white-space:nowrap\">SF<sub>6</sub></span>, <span style=\"white-space:nowrap\">BF<sub>3</sub></span>",
+    "<span style=\"white-space:nowrap\">XeF<sub>2</sub></span>, <span style=\"white-space:nowrap\">PCl<sub>5</sub></span>, <span style=\"white-space:nowrap\">SO<sub>2</sub></span>"
+   ]
+  },
+  {
+   "id": 12,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which order of covalent character is correct?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">NaCl</span> &lt; <span style=\"white-space:nowrap\">MgCl<sub>2</sub></span> &lt; <span style=\"white-space:nowrap\">AlCl<sub>3</sub></span>",
+    "<span style=\"white-space:nowrap\">LiI</span> &lt; <span style=\"white-space:nowrap\">LiBr</span> &lt; <span style=\"white-space:nowrap\">LiCl</span>",
+    "<span style=\"white-space:nowrap\">LiCl</span> &lt; <span style=\"white-space:nowrap\">NaCl</span> &lt; <span style=\"white-space:nowrap\">KCl</span>",
+    "<span style=\"white-space:nowrap\">SnCl<sub>4</sub></span> &lt; <span style=\"white-space:nowrap\">SnCl<sub>2</sub></span>"
+   ]
+  },
+  {
+   "id": 13,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of boiling point of the group 15 hydrides is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">PH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">AsH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">SbH<sub>3</sub></span>",
+    "<span style=\"white-space:nowrap\">PH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">AsH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">SbH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span>",
+    "<span style=\"white-space:nowrap\">PH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">AsH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">SbH<sub>3</sub></span>",
+    "<span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">PH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">AsH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">SbH<sub>3</sub></span>"
+   ]
+  },
+  {
+   "id": 14,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The average bond order of the X–O bond (X is the central atom), taking the common resonance structures, increases in the order",
+   "opts": [
+    "<span style=\"white-space:nowrap\">ClO<sub>4</sub><sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">SO<sub>4</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">CO<sub>3</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">PO<sub>4</sub><sup>3−</sup></span>",
+    "<span style=\"white-space:nowrap\">CO<sub>3</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">PO<sub>4</sub><sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">SO<sub>4</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">ClO<sub>4</sub><sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">PO<sub>4</sub><sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">SO<sub>4</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">CO<sub>3</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">ClO<sub>4</sub><sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">PO<sub>4</sub><sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">CO<sub>3</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">SO<sub>4</sub><sup>2−</sup></span> &lt; <span style=\"white-space:nowrap\">ClO<sub>4</sub><sup>−</sup></span>"
+   ]
+  },
+  {
+   "id": 15,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which statement is <b>not</b> correct?",
+   "opts": [
+    "In group 13, the +1 state becomes more stable from Ga to Tl",
+    "<span style=\"white-space:nowrap\">TlI<sub>3</sub></span> contains <span style=\"white-space:nowrap\">Tl<sup>3+</sup></span> and <span style=\"white-space:nowrap\">I<sup>−</sup></span> ions",
+    "<span style=\"white-space:nowrap\">PbO<sub>2</sub></span> is a strong oxidising agent",
+    "<span style=\"white-space:nowrap\">SnCl<sub>2</sub></span> is a reducing agent"
+   ]
+  },
+  {
+   "id": 16,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<span style=\"white-space:nowrap\">[AlF<sub>6</sub>]<sup>3−</sup></span> exists but <span style=\"white-space:nowrap\">[BF<sub>6</sub>]<sup>3−</sup></span> does not. The main reason is that",
+   "opts": [
+    "boron has no d orbitals in its valence shell, so its covalency can't go beyond 4",
+    "boron is less electronegative than aluminium",
+    "boron has a lower ionisation enthalpy than aluminium",
+    "fluoride ions can't form bonds with boron"
+   ]
+  },
+  {
+   "id": 17,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which order is <b>not</b> correct for the property given?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">HF</span> &lt; <span style=\"white-space:nowrap\">HCl</span> &lt; <span style=\"white-space:nowrap\">HBr</span> &lt; <span style=\"white-space:nowrap\">HI</span> (boiling point)",
+    "<span style=\"white-space:nowrap\">NH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">PH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">AsH<sub>3</sub></span> &lt; <span style=\"white-space:nowrap\">SbH<sub>3</sub></span> (reducing character)",
+    "<span style=\"white-space:nowrap\">HI</span> &lt; <span style=\"white-space:nowrap\">HBr</span> &lt; <span style=\"white-space:nowrap\">HCl</span> &lt; <span style=\"white-space:nowrap\">HF</span> (thermal stability)",
+    "<span style=\"white-space:nowrap\">H<sub>2</sub>O</span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>S</span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>Se</span> &lt; <span style=\"white-space:nowrap\">H<sub>2</sub>Te</span> (acid strength)"
+   ]
+  },
+  {
+   "id": 18,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of bond dissociation enthalpy is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">Cl<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">F<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">Br<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">I<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">F<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">Cl<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">Br<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">I<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">Cl<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">Br<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">I<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">F<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">Cl<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">Br<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">F<sub>2</sub></span> &gt; <span style=\"white-space:nowrap\">I<sub>2</sub></span>"
+   ]
+  },
+  {
+   "id": 19,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<span style=\"white-space:nowrap\">F<sub>2</sub></span> is a stronger oxidising agent than <span style=\"white-space:nowrap\">Cl<sub>2</sub></span> in water, although chlorine has the more negative electron gain enthalpy. This is because",
+   "opts": [
+    "fluorine has the more negative electron gain enthalpy in water",
+    "<span style=\"white-space:nowrap\">F<sub>2</sub></span> has a low bond dissociation enthalpy and <span style=\"white-space:nowrap\">F<sup>−</sup></span> has a very high hydration enthalpy",
+    "fluorine has vacant d orbitals that accept electrons",
+    "<span style=\"white-space:nowrap\">F<sub>2</sub></span> has a high bond dissociation enthalpy and <span style=\"white-space:nowrap\">F<sup>−</sup></span> has a low hydration enthalpy"
+   ]
+  },
+  {
+   "id": 20,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The N–N single bond is weaker than the P–P single bond because",
+   "opts": [
+    "the N–N bond is longer than the P–P bond",
+    "nitrogen uses d orbitals in bonding",
+    "nitrogen is less electronegative than phosphorus",
+    "the N–N bond is short, so the lone pairs on the two N atoms repel strongly"
+   ]
+  },
+  {
+   "id": 21,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The basicities of <span style=\"white-space:nowrap\">H<sub>3</sub>PO<sub>2</sub></span>, <span style=\"white-space:nowrap\">H<sub>3</sub>PO<sub>3</sub></span> and <span style=\"white-space:nowrap\">H<sub>4</sub>P<sub>2</sub>O<sub>7</sub></span> are respectively",
+   "opts": [
+    "1, 2 and 4",
+    "3, 3 and 4",
+    "2, 1 and 4",
+    "1, 2 and 3"
+   ]
+  },
+  {
+   "id": 22,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Match the xenon species with the shapes.<br><br>(P) <span style=\"white-space:nowrap\">XeF<sub>2</sub></span> &nbsp; (Q) <span style=\"white-space:nowrap\">XeO<sub>3</sub></span> &nbsp; (R) <span style=\"white-space:nowrap\">XeOF<sub>4</sub></span> &nbsp; (S) <span style=\"white-space:nowrap\">XeF<sub>4</sub></span><br>(1) square pyramidal &nbsp; (2) linear &nbsp; (3) square planar &nbsp; (4) pyramidal",
+   "opts": [
+    "P-2, Q-4, R-3, S-1",
+    "P-2, Q-3, R-1, S-4",
+    "P-2, Q-4, R-1, S-3",
+    "P-4, Q-2, R-3, S-1"
+   ]
+  },
+  {
+   "id": 23,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<span style=\"white-space:nowrap\">Cr<sup>2+</sup></span> is a reducing agent while <span style=\"white-space:nowrap\">Mn<sup>3+</sup></span> is an oxidising agent, although both are <span style=\"white-space:nowrap\">d<sup>4</sup></span>. This is because",
+   "opts": [
+    "chromium is less electropositive than manganese",
+    "<span style=\"white-space:nowrap\">Cr<sup>2+</sup></span> goes to a <span style=\"white-space:nowrap\">d<sup>5</sup></span> ion, and <span style=\"white-space:nowrap\">Mn<sup>3+</sup></span> goes to a <span style=\"white-space:nowrap\">d<sup>3</sup></span> ion",
+    "<span style=\"white-space:nowrap\">Cr<sup>2+</sup></span> has no unpaired electrons, and <span style=\"white-space:nowrap\">Mn<sup>3+</sup></span> has four",
+    "<span style=\"white-space:nowrap\">Cr<sup>2+</sup></span> goes to <span style=\"white-space:nowrap\">Cr<sup>3+</sup></span> with a half-filled <span style=\"white-space:nowrap\">t<sub>2g</sub></span> level, and <span style=\"white-space:nowrap\">Mn<sup>3+</sup></span> goes to <span style=\"white-space:nowrap\">Mn<sup>2+</sup></span> with a half-filled <span style=\"white-space:nowrap\">d<sup>5</sup></span> set"
+   ]
+  },
+  {
+   "id": 24,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<span style=\"white-space:nowrap\">Cu<sup>+</sup></span> disproportionates in water into Cu and <span style=\"white-space:nowrap\">Cu<sup>2+</sup></span>. The main reason is that",
+   "opts": [
+    "the much more negative hydration enthalpy of <span style=\"white-space:nowrap\">Cu<sup>2+</sup></span> makes up for the second ionisation enthalpy of Cu",
+    "the second ionisation enthalpy of Cu is lower than the first",
+    "<span style=\"white-space:nowrap\">Cu<sup>+</sup></span> has a <span style=\"white-space:nowrap\">d<sup>9</sup></span> configuration and is unstable",
+    "<span style=\"white-space:nowrap\">Cu<sup>+</sup></span> is larger than <span style=\"white-space:nowrap\">Cu<sup>2+</sup></span> and so is hydrated more strongly"
+   ]
+  },
+  {
+   "id": 25,
+   "sec": "A",
+   "type": "mcq",
+   "q": "When iodide ions react with <span style=\"white-space:nowrap\">KMnO<sub>4</sub></span> in a neutral or faintly alkaline medium, the main products are",
+   "opts": [
+    "<span style=\"white-space:nowrap\">MnO<sub>4</sub><sup>2−</sup></span> and <span style=\"white-space:nowrap\">I<sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">MnO<sub>2</sub></span> and <span style=\"white-space:nowrap\">IO<sub>3</sub><sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">Mn<sup>2+</sup></span> and <span style=\"white-space:nowrap\">I<sub>2</sub></span>",
+    "<span style=\"white-space:nowrap\">MnO<sub>2</sub></span> and <span style=\"white-space:nowrap\">I<sub>2</sub></span>"
+   ]
+  },
+  {
+   "id": 26,
+   "sec": "A",
+   "type": "mcq",
+   "q": "In which pair are both species coloured because of charge transfer and not d–d transitions?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup></span> and <span style=\"white-space:nowrap\">[V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></span> and <span style=\"white-space:nowrap\">[Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">Sc<sup>3+</sup></span> and <span style=\"white-space:nowrap\">Zn<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">MnO<sub>4</sub><sup>−</sup></span> and <span style=\"white-space:nowrap\">CrO<sub>4</sub><sup>2−</sup></span>"
+   ]
+  },
+  {
+   "id": 27,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which of these is <b>not</b> a result of lanthanoid contraction?",
+   "opts": [
+    "Cerium shows a +4 oxidation state",
+    "Lanthanoids are hard to separate from one another",
+    "The basic strength of <span style=\"white-space:nowrap\">Ln(OH)<sub>3</sub></span> falls from La to Lu",
+    "Zr and Hf have almost the same atomic radius"
+   ]
+  },
+  {
+   "id": 28,
+   "sec": "A",
+   "type": "mcq",
+   "q": "In which pair do both ions have a <span style=\"white-space:nowrap\">4f<sup>7</sup></span> configuration? (Atomic numbers: Ce 58, Sm 62, Eu 63, Gd 64, Tb 65, Yb 70)",
+   "opts": [
+    "<span style=\"white-space:nowrap\">Eu<sup>3+</sup></span> and <span style=\"white-space:nowrap\">Gd<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">Eu<sup>2+</sup></span> and <span style=\"white-space:nowrap\">Tb<sup>4+</sup></span>",
+    "<span style=\"white-space:nowrap\">Sm<sup>2+</sup></span> and <span style=\"white-space:nowrap\">Tb<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">Ce<sup>4+</sup></span> and <span style=\"white-space:nowrap\">Yb<sup>2+</sup></span>"
+   ]
+  },
+  {
+   "id": 29,
+   "sec": "A",
+   "type": "mcq",
+   "q": "<b>Statement I:</b> When NaOH is added to an orange solution of <span style=\"white-space:nowrap\">K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></span>, the solution turns yellow.<br><b>Statement II:</b> In this change, the oxidation state of chromium falls from +6 to +3.",
+   "opts": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ]
+  },
+  {
+   "id": 30,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The IUPAC name of <span style=\"white-space:nowrap\">[Pt(NH<sub>3</sub>)<sub>2</sub>Cl(NO<sub>2</sub>)]</span>, with the <span style=\"white-space:nowrap\">NO<sub>2</sub></span> group bonded through nitrogen, is",
+   "opts": [
+    "diamminechloridonitrito-N-platinum(IV)",
+    "chloridodiamminenitrito-N-platinate(II)",
+    "diamminechloridonitrito-N-platinum(II)",
+    "diamminechloridonitrito-O-platinum(II)"
+   ]
+  },
+  {
+   "id": 31,
+   "sec": "A",
+   "type": "mcq",
+   "q": "One mole of <span style=\"white-space:nowrap\">CoCl<sub>3</sub>·4NH<sub>3</sub></span> (coordination number of Co is 6) gives one mole of AgCl with excess <span style=\"white-space:nowrap\">AgNO<sub>3</sub></span>. The formula of the complex and the number of geometrical isomers of its cation are",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>4</sub>Cl]Cl<sub>2</sub></span>, 1",
+    "<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]Cl</span>, 2",
+    "<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>4</sub>]Cl<sub>3</sub></span>, 2",
+    "<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]Cl</span>, 3"
+   ]
+  },
+  {
+   "id": 32,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which species shows optical isomerism?",
+   "opts": [
+    "trans-<span style=\"white-space:nowrap\">[CoCl<sub>2</sub>(en)<sub>2</sub>]<sup>+</sup></span>",
+    "cis-<span style=\"white-space:nowrap\">[Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>]</span>",
+    "cis-<span style=\"white-space:nowrap\">[CoCl<sub>2</sub>(en)<sub>2</sub>]<sup>+</sup></span>",
+    "cis-<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup></span>"
+   ]
+  },
+  {
+   "id": 33,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which statement about <span style=\"white-space:nowrap\">[NiCl<sub>4</sub>]<sup>2−</sup></span>, <span style=\"white-space:nowrap\">[Ni(CN)<sub>4</sub>]<sup>2−</sup></span> and <span style=\"white-space:nowrap\">[Ni(CO)<sub>4</sub>]</span> is correct?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[NiCl<sub>4</sub>]<sup>2−</sup></span> and <span style=\"white-space:nowrap\">[Ni(CN)<sub>4</sub>]<sup>2−</sup></span> have the same number of unpaired electrons",
+    "Nickel has the same oxidation state in all three",
+    "<span style=\"white-space:nowrap\">[Ni(CN)<sub>4</sub>]<sup>2−</sup></span> and <span style=\"white-space:nowrap\">[Ni(CO)<sub>4</sub>]</span> have the same geometry",
+    "<span style=\"white-space:nowrap\">[NiCl<sub>4</sub>]<sup>2−</sup></span> and <span style=\"white-space:nowrap\">[Ni(CO)<sub>4</sub>]</span> have the same geometry but different magnetic behaviour"
+   ]
+  },
+  {
+   "id": 34,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The crystal field stabilisation energies of <span style=\"white-space:nowrap\">[Fe(CN)<sub>6</sub>]<sup>4−</sup></span> and <span style=\"white-space:nowrap\">[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></span>, leaving out pairing energy, are respectively",
+   "opts": [
+    "−2.4 Δ<sub>o</sub> and −0.6 Δ<sub>o</sub>",
+    "−2.4 Δ<sub>o</sub> and −0.4 Δ<sub>o</sub>",
+    "−0.4 Δ<sub>o</sub> and −2.4 Δ<sub>o</sub>",
+    "−2.0 Δ<sub>o</sub> and −0.4 Δ<sub>o</sub>"
+   ]
+  },
+  {
+   "id": 35,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The wavelength of light absorbed increases in the order",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[Co(CN)<sub>6</sub>]<sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>(H<sub>2</sub>O)]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[CoCl(NH<sub>3</sub>)<sub>5</sub>]<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">[CoCl(NH<sub>3</sub>)<sub>5</sub>]<sup>2+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>(H<sub>2</sub>O)]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(CN)<sub>6</sub>]<sup>3−</sup></span>",
+    "<span style=\"white-space:nowrap\">[Co(CN)<sub>6</sub>]<sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>(H<sub>2</sub>O)]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[CoCl(NH<sub>3</sub>)<sub>5</sub>]<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(CN)<sub>6</sub>]<sup>3−</sup></span> &lt; <span style=\"white-space:nowrap\">[CoCl(NH<sub>3</sub>)<sub>5</sub>]<sup>2+</sup></span> &lt; <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>(H<sub>2</sub>O)]<sup>3+</sup></span>"
+   ]
+  },
+  {
+   "id": 36,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of C–O bond length is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[V(CO)<sub>6</sub>]<sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">[Cr(CO)<sub>6</sub>]</span> &lt; <span style=\"white-space:nowrap\">[Mn(CO)<sub>6</sub>]<sup>+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Mn(CO)<sub>6</sub>]<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">[V(CO)<sub>6</sub>]<sup>−</sup></span> &lt; <span style=\"white-space:nowrap\">[Cr(CO)<sub>6</sub>]</span>",
+    "<span style=\"white-space:nowrap\">[Mn(CO)<sub>6</sub>]<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">[Cr(CO)<sub>6</sub>]</span> &lt; <span style=\"white-space:nowrap\">[V(CO)<sub>6</sub>]<sup>−</sup></span>",
+    "<span style=\"white-space:nowrap\">[Cr(CO)<sub>6</sub>]</span> &lt; <span style=\"white-space:nowrap\">[Mn(CO)<sub>6</sub>]<sup>+</sup></span> &lt; <span style=\"white-space:nowrap\">[V(CO)<sub>6</sub>]<sup>−</sup></span>"
+   ]
+  },
+  {
+   "id": 37,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Which complex is the most stable in water?",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[Fe(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">[FeCl<sub>6</sub>]<sup>3−</sup></span>",
+    "<span style=\"white-space:nowrap\">[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Fe(C<sub>2</sub>O<sub>4</sub>)<sub>3</sub>]<sup>3−</sup></span>"
+   ]
+  },
+  {
+   "id": 38,
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two bottles contain <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>Br]SO<sub>4</sub></span> and <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>5</sub>(SO<sub>4</sub>)]Br</span>. Which test and result identify the first one correctly?",
+   "opts": [
+    "Neither <span style=\"white-space:nowrap\">BaCl<sub>2</sub></span> nor <span style=\"white-space:nowrap\">AgNO<sub>3</sub></span> gives a precipitate",
+    "Aqueous <span style=\"white-space:nowrap\">BaCl<sub>2</sub></span> gives no precipitate",
+    "Aqueous <span style=\"white-space:nowrap\">AgNO<sub>3</sub></span> gives a pale yellow precipitate",
+    "Aqueous <span style=\"white-space:nowrap\">BaCl<sub>2</sub></span> gives a white precipitate"
+   ]
+  },
+  {
+   "id": 39,
+   "sec": "A",
+   "type": "mcq",
+   "q": "The brown ring seen in the test for nitrate is due to the formation of",
+   "opts": [
+    "<span style=\"white-space:nowrap\">[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Fe(H<sub>2</sub>O)<sub>5</sub>(NO)]<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Fe(H<sub>2</sub>O)<sub>5</sub>(NO<sub>2</sub>)]<sup>+</sup></span>",
+    "<span style=\"white-space:nowrap\">[Fe(CN)<sub>5</sub>(NO)]<sup>2−</sup></span>"
+   ]
+  },
+  {
+   "id": 40,
+   "sec": "A",
+   "type": "mcq",
+   "q": "A salt solution gives a white precipitate with NaOH and also with <span style=\"white-space:nowrap\">NH<sub>4</sub>OH</span>. Both precipitates dissolve when more of the same reagent is added. The cation is",
+   "opts": [
+    "<span style=\"white-space:nowrap\">Al<sup>3+</sup></span>",
+    "<span style=\"white-space:nowrap\">Mg<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">Zn<sup>2+</sup></span>",
+    "<span style=\"white-space:nowrap\">Pb<sup>2+</sup></span>"
+   ]
+  },
+  {
+   "id": 41,
+   "sec": "B",
+   "type": "num",
+   "q": "An element has the outer configuration <span style=\"white-space:nowrap\">(n−1)d<sup>5</sup>ns<sup>1</sup></span> with n = 5. Its atomic number is ______."
+  },
+  {
+   "id": 42,
+   "sec": "B",
+   "type": "num",
+   "q": "The number of paramagnetic species among <span style=\"white-space:nowrap\">O<sub>2</sub></span>, <span style=\"white-space:nowrap\">O<sub>2</sub><sup>2−</sup></span>, <span style=\"white-space:nowrap\">N<sub>2</sub></span>, <span style=\"white-space:nowrap\">NO</span>, <span style=\"white-space:nowrap\">B<sub>2</sub></span>, <span style=\"white-space:nowrap\">C<sub>2</sub></span>, <span style=\"white-space:nowrap\">NO<sub>2</sub></span> and <span style=\"white-space:nowrap\">O<sub>2</sub><sup>−</sup></span> is ______."
+  },
+  {
+   "id": 43,
+   "sec": "B",
+   "type": "num",
+   "q": "In the most stable structure of <span style=\"white-space:nowrap\">ClF<sub>3</sub></span>, the number of lone pair to bond pair repulsions at 90° is ______. (Take ideal trigonal bipyramidal angles.)"
+  },
+  {
+   "id": 44,
+   "sec": "B",
+   "type": "num",
+   "q": "The total number of σ bonds in one molecule of <span style=\"white-space:nowrap\">P<sub>4</sub>O<sub>10</sub></span> is ______."
+  },
+  {
+   "id": 45,
+   "sec": "B",
+   "type": "num",
+   "q": "The number of amphoteric oxides among <span style=\"white-space:nowrap\">CO</span>, <span style=\"white-space:nowrap\">CO<sub>2</sub></span>, <span style=\"white-space:nowrap\">SiO<sub>2</sub></span>, <span style=\"white-space:nowrap\">GeO<sub>2</sub></span>, <span style=\"white-space:nowrap\">SnO</span>, <span style=\"white-space:nowrap\">SnO<sub>2</sub></span>, <span style=\"white-space:nowrap\">PbO</span> and <span style=\"white-space:nowrap\">PbO<sub>2</sub></span> is ______. (Use the NCERT classification.)"
+  },
+  {
+   "id": 46,
+   "sec": "B",
+   "type": "num",
+   "q": "A divalent ion <span style=\"white-space:nowrap\">M<sup>2+</sup></span> of the 3d series has a spin-only magnetic moment of 3.87 BM and a d subshell that is more than half-filled. The atomic number of M is ______."
+  },
+  {
+   "id": 47,
+   "sec": "B",
+   "type": "num",
+   "q": "The volume, in mL, of 0.02 M <span style=\"white-space:nowrap\">KMnO<sub>4</sub></span> needed to oxidise 50 mL of 0.1 M <span style=\"white-space:nowrap\">FeC<sub>2</sub>O<sub>4</sub></span> completely in acidic medium is ______."
+  },
+  {
+   "id": 48,
+   "sec": "B",
+   "type": "num",
+   "q": "The total number of unpaired electrons in <span style=\"white-space:nowrap\">[CoF<sub>6</sub>]<sup>3−</sup></span>, <span style=\"white-space:nowrap\">[Fe(CN)<sub>6</sub>]<sup>3−</sup></span>, <span style=\"white-space:nowrap\">[Mn(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup></span> and <span style=\"white-space:nowrap\">[Cr(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></span>, taking one ion of each, is ______."
+  },
+  {
+   "id": 49,
+   "sec": "B",
+   "type": "num",
+   "q": "The total number of stereoisomers (geometrical and optical) possible for the octahedral ion <span style=\"white-space:nowrap\">[Co(NH<sub>3</sub>)<sub>2</sub>(H<sub>2</sub>O)<sub>2</sub>Cl<sub>2</sub>]<sup>+</sup></span> is ______."
+  },
+  {
+   "id": 50,
+   "sec": "B",
+   "type": "num",
+   "q": "<span style=\"white-space:nowrap\">H<sub>2</sub>S</span> gas is passed through a solution made acidic with dilute HCl. The number of ions that precipitate as sulphides among <span style=\"white-space:nowrap\">Cu<sup>2+</sup></span>, <span style=\"white-space:nowrap\">Cd<sup>2+</sup></span>, <span style=\"white-space:nowrap\">Hg<sup>2+</sup></span>, <span style=\"white-space:nowrap\">Zn<sup>2+</sup></span>, <span style=\"white-space:nowrap\">Ni<sup>2+</sup></span>, <span style=\"white-space:nowrap\">Mn<sup>2+</sup></span> and <span style=\"white-space:nowrap\">Co<sup>2+</sup></span> is ______."
+  }
+ ]
+}

@@ -16,5 +16,14 @@
   "questions": 25,
   "minutes": 60,
   "marks": 100
+ },
+ {
+  "id": "ic-1",
+  "title": "Inorganic Chemistry",
+  "subject": "Chemistry",
+  "pattern": "JEE Main pattern",
+  "questions": 50,
+  "minutes": 120,
+  "marks": 200
  }
 ]
