@@ -51,7 +51,6 @@
   "pattern": "JEE Main pattern, full syllabus",
   "questions": 75,
   "minutes": 180,
-  "marks": 300,
-  "soon": true
+  "marks": 300
  }
 ]
