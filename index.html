@@ -23,6 +23,6 @@ footer{margin-top:auto;border-top:1px solid #c9d1d6;padding-block:14px;font-size
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),el=document.getElementById('list');
-fetch('tests.json').then(r=>r.json()).then(a=>{el.innerHTML=a.map(t=>`<div class="t"><div><b>${esc(t.title)}</b>${esc(t.subject)}, ${esc(t.pattern)}. ${esc(t.questions)} questions, ${esc(t.minutes)} minutes, ${esc(t.marks)} marks</div><a class="go" href="test.html?t=${encodeURIComponent(t.id)}" aria-label="Start ${esc(t.title)}">Start test</a></div>`).join('')}).catch(()=>{el.textContent='The tests could not load. Refresh the page.'});
+fetch('tests.json').then(r=>r.json()).then(a=>{el.innerHTML=a.map(t=>`<div class="t"><div><b>${esc(t.title)}</b>${esc(t.subject)}, ${esc(t.pattern)}. ${esc(t.questions)} questions, ${esc(t.minutes)} minutes, ${esc(t.marks)} marks</div>${t.soon?'<b style="white-space:nowrap">Opening soon</b>':`<a class="go" href="test.html?t=${encodeURIComponent(t.id)}" aria-label="Start ${esc(t.title)}">Start test</a>`}</div>`).join('')}).catch(()=>{el.textContent='The tests could not load. Refresh the page.'});
 }
 </script></body></html>

@@ -222,7 +222,7 @@ for(const b of SM.batches)$('batch').add(new Option(b,b),1+SM.batches.indexOf(b)
 (async()=>{$('begin').disabled=true;const id=new URLSearchParams(location.search).get('t')||'';
  try{if(!/^[a-z0-9-]{1,30}$/.test(id))throw 0;const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;T=await r.json()}
  catch(e){$('title').textContent='Test not found';$('lerr').innerHTML='This test could not load. <a href="./">See all tests</a>';return}
- $('begin').disabled=false;document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;$('nA').textContent=inSec('A').length;$('nB').textContent=inSec('B').length;
+ $('begin').disabled=!!T.soon;if(T.soon)$('begin').textContent='Opening soon';document.title=T.title+', SUMIT MASTERCLASS';$('title').textContent=$('paper').textContent=T.title;$('fq').textContent=T.questions.length;$('fm').textContent=T.minutes;$('fk').textContent=T.questions.length*4;$('nA').textContent=inSec('A').length;$('nB').textContent=inSec('B').length;
  if(T.full){$('kind').textContent='Full-length practice test, JEE Main pattern: Mathematics, Physics and Chemistry';$('each').textContent='The test has three subjects, and you can move between them at any time. In each subject: '}
  let o=null;try{o=JSON.parse(localStorage.getItem(KEY()))}catch(e){}
  if(o&&o.batch&&o.ans&&o.ans.length===T.questions.length){S=o;run()}})();

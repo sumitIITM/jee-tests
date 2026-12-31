@@ -1,0 +1,895 @@
+{
+ "id": "fl-2",
+ "title": "JEE Full Test 2",
+ "subject": "Maths, Physics and Chemistry",
+ "minutes": 180,
+ "full": true,
+ "soon": true,
+ "questions": [
+  {
+   "id": 1,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Three different numbers are chosen at random from $1,2,3,\\dots,11$. The probability that they can be arranged in an arithmetic progression is",
+   "opts": [
+    "$\\dfrac{5}{66}$",
+    "$\\dfrac{5}{33}$",
+    "$\\dfrac{10}{99}$",
+    "$\\dfrac{2}{11}$"
+   ]
+  },
+  {
+   "id": 2,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\frac{n}{(n+r)\\sqrt{r(2n+r)}}$ is equal to",
+   "opts": [
+    "$\\dfrac\\pi4$",
+    "$\\dfrac\\pi2$",
+    "$\\dfrac\\pi6$",
+    "$\\dfrac\\pi3$"
+   ]
+  },
+  {
+   "id": 3,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $f(x)=x^3+2x+1$ and let $g$ be the inverse of $f$. The value of $g''(4)$ is",
+   "opts": [
+    "$-\\dfrac{6}{25}$",
+    "$\\dfrac15$",
+    "$-\\dfrac{6}{125}$",
+    "$\\dfrac{6}{125}$"
+   ]
+  },
+  {
+   "id": 4,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $4a-3b+2c=0$, all the lines $ax+by+c=0$ pass through the point",
+   "opts": [
+    "$(4,-3)$",
+    "$\\left(-2,\\dfrac32\\right)$",
+    "$\\left(\\dfrac12,-\\dfrac23\\right)$",
+    "$\\left(2,-\\dfrac32\\right)$"
+   ]
+  },
+  {
+   "id": 5,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "From each point $P$ on the line $3x+4y=50$, tangents $PA$ and $PB$ are drawn to the circle $x^2+y^2=25$. All the chords $AB$ pass through the fixed point",
+   "opts": [
+    "$(6,8)$",
+    "$(3,4)$",
+    "$\\left(2,\\dfrac32\\right)$",
+    "$\\left(\\dfrac32,2\\right)$"
+   ]
+  },
+  {
+   "id": 6,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $A=\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}$, then $A^{-1}$ is equal to",
+   "opts": [
+    "$4I-A$",
+    "$4I+A$",
+    "$\\dfrac14(I-A)$",
+    "$A-4I$"
+   ]
+  },
+  {
+   "id": 7,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\int_0^1\\frac{x^2+1}{x^4+7x^2+1}\\,dx$ is equal to",
+   "opts": [
+    "$\\dfrac\\pi6$",
+    "$\\dfrac{\\pi}{2}$",
+    "$\\dfrac{\\pi}{12}$",
+    "$\\dfrac\\pi3$"
+   ]
+  },
+  {
+   "id": 8,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A line through the point $(2,0)$ cuts off a region of finite area from the parabola $y^2=4x$. The least possible area of this region (in square units) is",
+   "opts": [
+    "$\\dfrac{32}{3}$",
+    "$\\dfrac{16\\sqrt2}{3}$",
+    "$\\dfrac{8}{3}$",
+    "$\\dfrac{8\\sqrt2}{3}$"
+   ]
+  },
+  {
+   "id": 9,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Both roots of $x^2-2kx+k^2+k-4=0$ are real and greater than 2. The set of all possible values of $k$ is",
+   "opts": [
+    "$(-\\infty,0)\\cup(3,4]$",
+    "$(2,4]$",
+    "$(3,4]$",
+    "$(3,\\infty)$"
+   ]
+  },
+  {
+   "id": 10,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $\\arg\\left(\\dfrac{z-2}{z+2}\\right)=\\dfrac\\pi4$, the greatest value of $|z|$ is",
+   "opts": [
+    "$4+2\\sqrt2$",
+    "$2+2\\sqrt2$",
+    "$4$",
+    "$2\\sqrt2$"
+   ]
+  },
+  {
+   "id": 11,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The sum of the infinite series $\\dfrac{1^2}{3}+\\dfrac{2^2}{3^2}+\\dfrac{3^2}{3^3}+\\dfrac{4^2}{3^4}+\\dots$ is",
+   "opts": [
+    "$\\dfrac34$",
+    "$\\dfrac32$",
+    "2",
+    "$\\dfrac94$"
+   ]
+  },
+  {
+   "id": 12,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The term independent of $x$ in the expansion of $(1+2x^3)\\left(x-\\dfrac{1}{x^2}\\right)^9$ is",
+   "opts": [
+    "252",
+    "$-336$",
+    "168",
+    "$-84$"
+   ]
+  },
+  {
+   "id": 13,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The function $f(x)=\\begin{cases}a\\,e^{2x}+b,&x<0\\\\ \\sin3x+4,&x\\ge0\\end{cases}$ is differentiable at $x=0$. The value of $ab$ is",
+   "opts": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{15}{4}$",
+    "3",
+    "$\\dfrac{15}{2}$"
+   ]
+  },
+  {
+   "id": 14,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The length of the chord of the ellipse $x^2+4y^2=16$ whose mid-point is $(2,1)$ is",
+   "opts": [
+    "$2\\sqrt3$",
+    "$\\sqrt5$",
+    "$4\\sqrt2$",
+    "$2\\sqrt5$"
+   ]
+  },
+  {
+   "id": 15,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The shortest distance between the curves $x^2=y-2$ and $y^2=x-2$ is",
+   "opts": [
+    "$2\\sqrt2$",
+    "$\\dfrac{7\\sqrt2}{8}$",
+    "$\\dfrac{7\\sqrt2}{4}$",
+    "$\\dfrac{7}{4}$"
+   ]
+  },
+  {
+   "id": 16,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Unit vectors $\\vec a,\\vec b,\\vec c$ satisfy $|\\vec a-\\vec b|^2+|\\vec b-\\vec c|^2+|\\vec c-\\vec a|^2=9$. The value of $|3\\vec a+7\\vec b+5\\vec c|$ is",
+   "opts": [
+    "$2\\sqrt3$",
+    "$\\sqrt{83}$",
+    "15",
+    "$2$"
+   ]
+  },
+  {
+   "id": 17,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The solution of $x\\dfrac{dy}{dx}=y+x\\tan\\dfrac yx$ for $x>0$ with $y(1)=\\dfrac\\pi6$ gives $y(\\sqrt2)$ equal to",
+   "opts": [
+    "$\\dfrac{\\pi}{4\\sqrt2}$",
+    "$\\dfrac{\\pi}{\\sqrt2}$",
+    "$\\dfrac{\\pi}{2\\sqrt2}$",
+    "$\\dfrac{\\pi}{4}$"
+   ]
+  },
+  {
+   "id": 18,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $f(x)=\\dfrac{3x+2}{5x-3}$ for $x\\ne\\dfrac35$, and let $f^5$ mean $f$ applied five times in a row. The value of $f^5(2)$ is",
+   "opts": [
+    "$\\dfrac87$",
+    "$\\dfrac78$",
+    "2",
+    "$\\dfrac{32}{35}$"
+   ]
+  },
+  {
+   "id": 19,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The value of $\\sin^{-1}(\\sin5)+\\cos^{-1}(\\cos5)$, with angles in radians, is",
+   "opts": [
+    "10",
+    "$2\\pi-10$",
+    "$10-2\\pi$",
+    "0"
+   ]
+  },
+  {
+   "id": 20,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $\\displaystyle\\lim_{x\\to0}\\frac{x(1+a\\cos x)-b\\sin x}{x^3}=2$, then $a+b$ is equal to",
+   "opts": [
+    "$-10$",
+    "$-\\dfrac{11}{2}$",
+    "$-1$",
+    "10"
+   ]
+  },
+  {
+   "id": 21,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of ordered triples $(x,y,z)$ of integers, positive or negative, with $xyz=1800$ is ______."
+  },
+  {
+   "id": 22,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The least number of times a fair coin must be tossed so that the probability of getting at least two heads is 0.9 or more is ______."
+  },
+  {
+   "id": 23,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "For $a>0$, the function $f(x)=2x^3-9ax^2+12a^2x+1$ has a local maximum at $x=p$ and a local minimum at $x=q$. If $p^3=2q$, the local maximum value of $f$ is ______."
+  },
+  {
+   "id": 24,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The shortest distance between the lines $\\dfrac{x-1}{1}=\\dfrac{y}{2}=\\dfrac{z-2}{2}$ and $\\dfrac{x-4}{2}=\\dfrac{y+3}{1}=\\dfrac{z-5}{-2}$ is ______."
+  },
+  {
+   "id": 25,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "One group of 20 observations has mean 10 and variance 4. Another group of 30 observations has mean 15 and variance 9. The variance of all 50 observations taken together is ______."
+  },
+  {
+   "id": 26,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The gravitational field at a point $P$ on the surface of a uniform solid sphere of radius $R$ is $g_0$. A spherical cavity of radius $\\dfrac R2$ is made so that it just touches the surface at the point diametrically opposite to $P$. The field at $P$ is now",
+   "opts": [
+    "$\\dfrac12g_0$",
+    "$\\dfrac{7}{8}g_0$",
+    "$\\dfrac{17}{18}g_0$",
+    "$\\dfrac{8}{9}g_0$"
+   ]
+  },
+  {
+   "id": 27,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "An ideal monatomic gas is taken along the straight line from A to B shown. The gas absorbs heat at first and then gives out heat. The change-over takes place when the volume is<svg viewBox=\"0 0 330 230\" role=\"img\" aria-label=\"p-V diagram: a straight line from A at volume V0 and pressure 3p0 down to B at volume 3V0 and pressure p0\" style=\"display:block;width:100%;max-width:330px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"t2b\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><defs><marker id=\"t2c\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#0F4C5C\"/></marker></defs><path d=\"M50 200H305\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" marker-end=\"url(#t2b)\"/><path d=\"M50 200V15\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" marker-end=\"url(#t2b)\"/><path d=\"M110 50L230 150\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" /><path d=\"M110 50L176 105\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\" marker-end=\"url(#t2c)\"/><path d=\"M50 50H110V200M50 150H230V200\" fill=\"none\" stroke=\"#87949b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><text x=\"114\" y=\"44\" >A</text><text x=\"238\" y=\"148\" >B</text><text x=\"17\" y=\"55\" >3p₀</text><text x=\"24\" y=\"155\" >p₀</text><text x=\"102\" y=\"218\" >V₀</text><text x=\"218\" y=\"218\" >3V₀</text><text x=\"312\" y=\"205\" >V</text><text x=\"30\" y=\"20\" >p</text></svg>",
+   "opts": [
+    "$\\dfrac{5V_0}{2}$",
+    "$\\dfrac{9V_0}{4}$",
+    "$\\dfrac{3V_0}{2}$",
+    "$2V_0$"
+   ]
+  },
+  {
+   "id": 28,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In the circuit shown, the capacitor is uncharged and the battery has no internal resistance. The ratio of the current from the battery just after the switch S is closed to the current a long time later is<svg viewBox=\"0 0 350 210\" role=\"img\" aria-label=\"A 12 volt battery and a switch in series with a 2 ohm resistor, then a capacitor C in parallel with a 4 ohm resistor\" style=\"display:block;width:100%;max-width:350px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M50 95V40H70M100 40H110\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M70 40L97 27\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><circle cx=\"70\" cy=\"40\" r=\"3\" fill=\"#1f2529\"/><circle cx=\"100\" cy=\"40\" r=\"3\" fill=\"#1f2529\"/><text x=\"80\" y=\"20\" >S</text><path d=\"M110.0 40.0L138.0 40.0L141.7 47.0L149.0 33.0L156.3 47.0L163.7 33.0L171.0 47.0L178.3 33.0L182.0 40.0L210.0 40.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"148\" y=\"26\" >2 Ω</text><path d=\"M210 40V95M210 107V180\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M192 95H228M192 107H228\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2.4\" /><text x=\"170\" y=\"106\" >C</text><path d=\"M210 40H300M210 180H300\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M300.0 40.0L300.0 88.0L293.0 91.7L307.0 99.0L293.0 106.3L307.0 113.7L293.0 121.0L307.0 128.3L300.0 132.0L300.0 180.0\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.8\" /><text x=\"314\" y=\"115\" >4 Ω</text><path d=\"M50 107V180H210\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M34 95H66\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2\" /><path d=\"M41 107H59\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"4\" /><text x=\"8\" y=\"92\" >+</text><text x=\"4\" y=\"125\" >12 V</text><circle cx=\"210\" cy=\"40\" r=\"3\" fill=\"#1f2529\"/><circle cx=\"210\" cy=\"180\" r=\"3\" fill=\"#1f2529\"/></svg>",
+   "opts": [
+    "3 : 2",
+    "1 : 3",
+    "2 : 1",
+    "3 : 1"
+   ]
+  },
+  {
+   "id": 29,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A thin non-conducting disc of radius $R$ carries charge $Q$ spread uniformly over it. It spins about its axis with angular speed $\\omega$. Its magnetic moment is",
+   "opts": [
+    "$\\dfrac{Q\\omega R^2}{4}$",
+    "$\\dfrac{Q\\omega R^2}{2}$",
+    "$Q\\omega R^2$",
+    "$\\dfrac{Q\\omega R^2}{5}$"
+   ]
+  },
+  {
+   "id": 30,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In a Young's double slit experiment, a point source S is 20 cm from the plane of the slits and the screen is 1.0 m beyond the slits. The source is moved 2 mm upwards, parallel to the line joining the slits. The central bright fringe moves",
+   "opts": [
+    "10 mm downwards",
+    "2 mm downwards",
+    "0.4 mm downwards",
+    "10 mm upwards"
+   ]
+  },
+  {
+   "id": 31,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A quantity is calculated from $P=\\dfrac{a^3b^2}{c\\sqrt d}$. The percentage errors in $a,b,c$ and $d$ are 1%, 2%, 3% and 4%. The greatest percentage error in $P$ is",
+   "opts": [
+    "7%",
+    "10%",
+    "12%",
+    "14%"
+   ]
+  },
+  {
+   "id": 32,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A long straight wire carries a current $I_1$. A square loop of side $a$ carrying a current $I_2$ lies in the same plane, with its nearest side parallel to the wire at a distance $a$, as shown. The net magnetic force on the loop is<svg viewBox=\"0 0 300 190\" role=\"img\" aria-label=\"A long vertical wire carrying current I1 upwards. A square loop of side a lies in the same plane with its nearest side at distance a from the wire, carrying current I2 upwards in the near side\" style=\"display:block;width:100%;max-width:300px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"t2d\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#a63c00\"/></marker></defs><defs><marker id=\"t2e\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#1f2529\"/></marker></defs><path d=\"M50 180V12\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2.4\" marker-end=\"url(#t2d)\"/><text x=\"22\" y=\"30\" >I₁</text><rect x=\"130\" y=\"55\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.4\"/><path d=\"M130 110V85\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2.4\" marker-end=\"url(#t2d)\"/><text x=\"138\" y=\"100\" >I₂</text><path d=\"M54 160H126\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" marker-end=\"url(#t2e)\"/><text x=\"86\" y=\"177\" >a</text><path d=\"M130 135V166\" fill=\"none\" stroke=\"#87949b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><text x=\"166\" y=\"152\" >a</text><text x=\"218\" y=\"100\" >a</text></svg>",
+   "opts": [
+    "$\\dfrac{3\\mu_0I_1I_2}{4\\pi}$, towards the wire",
+    "$\\dfrac{\\mu_0I_1I_2}{4\\pi}$, towards the wire",
+    "$\\dfrac{\\mu_0I_1I_2}{2\\pi}$, towards the wire",
+    "$\\dfrac{\\mu_0I_1I_2}{4\\pi}$, away from the wire"
+   ]
+  },
+  {
+   "id": 33,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A rod of mass $m$ and length $l$ can slide without friction on two horizontal parallel rails joined at one end by a resistance $R$. A uniform vertical magnetic field $B$ is present. The rod is given a speed $v_0$ along the rails and left alone. The total distance it moves before stopping is",
+   "opts": [
+    "$\\dfrac{mv_0R}{Bl}$",
+    "$\\dfrac{2mv_0R}{B^2l^2}$",
+    "$\\dfrac{mv_0R}{B^2l^2}$",
+    "$\\dfrac{mv_0R}{2B^2l^2}$"
+   ]
+  },
+  {
+   "id": 34,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A current is given by $i=3+4\\sqrt2\\sin\\omega t$, in ampere. Its rms value is",
+   "opts": [
+    "4 A",
+    "$\\sqrt{41}$ A",
+    "7 A",
+    "5 A"
+   ]
+  },
+  {
+   "id": 35,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two inputs A and B are each passed through a NOT gate, and the two outputs are then fed to a NOR gate. The whole circuit works as",
+   "opts": [
+    "an OR gate",
+    "an AND gate",
+    "a NOR gate",
+    "a NAND gate"
+   ]
+  },
+  {
+   "id": 36,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The temperature at which the rms speed of oxygen molecules equals the rms speed of hydrogen molecules at 300 K is",
+   "opts": [
+    "19 K",
+    "1200 K",
+    "2400 K",
+    "4800 K"
+   ]
+  },
+  {
+   "id": 37,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Eight identical rain drops, each falling with terminal speed $v$, join to form one large drop. The terminal speed of the large drop is",
+   "opts": [
+    "$2v$",
+    "$8v$",
+    "$4v$",
+    "$16v$"
+   ]
+  },
+  {
+   "id": 38,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two blocks of masses $m$ and $2m$ lie at rest on a smooth floor, joined by a light spring of force constant $k$ at its natural length. The block of mass $m$ is suddenly given a speed $v$ away from the other. The greatest extension of the spring is",
+   "opts": [
+    "$v\\sqrt{\\dfrac{m}{3k}}$",
+    "$v\\sqrt{\\dfrac{3m}{k}}$",
+    "$v\\sqrt{\\dfrac{m}{k}}$",
+    "$v\\sqrt{\\dfrac{2m}{3k}}$"
+   ]
+  },
+  {
+   "id": 39,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A uniform rod of mass $m$ is hinged smoothly at one end and released from rest in the horizontal position. When it becomes vertical, the force of the hinge on the rod is",
+   "opts": [
+    "$\\dfrac{5mg}{2}$",
+    "$3mg$",
+    "$\\dfrac{3mg}{2}$",
+    "$\\dfrac{mg}{4}$"
+   ]
+  },
+  {
+   "id": 40,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A fixed sphere of radius $R$ has charge $Q$ spread uniformly through its volume. It has a narrow tunnel along a diameter. A particle of mass $m$ and charge $-q$ is released from rest at one end of the tunnel. Its speed at the centre is (ignore gravity)",
+   "opts": [
+    "$\\sqrt{\\dfrac{3Qq}{4\\pi\\varepsilon_0mR}}$",
+    "$\\sqrt{\\dfrac{Qq}{4\\pi\\varepsilon_0mR}}$",
+    "$\\sqrt{\\dfrac{Qq}{2\\pi\\varepsilon_0mR}}$",
+    "$\\sqrt{\\dfrac{Qq}{8\\pi\\varepsilon_0mR}}$"
+   ]
+  },
+  {
+   "id": 41,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Positronium is a bound system of an electron and a positron, which has the same mass as an electron and charge $+e$. Using Bohr's theory, the energy of the photon emitted when positronium goes from $n=2$ to $n=1$ is (ground state energy of hydrogen $=-13.6$ eV)",
+   "opts": [
+    "20.4 eV",
+    "5.1 eV",
+    "10.2 eV",
+    "6.8 eV"
+   ]
+  },
+  {
+   "id": 42,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A hemispherical bowl of mass $2m$ and inner radius $R$ rests on a smooth floor. A small block of mass $m$ is released from rest at the rim, and slides down the smooth inner surface. When the block is at the lowest point, the normal force on it from the bowl is",
+   "opts": [
+    "$4mg$",
+    "$3mg$",
+    "$\\dfrac{7mg}{3}$",
+    "$2mg$"
+   ]
+  },
+  {
+   "id": 43,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A small ball hangs at rest on a string of length $L$. It is given a horizontal speed $\\sqrt{4gL}$. The greatest height the ball reaches above its lowest position is",
+   "opts": [
+    "$2L$",
+    "$\\dfrac{50L}{27}$",
+    "$\\dfrac{5L}{3}$",
+    "$\\dfrac{40L}{27}$"
+   ]
+  },
+  {
+   "id": 44,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A particle moving in a straight line at $9\\ \\mathrm{m/s}$ starts to slow down with acceleration $a=-2\\sqrt v$, where $v$ is its speed (SI units). The distance it covers before stopping is",
+   "opts": [
+    "3 m",
+    "6 m",
+    "9 m",
+    "27 m"
+   ]
+  },
+  {
+   "id": 45,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A ray of light falls on one face of a prism of angle $60^\\circ$ and refractive index $\\sqrt2$. The smallest angle of incidence $i$ for which the ray can come out of the second face satisfies",
+   "opts": [
+    "$\\sin i=\\dfrac{\\sqrt3+1}{4}$",
+    "$\\sin i=\\dfrac{\\sqrt3-1}{2\\sqrt2}$",
+    "$\\sin i=\\dfrac{1}{\\sqrt2}$",
+    "$\\sin i=\\dfrac{\\sqrt3-1}{2}$"
+   ]
+  },
+  {
+   "id": 46,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A 2 kg block rests on a long 3 kg plank, which lies on the ground. The coefficient of friction (static and kinetic) is 0.4 between block and plank, and 0.2 between plank and ground. A horizontal force $F=45$ N acts on the plank. The distance, in metres, that the block slides relative to the plank in the first 2 s is ______.<br>Take $g=10\\ \\mathrm{m/s^2}$.<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"A 2 kg block on top of a long 3 kg plank on the ground. A force F of 45 newton pulls the plank to the right\" style=\"display:block;width:100%;max-width:340px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"t2a\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#a63c00\"/></marker></defs><path d=\"M10 125H330\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"3\" /><rect x=\"60\" y=\"85\" width=\"180\" height=\"38\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><rect x=\"150\" y=\"47\" width=\"62\" height=\"38\" fill=\"#cfe6de\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><text x=\"135\" y=\"109\" >3 kg</text><text x=\"166\" y=\"71\" >2 kg</text><path d=\"M240 104H312\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2.4\" marker-end=\"url(#t2a)\"/><text x=\"256\" y=\"96\" >F = 45 N</text></svg>"
+  },
+  {
+   "id": 47,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "Three rods of equal length and equal area of cross section meet at a junction. Their thermal conductivities are $2K$, $K$ and $K$, and their free ends are kept at $100^\\circ$C, $60^\\circ$C and $0^\\circ$C in that order. In the steady state, the temperature of the junction in $^\\circ$C is ______. (Ignore heat loss from the sides.)"
+  },
+  {
+   "id": 48,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A car moves at 20 m/s towards a large wall, sounding a horn of frequency 400 Hz. The number of beats per second heard by the driver between the horn's sound and its echo is ______. (Speed of sound $=340$ m/s)"
+  },
+  {
+   "id": 49,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "An object and a screen are fixed 90 cm apart. A convex lens placed between them gives a sharp image on the screen for two positions of the lens, which are 30 cm apart. The focal length of the lens, in cm, is ______."
+  },
+  {
+   "id": 50,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A $4\\ \\mu\\mathrm F$ capacitor charged to 100 V and a $6\\ \\mu\\mathrm F$ capacitor charged to 50 V are disconnected from their batteries. The positive plate of each is now joined to the negative plate of the other. The energy lost as heat, in millijoules, is ______."
+  },
+  {
+   "id": 51,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "An amine of formula $\\mathrm{C_3H_9N}$ reacts with benzenesulphonyl chloride to give a solid that does not dissolve in aqueous NaOH. The amine is",
+   "opts": [
+    "N,N-dimethylmethanamine",
+    "propan-1-amine",
+    "N-methylethanamine",
+    "propan-2-amine"
+   ]
+  },
+  {
+   "id": 52,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A mixture of benzaldehyde and formaldehyde is heated with concentrated NaOH. The main products are",
+   "opts": [
+    "benzyl alcohol and sodium benzoate",
+    "methanol and sodium formate",
+    "benzyl alcohol and sodium formate",
+    "sodium benzoate and methanol"
+   ]
+  },
+  {
+   "id": 53,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "50 mL of 0.20 M solution of a weak monobasic acid ($pK_a=5.0$) is mixed with 50 mL of 0.20 M NaOH at 298 K. The pH of the final solution is",
+   "opts": [
+    "5.0",
+    "8.5",
+    "7.0",
+    "9.0"
+   ]
+  },
+  {
+   "id": 54,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The conductivity of a 0.010 M solution of a weak acid HA is $3.9\\times10^{-4}\\ \\mathrm{S\\,cm^{-1}}$. If $\\lambda^\\circ(\\mathrm{H^+})=350$ and $\\lambda^\\circ(\\mathrm{A^-})=40\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$, the dissociation constant of HA is about",
+   "opts": [
+    "$1.1\\times10^{-5}$",
+    "$1.1\\times10^{-2}$",
+    "$1.1\\times10^{-4}$",
+    "$1.0\\times10^{-3}$"
+   ]
+  },
+  {
+   "id": 55,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A catalyst lowers the activation energy of a reaction by $11.5\\ \\mathrm{kJ\\,mol^{-1}}$ at 300 K. If the pre-exponential factor doesn't change, the rate constant becomes (take $2.303RT=5.75\\ \\mathrm{kJ\\,mol^{-1}}$ at 300 K)",
+   "opts": [
+    "100 times",
+    "1000 times",
+    "10 times",
+    "2 times"
+   ]
+  },
+  {
+   "id": 56,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Toluene is treated in sequence with (i) alkaline $\\mathrm{KMnO_4}$, then acid, (ii) $\\mathrm{SOCl_2}$, (iii) ammonia, and (iv) $\\mathrm{Br_2}$ with aqueous NaOH and heat. The final product is",
+   "opts": [
+    "aniline",
+    "benzamide",
+    "4-bromoaniline",
+    "benzylamine"
+   ]
+  },
+  {
+   "id": 57,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of ease of replacement of chlorine by OH on warming with aqueous NaOH is",
+   "opts": [
+    "chlorobenzene &gt; 4-nitrochlorobenzene &gt; 2,4-dinitrochlorobenzene &gt; 2,4,6-trinitrochlorobenzene",
+    "2,4-dinitrochlorobenzene &gt; 2,4,6-trinitrochlorobenzene &gt; chlorobenzene &gt; 4-nitrochlorobenzene",
+    "4-nitrochlorobenzene &gt; 2,4-dinitrochlorobenzene &gt; 2,4,6-trinitrochlorobenzene &gt; chlorobenzene",
+    "2,4,6-trinitrochlorobenzene &gt; 2,4-dinitrochlorobenzene &gt; 4-nitrochlorobenzene &gt; chlorobenzene"
+   ]
+  },
+  {
+   "id": 58,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "An element with atomic number 115 belongs to",
+   "opts": [
+    "period 7, group 15",
+    "period 7, group 17",
+    "period 7, group 13",
+    "period 8, group 5"
+   ]
+  },
+  {
+   "id": 59,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "On hydrolysis, lactose gives",
+   "opts": [
+    "D-glucose and D-fructose",
+    "D-galactose and D-glucose",
+    "D-galactose and D-fructose",
+    "only D-glucose"
+   ]
+  },
+  {
+   "id": 60,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In which of these changes does the hybridisation of the central atom change?",
+   "opts": [
+    "$\\mathrm{H_2O+H^+\\rightarrow H_3O^+}$",
+    "$\\mathrm{BF_3+F^-\\rightarrow BF_4^-}$",
+    "$\\mathrm{SO_2+\\frac12O_2\\rightarrow SO_3}$",
+    "$\\mathrm{NH_3+H^+\\rightarrow NH_4^+}$"
+   ]
+  },
+  {
+   "id": 61,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A solution of 0.50 mol of a monobasic organic acid in 1 kg of benzene freezes 1.5 K below the freezing point of pure benzene. If the acid forms only dimers in benzene, the percentage of the acid that is associated is ($K_f$ of benzene $=5.0\\ \\mathrm{K\\,kg\\,mol^{-1}}$)",
+   "opts": [
+    "80%",
+    "20%",
+    "60%",
+    "40%"
+   ]
+  },
+  {
+   "id": 62,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of acidic strength is",
+   "opts": [
+    "$\\mathrm{HClO}$ &gt; $\\mathrm{HClO_2}$ &gt; $\\mathrm{HClO_3}$ &gt; $\\mathrm{HClO_4}$",
+    "$\\mathrm{HClO_4}$ &gt; $\\mathrm{HClO_2}$ &gt; $\\mathrm{HClO_3}$ &gt; $\\mathrm{HClO}$",
+    "$\\mathrm{HClO_3}$ &gt; $\\mathrm{HClO_4}$ &gt; $\\mathrm{HClO_2}$ &gt; $\\mathrm{HClO}$",
+    "$\\mathrm{HClO_4}$ &gt; $\\mathrm{HClO_3}$ &gt; $\\mathrm{HClO_2}$ &gt; $\\mathrm{HClO}$"
+   ]
+  },
+  {
+   "id": 63,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A pale green crystalline salt X is heated strongly. It loses water, then leaves a reddish brown residue and gives off two oxides of sulphur. The residue dissolves in hydrochloric acid, and this solution gives a deep blue precipitate with potassium ferrocyanide. X is",
+   "opts": [
+    "$\\mathrm{CuSO_4\\cdot5H_2O}$",
+    "$\\mathrm{NiSO_4\\cdot7H_2O}$",
+    "$\\mathrm{FeSO_4\\cdot7H_2O}$",
+    "$\\mathrm{FeCl_2\\cdot4H_2O}$"
+   ]
+  },
+  {
+   "id": 64,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of geometrical isomers possible for the square planar complex $[\\mathrm{Pt(NH_3)(NH_2OH)(py)(Br)}]^+$ is",
+   "opts": [
+    "6",
+    "3",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "id": 65,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of acidic strength is",
+   "opts": [
+    "ethanol &gt; phenol &gt; 4-methylphenol &gt; 4-nitrophenol",
+    "phenol &gt; 4-nitrophenol &gt; 4-methylphenol &gt; ethanol",
+    "4-nitrophenol &gt; phenol &gt; 4-methylphenol &gt; ethanol",
+    "4-nitrophenol &gt; 4-methylphenol &gt; phenol &gt; ethanol"
+   ]
+  },
+  {
+   "id": 66,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$K_p$ for $\\mathrm{NH_4HS(s)\\rightleftharpoons NH_3(g)+H_2S(g)}$ is $0.10\\ \\mathrm{atm^2}$ at a certain temperature. Solid $\\mathrm{NH_4HS}$ is put in a closed vessel that already has $\\mathrm{NH_3}$ at 0.30 atm. The total pressure at equilibrium is",
+   "opts": [
+    "0.50 atm",
+    "0.93 atm",
+    "0.63 atm",
+    "0.70 atm"
+   ]
+  },
+  {
+   "id": 67,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "But-2-yne is reduced with sodium in liquid ammonia, and the product is treated with bromine in $\\mathrm{CCl_4}$. The final product is",
+   "opts": [
+    "a racemic mixture of 2,3-dibromobutane",
+    "only one enantiomer of 2,3-dibromobutane",
+    "2,2-dibromobutane",
+    "meso-2,3-dibromobutane"
+   ]
+  },
+  {
+   "id": 68,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "For a $4d$ orbital, the numbers of radial nodes and angular nodes are, in that order,",
+   "opts": [
+    "1 and 2",
+    "2 and 1",
+    "1 and 3",
+    "0 and 3"
+   ]
+  },
+  {
+   "id": 69,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "When $\\mathrm{KMnO_4}$ is heated to about 513 K, it forms a green salt along with $\\mathrm{MnO_2}$ and $\\mathrm{O_2}$. The oxidation state of manganese and the number of unpaired electrons in the green ion are",
+   "opts": [
+    "$+5$ and 2",
+    "$+6$ and 1",
+    "$+6$ and 2",
+    "$+7$ and 0"
+   ]
+  },
+  {
+   "id": 70,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The major alkene formed when 3,3-dimethylbutan-2-ol is heated with concentrated sulphuric acid is",
+   "opts": [
+    "2-methylpent-2-ene",
+    "2,3-dimethylbut-2-ene",
+    "3,3-dimethylbut-1-ene",
+    "2,3-dimethylbut-1-ene"
+   ]
+  },
+  {
+   "id": 71,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The standard enthalpy of combustion of propane gas is $-2220\\ \\mathrm{kJ\\,mol^{-1}}$. The standard enthalpies of formation of $\\mathrm{CO_2(g)}$ and $\\mathrm{H_2O(l)}$ are $-394$ and $-286\\ \\mathrm{kJ\\,mol^{-1}}$. The magnitude of the standard enthalpy of formation of propane, in $\\mathrm{kJ\\,mol^{-1}}$, is ______."
+  },
+  {
+   "id": 72,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "Chlorine reacts with hot concentrated NaOH solution to give chloride and chlorate ions. When the ionic equation is balanced with the smallest whole numbers, the sum of all the coefficients, including that of water, is ______."
+  },
+  {
+   "id": 73,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The total number of lone pairs on the central atoms of all these species taken together is ______.<br>$\\mathrm{XeF_2}$, $\\mathrm{SF_4}$, $\\mathrm{ClF_3}$, $\\mathrm{XeO_3}$, $\\mathrm{BrF_5}$, $\\mathrm{I_3^-}$"
+  },
+  {
+   "id": 74,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The ion $[\\mathrm{Ti(H_2O)_6}]^{3+}$ absorbs light of wavelength 500 nm for its $d$-$d$ transition. The magnitude of its crystal field stabilisation energy, in $\\mathrm{kJ\\,mol^{-1}}$, is ______. (Take $N_Ahc=0.12\\ \\mathrm{J\\,m\\,mol^{-1}}$)"
+  },
+  {
+   "id": 75,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of aromatic species among the following is ______.<br>Cyclopentadienyl anion, cyclopentadienyl cation, cycloheptatrienyl cation, cyclobutadiene, cyclooctatetraene, cyclopropenyl cation, furan, pyridine"
+  }
+ ]
+}
