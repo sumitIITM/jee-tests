@@ -12,6 +12,7 @@ Chapter-wise and full-length JEE practice tests that run in the browser. Anyone 
 | [Inorganic Chemistry](https://sumitiitm.github.io/jee-tests/test.html?t=ic-1) | Chemistry, JEE Main pattern | 50 | 120 min | 200 |
 | [JEE Full Test 1](https://sumitiitm.github.io/jee-tests/test.html?t=fl-1) | Maths, Physics and Chemistry, JEE Main pattern | 75 | 180 min | 300 |
 | [JEE Full Test 2](https://sumitiitm.github.io/jee-tests/test.html?t=fl-2) | Maths, Physics and Chemistry, JEE Main pattern | 75 | 180 min | 300 |
+| [JEE Full Test 3](https://sumitiitm.github.io/jee-tests/test.html?t=fl-3) | Maths, Physics and Chemistry, JEE Main pattern | 75 | 180 min | 300 |
 
 ## How it works
 

@@ -52,5 +52,14 @@
   "questions": 75,
   "minutes": 180,
   "marks": 300
+ },
+ {
+  "id": "fl-3",
+  "title": "JEE Full Test 3",
+  "subject": "Maths, Physics and Chemistry",
+  "pattern": "JEE Main pattern, full syllabus",
+  "questions": 75,
+  "minutes": 180,
+  "marks": 300
  }
 ]

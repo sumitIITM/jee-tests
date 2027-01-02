@@ -1,0 +1,894 @@
+{
+ "id": "fl-3",
+ "title": "JEE Full Test 3",
+ "subject": "Maths, Physics and Chemistry",
+ "minutes": 180,
+ "full": true,
+ "questions": [
+  {
+   "id": 1,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\vec a$ and $\\vec b$ are unit vectors at right angles. The vector $\\vec c=x\\vec a+y\\vec b+(\\vec a\\times\\vec b)$ has magnitude 3 and makes the same acute angle $\\alpha$ with $\\vec a$ and $\\vec b$. The value of $\\cos\\alpha$ is",
+   "opts": [
+    "$\\dfrac13$",
+    "$\\dfrac23$",
+    "$\\dfrac{2\\sqrt2}3$",
+    "$\\dfrac{\\sqrt5}3$"
+   ]
+  },
+  {
+   "id": 2,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x\\,(\\cos2x)^{1/2}(\\cos3x)^{1/3}(\\cos4x)^{1/4}}{x^2}$ is equal to",
+   "opts": [
+    "5",
+    "$\\dfrac{15}2$",
+    "10",
+    "$\\dfrac52$"
+   ]
+  },
+  {
+   "id": 3,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "If $6\\sin^4\\theta+3\\cos^4\\theta=2$, then $\\mathrm{cosec}^6\\theta+8\\sec^6\\theta$ is equal to",
+   "opts": [
+    "81",
+    "$\\dfrac{243}8$",
+    "54",
+    "27"
+   ]
+  },
+  {
+   "id": 4,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A differentiable function satisfies $f(x+y)=f(x)+f(y)+6xy(x+y)+4xy$ for all real $x,y$, and $\\displaystyle\\lim_{x\\to0}\\frac{f(x)}x=3$. The value of $f(2)$ is",
+   "opts": [
+    "38",
+    "27",
+    "30",
+    "24"
+   ]
+  },
+  {
+   "id": 5,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two sides of a triangle lie along the lines $2x-y=0$ and $x+y=0$, and its orthocentre is $(-2,-1)$. The area of the triangle (in square units) is",
+   "opts": [
+    "12",
+    "6",
+    "3",
+    "9"
+   ]
+  },
+  {
+   "id": 6,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of real solutions of $e^{4x}-5e^{3x}+8e^{2x}-5e^x+1=0$ is",
+   "opts": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": 7,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\int\\frac{dx}{(x-2)^{2/3}(x+1)^{4/3}}$ is equal to ($C$ is a constant)",
+   "opts": [
+    "$\\left(\\dfrac{x-2}{x+1}\\right)^{1/3}+C$",
+    "$\\left(\\dfrac{x+1}{x-2}\\right)^{1/3}+C$",
+    "$\\dfrac13\\left(\\dfrac{x-2}{x+1}\\right)^{1/3}+C$",
+    "$3\\left(\\dfrac{x-2}{x+1}\\right)^{1/3}+C$"
+   ]
+  },
+  {
+   "id": 8,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The least real number $\\alpha$ for which $\\alpha x^2+\\dfrac8x\\ge12$ for all $x>0$ is",
+   "opts": [
+    "2",
+    "$\\dfrac{16}3$",
+    "8",
+    "4"
+   ]
+  },
+  {
+   "id": 9,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A real $3\\times3$ matrix $A$ satisfies $A\\begin{bmatrix}1\\\\1\\\\0\\end{bmatrix}=\\begin{bmatrix}1\\\\1\\\\0\\end{bmatrix}$, $A\\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix}=\\begin{bmatrix}2\\\\0\\\\2\\end{bmatrix}$ and $A\\begin{bmatrix}0\\\\0\\\\1\\end{bmatrix}=\\begin{bmatrix}0\\\\0\\\\3\\end{bmatrix}$. The value of $|A^2+I|$ is",
+   "opts": [
+    "37",
+    "100",
+    "50",
+    "36"
+   ]
+  },
+  {
+   "id": 10,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The value of $3\\cos^{-1}\\dfrac{1}{\\sqrt{10}}+\\sin^{-1}\\dfrac35+\\tan^{-1}\\dfrac13$ is",
+   "opts": [
+    "$\\dfrac{\\pi}2+4\\tan^{-1}3$",
+    "$2\\pi$",
+    "$\\dfrac{3\\pi}2$",
+    "$\\pi$"
+   ]
+  },
+  {
+   "id": 11,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$\\displaystyle\\int_0^{\\pi}\\frac{x\\,dx}{4\\cos^2x+9\\sin^2x}$ is equal to",
+   "opts": [
+    "$\\dfrac{\\pi^2}{24}$",
+    "$\\dfrac{\\pi^2}{12}$",
+    "$\\dfrac{\\pi^2}6$",
+    "$\\dfrac{\\pi^2}{36}$"
+   ]
+  },
+  {
+   "id": 12,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Six observations $4,7,9,11,a,b$ have mean 8 and variance $\\dfrac{26}3$. Their mean deviation about the mean is",
+   "opts": [
+    "$\\dfrac{13}3$",
+    "$\\dfrac73$",
+    "3",
+    "$\\dfrac83$"
+   ]
+  },
+  {
+   "id": 13,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of relations on the set $\\{1,2,3,4\\}$ that are reflexive and symmetric but not transitive is",
+   "opts": [
+    "49",
+    "15",
+    "64",
+    "48"
+   ]
+  },
+  {
+   "id": 14,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "$P$ is a point on the hyperbola $\\dfrac{x^2}{16}-\\dfrac{y^2}9=1$ with foci $F_1$ and $F_2$. If $\\angle F_1PF_2=60^\\circ$, the area of triangle $F_1PF_2$ (in square units) is",
+   "opts": [
+    "$18\\sqrt3$",
+    "$3\\sqrt3$",
+    "$16\\sqrt3$",
+    "$9\\sqrt3$"
+   ]
+  },
+  {
+   "id": 15,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A focal chord of the parabola $y^2=8x$ has length 18. Its distance from the vertex is",
+   "opts": [
+    "$\\dfrac{16}9$",
+    "$\\dfrac83$",
+    "$\\dfrac23$",
+    "$\\dfrac43$"
+   ]
+  },
+  {
+   "id": 16,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A bag has 8 balls. All values from 0 to 8 for the number of white balls in it are equally likely. Two balls are drawn together and both are white. The probability that all 8 balls are white is",
+   "opts": [
+    "$\\dfrac19$",
+    "$\\dfrac14$",
+    "$\\dfrac13$",
+    "$\\dfrac{2}{9}$"
+   ]
+  },
+  {
+   "id": 17,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The remainder when $50^{50^{50}}$ is divided by 9 is",
+   "opts": [
+    "1",
+    "4",
+    "7",
+    "5"
+   ]
+  },
+  {
+   "id": 18,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The value of $\\displaystyle\\sum_{n=1}^{10}\\frac{n}{4n^4+1}$ is",
+   "opts": [
+    "$\\dfrac{110}{221}$",
+    "$\\dfrac{45}{181}$",
+    "$\\dfrac{220}{221}$",
+    "$\\dfrac{55}{221}$"
+   ]
+  },
+  {
+   "id": 19,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Let $\\omega\\ne1$ be a cube root of unity, and let $a,b,c$ be three different odd integers. The least possible value of $|a+b\\omega+c\\omega^2|$ is",
+   "opts": [
+    "$\\sqrt3$",
+    "2",
+    "$2\\sqrt3$",
+    "12"
+   ]
+  },
+  {
+   "id": 20,
+   "sub": "Mathematics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A circle passes through $(0,2)$ and cuts each of the circles $x^2+y^2=4$ and $(x-1)^2+y^2=9$ at right angles. Its radius is",
+   "opts": [
+    "2",
+    "4",
+    "3",
+    "$2\\sqrt2$"
+   ]
+  },
+  {
+   "id": 21,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The value of $36\\displaystyle\\int_0^{\\pi/2}\\frac{\\sqrt{\\cos\\theta}}{\\left(\\sqrt{\\cos\\theta}+\\sqrt{\\sin\\theta}\\right)^5}\\,d\\theta$ is ______."
+  },
+  {
+   "id": 22,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of 6-digit numbers that use only the digits 1, 2 and 3 and have digit sum 10 is ______."
+  },
+  {
+   "id": 23,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The distance of the point $(6,8,9)$ from the line $\\dfrac{x-1}2=\\dfrac{y+1}3=\\dfrac{z-2}1$, measured parallel to a line with direction ratios $1,2,2$, is ______."
+  },
+  {
+   "id": 24,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "The area enclosed between the curve $y=|x^2-4|$ and the line $y=5$ is $A$ square units. The value of $3A$ is ______."
+  },
+  {
+   "id": 25,
+   "sub": "Mathematics",
+   "sec": "B",
+   "type": "num",
+   "q": "A function $f$ is differentiable on $[1,\\infty)$ and satisfies $4\\displaystyle\\int_1^xf(t)\\,dt=2x\\,f(x)-x^4$ for all $x\\ge1$. The value of $f(4)$ is ______."
+  },
+  {
+   "id": 26,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two identical charged spheres hang by threads of equal length from the same point, and the threads make an angle of $30^\\circ$ with each other. When they are dipped in a liquid of density $0.6\\ \\mathrm{g/cm^3}$, the angle doesn't change. If the density of the spheres is $1.8\\ \\mathrm{g/cm^3}$, the dielectric constant of the liquid is",
+   "opts": [
+    "3.0",
+    "1.5",
+    "2.0",
+    "1.33"
+   ]
+  },
+  {
+   "id": 27,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In a vernier callipers, 1 main scale division is 1 mm and 10 vernier divisions equal 9 main scale divisions. With the jaws closed, the zero of the vernier lies to the left of the zero of the main scale, and the 6th vernier division lines up with a main scale division. When a rod is held, the main scale reading is 32 mm and the 4th vernier division lines up. The length of the rod is",
+   "opts": [
+    "33.0 mm",
+    "31.8 mm",
+    "32.8 mm",
+    "32.0 mm"
+   ]
+  },
+  {
+   "id": 28,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The space between the plates of a parallel plate capacitor (area $A$, separation $d$) is filled with a dielectric whose constant varies with the distance $x$ from one plate as $K(x)=K_0\\left(1+\\dfrac{2x}d\\right)$. The capacitance is",
+   "opts": [
+    "$\\dfrac{2K_0\\varepsilon_0A}{d\\ln3}$",
+    "$\\dfrac{K_0\\varepsilon_0A\\ln3}{2d}$",
+    "$\\dfrac{2K_0\\varepsilon_0A}d$",
+    "$\\dfrac{K_0\\varepsilon_0A}{d\\ln3}$"
+   ]
+  },
+  {
+   "id": 29,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In the logic circuit shown, the output Y is 1<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Inputs A and B go to an OR gate and also to a NAND gate. The outputs of the OR gate and the NAND gate go to an AND gate whose output is Y\" style=\"display:block;width:100%;max-width:340px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M20 45H95M20 75H98M45 120H95M65 150H95\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M45 45V120M65 75V150\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><circle cx=\"45\" cy=\"45\" r=\"2.5\" fill=\"#1f2529\" stroke=\"#1f2529\" stroke-width=\"2.2\"/><circle cx=\"65\" cy=\"75\" r=\"2.5\" fill=\"#1f2529\" stroke=\"#1f2529\" stroke-width=\"2.2\"/><path d=\"M90 35Q108 60 90 85Q130 88 152 60Q130 32 90 35z\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><path d=\"M95 110H122A25 25 0 0 1 122 160H95z\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"152\" cy=\"135\" r=\"5\" fill=\"#fff\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><path d=\"M152 60H190V85H220M157 135H190V110H220\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M220 72H247A25 25 0 0 1 247 122H220z\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><path d=\"M272 97H312\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><text x=\"6\" y=\"50\" >A</text><text x=\"6\" y=\"80\" >B</text><text x=\"6\" y=\"125\" ></text><text x=\"108\" y=\"65\" >OR</text><text x=\"97\" y=\"140\" font-size=\"12\">NAND</text><text x=\"226\" y=\"102\" >AND</text><text x=\"317\" y=\"102\" >Y</text></svg>",
+   "opts": [
+    "only when A and B are the same",
+    "only when both A and B are 1",
+    "only when A and B are different",
+    "only when both A and B are 0"
+   ]
+  },
+  {
+   "id": 30,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "An electron of mass $m$ and a photon have the same energy $E$ (the electron is non-relativistic). The ratio of the de Broglie wavelength of the electron to the wavelength of the photon is ($c$ is the speed of light)",
+   "opts": [
+    "$\\dfrac1c\\sqrt{\\dfrac E{2m}}$",
+    "$\\dfrac1c\\sqrt{\\dfrac{2E}m}$",
+    "$\\sqrt{\\dfrac E{2m}}$",
+    "$c\\sqrt{\\dfrac{2m}E}$"
+   ]
+  },
+  {
+   "id": 31,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two circular holes, each of radius $\\dfrac R2$, are cut from a uniform disc of mass $M$ and radius $R$ as shown. The moment of inertia of the remaining part about the axis through O at right angles to the disc is ($M$ is the mass before cutting)<svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"A disc of radius R with two circular holes, each of radius R by 2. The holes lie side by side along a diameter and touch each other at the centre O of the disc\" style=\"display:block;width:100%;max-width:260px;margin:14px 0;font:14px Arial,sans-serif\"><circle cx=\"130\" cy=\"110\" r=\"95\" fill=\"#d5e5e8\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"82.5\" cy=\"110\" r=\"47.5\" fill=\"#fff\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"177.5\" cy=\"110\" r=\"47.5\" fill=\"#fff\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"130\" cy=\"110\" r=\"3\" fill=\"#1f2529\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><text x=\"125\" y=\"152\" >O</text><path d=\"M130 110L197 43\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/><text x=\"150\" y=\"62\" fill=\"#a63c00\">R</text></svg>",
+   "opts": [
+    "$\\dfrac5{16}MR^2$",
+    "$\\dfrac{13}{32}MR^2$",
+    "$\\dfrac14MR^2$",
+    "$\\dfrac38MR^2$"
+   ]
+  },
+  {
+   "id": 32,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Six wires, each of resistance $4\\ \\Omega$, are joined to form the edges of a tetrahedron ABCD. A battery of emf 10 V and internal resistance $3\\ \\Omega$ is joined across A and B. The power used up in the wire AB is<svg viewBox=\"0 0 300 230\" role=\"img\" aria-label=\"Six equal wires form the edges of a tetrahedron with corners A, B, C and D. A battery of 10 volt and internal resistance 3 ohm is joined across A and B\" style=\"display:block;width:100%;max-width:300px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M50 150L150 20L250 150L50 150\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2.2\" /><path d=\"M50 150L150 105L250 150M150 105V20\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2.2\" /><text x=\"28\" y=\"148\" >A</text><text x=\"258\" y=\"148\" >B</text><text x=\"145\" y=\"14\" >C</text><text x=\"156\" y=\"101\" >D</text><path d=\"M50 150V205H138M152 205H250V150\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M138 190V220\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"2\" /><path d=\"M152 197V213\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"4\" /><text x=\"105\" y=\"186\" >10 V, 3 Ω</text><circle cx=\"50\" cy=\"150\" r=\"3.2\" fill=\"#1f2529\"/><circle cx=\"250\" cy=\"150\" r=\"3.2\" fill=\"#1f2529\"/><circle cx=\"150\" cy=\"20\" r=\"3.2\" fill=\"#1f2529\"/><circle cx=\"150\" cy=\"105\" r=\"3.2\" fill=\"#1f2529\"/></svg>",
+   "opts": [
+    "1 W",
+    "16 W",
+    "4 W",
+    "8 W"
+   ]
+  },
+  {
+   "id": 33,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In the arrangement shown, the pulleys and the string are light and there is no friction. Blocks A and B are each of mass 4 kg. When the system is released, the tension in the string is ($g=10\\ \\mathrm{m/s^2}$)<svg viewBox=\"0 0 320 250\" role=\"img\" aria-label=\"A string is fixed to the ceiling, goes down and under a movable pulley that carries block A of 4 kg, then up and over a fixed pulley, and block B of 4 kg hangs from its free end\" style=\"display:block;width:100%;max-width:320px;margin:14px 0;font:14px Arial,sans-serif\"><path d=\"M30 20H290\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"3\" /><path d=\"M90 20V120\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M134 120V58\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><circle cx=\"112\" cy=\"120\" r=\"22\" fill=\"#fff\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"112\" cy=\"120\" r=\"3\" fill=\"#1f2529\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"156\" cy=\"58\" r=\"22\" fill=\"#fff\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><circle cx=\"156\" cy=\"58\" r=\"3\" fill=\"#1f2529\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><path d=\"M156 20V58\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M178 58V150\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><path d=\"M112 120V170\" fill=\"none\" stroke=\"#1f2529\" stroke-width=\"1.6\" /><rect x=\"90\" y=\"170\" width=\"44\" height=\"38\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><text x=\"95\" y=\"194\" >4 kg</text><text x=\"74\" y=\"194\" >A</text><rect x=\"156\" y=\"150\" width=\"44\" height=\"38\" fill=\"#eef3f5\" stroke=\"#0F4C5C\" stroke-width=\"2.2\"/><text x=\"161\" y=\"174\" >4 kg</text><text x=\"207\" y=\"174\" >B</text></svg>",
+   "opts": [
+    "20 N",
+    "40 N",
+    "24 N",
+    "30 N"
+   ]
+  },
+  {
+   "id": 34,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A small circular loop of radius $r$ lies at the centre of a large square loop of side $L$ ($L\\gg r$), in the same plane. Their mutual inductance is",
+   "opts": [
+    "$\\dfrac{2\\sqrt2\\,\\mu_0r^2}L$",
+    "$\\dfrac{\\mu_0\\pi r^2}{2L}$",
+    "$\\dfrac{2\\sqrt2\\,\\mu_0r^2}{\\pi L}$",
+    "$\\dfrac{\\sqrt2\\,\\mu_0r^2}{L}$"
+   ]
+  },
+  {
+   "id": 35,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A ball thrown vertically upwards with a certain speed from the top of a tower reaches the ground in 8 s. Another ball thrown vertically downwards from the same point with the same speed reaches the ground in 2 s. The height of the tower is ($g=10\\ \\mathrm{m/s^2}$)",
+   "opts": [
+    "125 m",
+    "80 m",
+    "160 m",
+    "100 m"
+   ]
+  },
+  {
+   "id": 36,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A mixture of 1 mole of helium and 1 mole of nitrogen (rigid molecules) at temperature $T_0$ is compressed adiabatically and slowly to one fourth of its volume. The work done on the gas is",
+   "opts": [
+    "$8RT_0$",
+    "$3RT_0$",
+    "$2RT_0$",
+    "$4RT_0$"
+   ]
+  },
+  {
+   "id": 37,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A uniform rope of mass 16 kg hangs from a ceiling with a block of mass 2 kg tied to its lower end. A transverse pulse of wavelength 4 cm is produced at the lower end. Its wavelength when it reaches the top is",
+   "opts": [
+    "36 cm",
+    "$4\\sqrt2$ cm",
+    "12 cm",
+    "$8\\sqrt2$ cm"
+   ]
+  },
+  {
+   "id": 38,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A small lamp sends out 60 W of electromagnetic waves evenly in all directions. The amplitude of the electric field at a distance of 3 m from it is $\\left(\\dfrac1{4\\pi\\varepsilon_0}=9\\times10^9\\ \\text{SI units},\\ c=3\\times10^8\\ \\mathrm{m/s}\\right)$",
+   "opts": [
+    "20 V/m",
+    "40 V/m",
+    "$10\\sqrt2$ V/m",
+    "400 V/m"
+   ]
+  },
+  {
+   "id": 39,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A point charge $q$ lies on the axis of a disc of radius $R$, at a distance $d$ from its centre. If one fourth of the total electric flux of the charge passes through the disc, then $d$ is",
+   "opts": [
+    "$\\dfrac R2$",
+    "$\\sqrt3R$",
+    "$\\dfrac R{\\sqrt2}$",
+    "$\\dfrac R{\\sqrt3}$"
+   ]
+  },
+  {
+   "id": 40,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A wire carrying current $I$ is bent in the plane of the page as shown, with two straight parts of length $L$ and a semicircle of radius $R$. A uniform magnetic field $B$ acts at right angles to the page. The magnetic force on the wire is<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"A wire in the plane of the page: a straight part of length L, then a semicircle of radius R bulging upwards, then another straight part of length L. Current I flows to the right. The magnetic field points into the page\" style=\"display:block;width:100%;max-width:340px;margin:14px 0;font:14px Arial,sans-serif\"><defs><marker id=\"t3a\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerUnits=\"userSpaceOnUse\" markerWidth=\"11\" markerHeight=\"11\" orient=\"auto\"><path d=\"M0 0L8 4L0 8z\" fill=\"#a63c00\"/></marker></defs><path d=\"M20 110H110A60 60 0 0 1 230 110H320\" fill=\"none\" stroke=\"#0F4C5C\" stroke-width=\"2.6\" /><path d=\"M35 110H75\" fill=\"none\" stroke=\"#a63c00\" stroke-width=\"2.6\" marker-end=\"url(#t3a)\"/><text x=\"50\" y=\"100\" >I</text><text x=\"60\" y=\"132\" >L</text><text x=\"272\" y=\"132\" >L</text><path d=\"M170 110L212 68\" fill=\"none\" stroke=\"#87949b\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><text x=\"182\" y=\"86\" >R</text><text x=\"25\" y=\"28\" fill=\"#5b6a70\">×</text><text x=\"80\" y=\"28\" fill=\"#5b6a70\">×</text><text x=\"165\" y=\"28\" fill=\"#5b6a70\">×</text><text x=\"255\" y=\"28\" fill=\"#5b6a70\">×</text><text x=\"310\" y=\"28\" fill=\"#5b6a70\">×</text></svg>",
+   "opts": [
+    "$BI(2L+R)$",
+    "$2BI(L+R)$",
+    "$2BIL$",
+    "$BI(2L+\\pi R)$"
+   ]
+  },
+  {
+   "id": 41,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "One mole of an ideal diatomic gas (rigid molecules) expands so that its pressure varies as $p=kV^2$, where $k$ is a constant. Its molar heat capacity in this process is",
+   "opts": [
+    "$3R$",
+    "$\\dfrac{7R}2$",
+    "$\\dfrac{13R}6$",
+    "$\\dfrac{17R}6$"
+   ]
+  },
+  {
+   "id": 42,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Water flows steadily through a horizontal pipe whose area of cross section narrows from $40\\ \\mathrm{cm^2}$ to $20\\ \\mathrm{cm^2}$. The pressure difference between the two sections is 6000 Pa. The rate of flow is (density of water $=1000\\ \\mathrm{kg/m^3}$)",
+   "opts": [
+    "$1.6\\times10^{-2}\\ \\mathrm{m^3/s}$",
+    "$6.9\\times10^{-3}\\ \\mathrm{m^3/s}$",
+    "$4\\times10^{-3}\\ \\mathrm{m^3/s}$",
+    "$8\\times10^{-3}\\ \\mathrm{m^3/s}$"
+   ]
+  },
+  {
+   "id": 43,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Two stars, each of mass $M$, are held fixed a distance $2L$ apart. The least speed with which a small body must be projected from the mid-point of the line joining them so that it never comes back is",
+   "opts": [
+    "$\\sqrt{\\dfrac{2GM}L}$",
+    "$2\\sqrt{\\dfrac{GM}L}$",
+    "$\\sqrt{\\dfrac{GM}L}$",
+    "$4\\sqrt{\\dfrac{GM}L}$"
+   ]
+  },
+  {
+   "id": 44,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A horizontal force $F$ acts at the topmost point of a uniform solid sphere that rolls without slipping on rough level ground. The force of friction on the sphere is",
+   "opts": [
+    "$\\dfrac{3F}7$, opposite to $F$",
+    "$\\dfrac{2F}7$, in the direction of $F$",
+    "zero",
+    "$\\dfrac{3F}7$, in the direction of $F$"
+   ]
+  },
+  {
+   "id": 45,
+   "sub": "Physics",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Unpolarised light of intensity $I_0$ falls on two polaroids whose axes are at right angles. A third polaroid is placed between them with its axis at an angle $\\theta$ to that of the first. The light that comes out has intensity $\\dfrac{3I_0}{32}$. A possible value of $\\theta$ is",
+   "opts": [
+    "$22.5^\\circ$",
+    "$30^\\circ$",
+    "$15^\\circ$",
+    "$45^\\circ$"
+   ]
+  },
+  {
+   "id": 46,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A body of mass 0.5 kg starts from rest on a straight smooth track. An engine delivers a constant power of 9 W to it. The distance, in metres, covered in the first 4 s is ______."
+  },
+  {
+   "id": 47,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A body cools from $80^\\circ$C to $50^\\circ$C in 5 minutes in surroundings at $20^\\circ$C. Its temperature after the next 5 minutes, in $^\\circ$C, is ______. (Use Newton's law of cooling.)"
+  },
+  {
+   "id": 48,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A coil draws 5 A from a 20 V d.c. supply and 4 A (rms) from a 20 V (rms) a.c. supply. A capacitor whose reactance at the same frequency is $6\\ \\Omega$ is now joined in series with the coil across the same a.c. supply. The average power used, in watts, is ______."
+  },
+  {
+   "id": 49,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "A narrow parallel beam of light falls on a solid transparent sphere of radius 10 cm and refractive index $\\dfrac43$, along a diameter. The beam comes to a focus beyond the sphere. The distance of the focus from the nearest point of the sphere, in cm, is ______."
+  },
+  {
+   "id": 50,
+   "sub": "Physics",
+   "sec": "B",
+   "type": "num",
+   "q": "In a hydrogen-like ion of atomic number $Z$, the photon emitted in the transition $n=2\\to1$ has 122.4 eV more energy than the photon emitted in the transition $n=4\\to2$. The value of $Z$ is ______. (Ground state energy of hydrogen $=-13.6$ eV)"
+  },
+  {
+   "id": 51,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The half-life of the decomposition of a gas is 120 s when its initial pressure is 600 torr, and 1080 s when its initial pressure is 200 torr at the same temperature. The order of the reaction is",
+   "opts": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": 52,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Methyl benzoate is treated with excess $\\mathrm{CH_3MgBr}$ and then with water and acid. The alcohol formed is heated with concentrated $\\mathrm{H_2SO_4}$. The final product is",
+   "opts": [
+    "phenylethene",
+    "2-phenylpropene",
+    "1-phenylpropene",
+    "acetophenone"
+   ]
+  },
+  {
+   "id": 53,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the rate of $\\mathrm{S_N1}$ reaction of these para-substituted benzyl chlorides, $p\\text{-}\\mathrm{X{-}C_6H_4{-}CH_2Cl}$, is",
+   "opts": [
+    "$\\mathrm{X=CH_3>OCH_3>H>NO_2}$",
+    "$\\mathrm{X=NO_2>H>CH_3>OCH_3}$",
+    "$\\mathrm{X=OCH_3>H>CH_3>NO_2}$",
+    "$\\mathrm{X=OCH_3>CH_3>H>NO_2}$"
+   ]
+  },
+  {
+   "id": 54,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "For $\\mathrm{A(g)+B(g)\\rightleftharpoons C(g)+D(g)}$, $K_c=16$ at a certain temperature. If 1.0 mol each of A, B, C and D are put in a 1.0 L vessel at this temperature, the equilibrium concentration of D, in $\\mathrm{mol\\,L^{-1}}$, is",
+   "opts": [
+    "1.8",
+    "1.6",
+    "0.4",
+    "0.6"
+   ]
+  },
+  {
+   "id": 55,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The de Broglie wavelength of the electron in the third orbit of the $\\mathrm{He^+}$ ion is ($a_0$ is the radius of the first orbit of hydrogen)",
+   "opts": [
+    "$3\\pi a_0$",
+    "$9\\pi a_0$",
+    "$\\dfrac{3\\pi a_0}2$",
+    "$6\\pi a_0$"
+   ]
+  },
+  {
+   "id": 56,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the standard electrode potential $E^\\circ(\\mathrm{M^{3+}/M^{2+}})$ is",
+   "opts": [
+    "$\\mathrm{Fe<Cr<Co<Mn}$",
+    "$\\mathrm{Cr<Mn<Fe<Co}$",
+    "$\\mathrm{Mn<Cr<Fe<Co}$",
+    "$\\mathrm{Cr<Fe<Mn<Co}$"
+   ]
+  },
+  {
+   "id": 57,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Benzene is treated in sequence with (i) 1-chloropropane and anhydrous $\\mathrm{AlCl_3}$, (ii) $\\mathrm{O_2}$, then dilute acid, and (iii) the aromatic product of step (ii) with $\\mathrm{CHCl_3}$ and aqueous NaOH, then acid. The major final product is",
+   "opts": [
+    "2-hydroxybenzoic acid",
+    "2-hydroxybenzaldehyde",
+    "4-propylphenol",
+    "benzoic acid"
+   ]
+  },
+  {
+   "id": 58,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A colourless salt X gives a brown gas and a yellow residue when heated. An aqueous solution of X gives a white precipitate with dilute HCl. The precipitate dissolves when the mixture is boiled and comes back as needles on cooling. X is",
+   "opts": [
+    "$\\mathrm{NaNO_3}$",
+    "$\\mathrm{Zn(NO_3)_2}$",
+    "$\\mathrm{AgNO_3}$",
+    "$\\mathrm{Pb(NO_3)_2}$"
+   ]
+  },
+  {
+   "id": 59,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The number of different linear tripeptides that can be made using glycine, alanine and valine once each, and the number of peptide bonds in each, are, in that order,",
+   "opts": [
+    "6 and 2",
+    "6 and 3",
+    "3 and 2",
+    "27 and 2"
+   ]
+  },
+  {
+   "id": 60,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Among these lanthanoid ions in aqueous solution, a good reducing agent and a good oxidising agent are, in that order,",
+   "opts": [
+    "$\\mathrm{Lu^{3+}}$ and $\\mathrm{Yb^{2+}}$",
+    "$\\mathrm{Ce^{4+}}$ and $\\mathrm{Eu^{2+}}$",
+    "$\\mathrm{Eu^{2+}}$ and $\\mathrm{Ce^{4+}}$",
+    "$\\mathrm{La^{3+}}$ and $\\mathrm{Gd^{3+}}$"
+   ]
+  },
+  {
+   "id": 61,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "One mole of an ideal gas at 300 K in contact with its surroundings expands isothermally from 2.0 L to 5.0 L against a constant external pressure of 2.0 atm. The entropy change of the surroundings, in $\\mathrm{J\\,K^{-1}}$, is (1 L atm = 101.3 J)",
+   "opts": [
+    "$+2.03$",
+    "$0$",
+    "$-2.03$",
+    "$-7.62$"
+   ]
+  },
+  {
+   "id": 62,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The radial part of the 3s orbital of hydrogen is $\\psi=N\\left(27-18\\rho+2\\rho^2\\right)e^{-\\rho/3}$, where $\\rho=\\dfrac r{a_0}$ and $N$ is a constant. The distance between its two spherical nodes is",
+   "opts": [
+    "$3\\sqrt3\\,a_0$",
+    "$6\\sqrt3\\,a_0$",
+    "$\\dfrac{3\\sqrt3}2a_0$",
+    "$9\\,a_0$"
+   ]
+  },
+  {
+   "id": 63,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Aniline is treated in sequence with (i) acetic anhydride, (ii) $\\mathrm{Br_2}$ in acetic acid, (iii) dilute acid and heat, then alkali, (iv) $\\mathrm{NaNO_2/HCl}$ at 273 K and (v) CuCN/KCN. The major final product is",
+   "opts": [
+    "4-bromobenzoic acid",
+    "2,4,6-tribromobenzonitrile",
+    "3-bromobenzonitrile",
+    "4-bromobenzonitrile"
+   ]
+  },
+  {
+   "id": 64,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The correct order of the spin-only magnetic moments of these complexes is<br>(P) $[\\mathrm{Co(NH_3)_6}]^{3+}$, (Q) $[\\mathrm{Fe(CN)_6}]^{3-}$, (R) $[\\mathrm{CoF_6}]^{3-}$, (S) $[\\mathrm{FeF_6}]^{3-}$",
+   "opts": [
+    "$\\mathrm{P<Q<R<S}$",
+    "$\\mathrm{P<Q<S<R}$",
+    "$\\mathrm{P<R<Q<S}$",
+    "$\\mathrm{Q<P<R<S}$"
+   ]
+  },
+  {
+   "id": 65,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "MX is a sparingly soluble salt of a weak acid HX. $K_{sp}$ of MX is $4.0\\times10^{-11}$ and $K_a$ of HX is $1.0\\times10^{-6}$. The solubility of MX in a buffer of pH 3.0, in $\\mathrm{mol\\,L^{-1}}$, is about",
+   "opts": [
+    "$6.3\\times10^{-6}$",
+    "$2.0\\times10^{-4}$",
+    "$2.0\\times10^{-3}$",
+    "$4.0\\times10^{-8}$"
+   ]
+  },
+  {
+   "id": 66,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "The standard enthalpy of formation of $\\mathrm{NH_3(g)}$ is $-46\\ \\mathrm{kJ\\,mol^{-1}}$. The bond enthalpies of $\\mathrm{N{\\equiv}N}$ and $\\mathrm{H{-}H}$ are 946 and $436\\ \\mathrm{kJ\\,mol^{-1}}$. The average bond enthalpy of the N-H bond, in $\\mathrm{kJ\\,mol^{-1}}$, is",
+   "opts": [
+    "360",
+    "1173",
+    "391",
+    "376"
+   ]
+  },
+  {
+   "id": 67,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "Given $E^\\circ(\\mathrm{Cu^{2+}/Cu})=0.34$ V and $E^\\circ(\\mathrm{Cu^+/Cu})=0.52$ V, the standard EMF for $\\mathrm{2Cu^+\\rightarrow Cu^{2+}+Cu}$ is",
+   "opts": [
+    "$-0.36$ V",
+    "0.36 V",
+    "0.86 V",
+    "0.18 V"
+   ]
+  },
+  {
+   "id": 68,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "2.665 g of a compound of formula $\\mathrm{CrCl_3\\cdot6H_2O}$ (molar mass $266.5\\ \\mathrm{g\\,mol^{-1}}$) is dissolved in water and treated with excess $\\mathrm{AgNO_3}$. 2.87 g of AgCl (molar mass $143.5\\ \\mathrm{g\\,mol^{-1}}$) is formed. The compound is",
+   "opts": [
+    "$\\mathrm{[Cr(H_2O)_3Cl_3]\\cdot3H_2O}$",
+    "$\\mathrm{[Cr(H_2O)_4Cl_2]Cl\\cdot2H_2O}$",
+    "$\\mathrm{[Cr(H_2O)_6]Cl_3}$",
+    "$\\mathrm{[Cr(H_2O)_5Cl]Cl_2\\cdot H_2O}$"
+   ]
+  },
+  {
+   "id": 69,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "In neutral or faintly alkaline solution, $\\mathrm{MnO_4^-}$ oxidises thiosulphate ions completely to sulphate and is itself changed to $\\mathrm{MnO_2}$. The number of moles of sulphate formed when 4 moles of $\\mathrm{MnO_4^-}$ react is",
+   "opts": [
+    "1.5",
+    "6",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": 70,
+   "sub": "Chemistry",
+   "sec": "A",
+   "type": "mcq",
+   "q": "A compound of formula $\\mathrm{C_9H_{10}O}$ gives an orange precipitate with 2,4-dinitrophenylhydrazine and a yellow precipitate with iodine and NaOH. It doesn't reduce Tollens' reagent. Vigorous oxidation gives benzoic acid as the only aromatic product. The compound is",
+   "opts": [
+    "$\\mathrm{C_6H_5COCH_2CH_3}$",
+    "$\\mathrm{C_6H_5CH_2CH_2CHO}$",
+    "$\\mathrm{C_6H_5CH_2COCH_3}$",
+    "$p\\text{-}\\mathrm{CH_3C_6H_4COCH_3}$"
+   ]
+  },
+  {
+   "id": 71,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "A 1.84 g mixture of $\\mathrm{CaCO_3}$ and $\\mathrm{MgCO_3}$ is heated strongly until its mass becomes constant at 0.96 g. The volume, in mL, of 0.50 M HCl needed to react completely with another 1.84 g sample of the same mixture is ______.<br>(Molar masses: $\\mathrm{CaCO_3}=100$, $\\mathrm{MgCO_3}=84$, $\\mathrm{CO_2}=44\\ \\mathrm{g\\,mol^{-1}}$)"
+  },
+  {
+   "id": 72,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "An aqueous 0.10 molal solution of $\\mathrm{K_4[Fe(CN)_6]}$, which is 50% dissociated, boils at the same temperature as a solution of 27 g of a non-electrolyte X in 1 kg of water. The molar mass of X, in $\\mathrm{g\\,mol^{-1}}$, is ______."
+  },
+  {
+   "id": 73,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of molecules among the following with zero dipole moment is ______.<br>$\\mathrm{CO_2}$, $\\mathrm{SO_2}$, $\\mathrm{BF_3}$, $\\mathrm{NF_3}$, $\\mathrm{XeF_4}$, $\\mathrm{SF_4}$, $\\mathrm{PCl_5}$, $\\mathrm{CHCl_3}$, $\\mathrm{SiF_4}$, $\\mathrm{ClF_3}$"
+  },
+  {
+   "id": 74,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The number of cyclic isomers of $\\mathrm{C_4H_7Cl}$, counting each stereoisomer separately, is ______."
+  },
+  {
+   "id": 75,
+   "sub": "Chemistry",
+   "sec": "B",
+   "type": "num",
+   "q": "The ammonia from 0.70 g of an organic compound in Kjeldahl's method is absorbed in 40 mL of 0.25 M $\\mathrm{H_2SO_4}$. The acid left over needs 20 mL of 0.50 M NaOH for complete neutralisation. The percentage of nitrogen in the compound is ______."
+  }
+ ]
+}
